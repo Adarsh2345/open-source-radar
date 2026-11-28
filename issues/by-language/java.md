@@ -1,10 +1,10 @@
 # Java issues
 
-**249** open issues (98 labeled for beginners) across **78** active Java projects.
+**250** open issues (98 labeled for beginners) across **78** active Java projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/java.xml)
 
-> Updated automatically on **2026-11-28 14:54 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-11-28 23:29 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,8 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [\[Bug\]\[Zeta\] updateStatus swallows terminal IMap write failures while isNoErrorCompleted trusts the IMap state](https://github.com/apache/seatunnel/issues/13324) 💬 14 | [apache/seatunnel](https://github.com/apache/seatunnel) | 9.8k | 🟡 help wanted | 2026-11-28 | ✍️ CLA |
-| [Implement jstat -gc](https://github.com/eclipse-openj9/openj9/issues/10558) 💬 13 | [eclipse-openj9/openj9](https://github.com/eclipse-openj9/openj9) | 3.5k | 🟢 beginner | 2026-11-28 | 🤖 disclose AI use · ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/eclipse-openj9/openj9/blob/HEAD/CONTRIBUTING.md) |
+| [\[Bug\]\[Zeta\] updateStatus swallows terminal IMap write failures while isNoErrorCompleted trusts the IMap state](https://github.com/apache/seatunnel/issues/13324) 💬 15 | [apache/seatunnel](https://github.com/apache/seatunnel) | 9.8k | 🟡 help wanted | 2026-11-28 | ✍️ CLA |
 | [TLC can miss invariant violations when primed '@' is used in 'EXCEPT'](https://github.com/tlaplus/tlaplus/issues/1521) 💬 3 | [tlaplus/tlaplus](https://github.com/tlaplus/tlaplus) | 3.3k | 🟡 help wanted | 2026-11-28 | 🔏 DCO · [📘 guide](https://github.com/tlaplus/tlaplus/blob/HEAD/CONTRIBUTING.md) |
 | [Online报表支持任意查询条件和参数查询条件](https://github.com/jeecgboot/JeecgBoot/issues/9924) 💬 1 | [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 48.7k | 🟡 help wanted | 2026-11-27 |  |
 | [Inactive KeepAlive editor tabs trigger unintended background saves](https://github.com/kestra-io/kestra/issues/23253) 💬 4 | [kestra-io/kestra](https://github.com/kestra-io/kestra) | 30.4k | 🟢 beginner | 2026-11-27 | [📘 guide](https://github.com/kestra-io/kestra/blob/HEAD/.github/CONTRIBUTING.md) |
@@ -65,6 +64,7 @@
 | [Add auto video quality option for seamless quality transition](https://github.com/TeamNewPipe/NewPipe/issues/5323) 💬 12 | [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | 41k | 🟡 help wanted | 2026-11-07 | 📄 AI policy · [📘 guide](https://github.com/TeamNewPipe/NewPipe/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Pulsar Functions Leak Database Credentials to Logs](https://github.com/apache/pulsar/issues/9462) 💬 4 | [apache/pulsar](https://github.com/apache/pulsar) | 15.4k | 🟡 help wanted | 2026-11-07 | ⚠️ AI restricted · ✍️ CLA · [📘 guide](https://github.com/apache/pulsar/blob/HEAD/CONTRIBUTING.md) |
 | [Excessive runtime memory usage (100GB+), especially with RTC component](https://github.com/logisim-evolution/logisim-evolution/issues/3169) 💬 4 | [logisim-evolution/logisim-evolution](https://github.com/logisim-evolution/logisim-evolution) | 8k | 🟡 help wanted | 2026-11-07 | [📘 guide](https://github.com/logisim-evolution/logisim-evolution/blob/HEAD/.github/CONTRIBUTING.md) |
+| [Proposal: Migrate docs from Material for MkDocs to Zensical](https://github.com/DependencyTrack/dependency-track/issues/7597) 💬 2 | [DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track) | 4.5k | 🟡 help wanted | 2026-11-07 | 🔏 DCO · [📘 guide](https://github.com/DependencyTrack/dependency-track/blob/HEAD/CONTRIBUTING.md) |
 | [Log4J2: PatternLayout "charset" in documentation but forbidden by xml schema](https://github.com/apache/logging-log4j2/issues/3423) 💬 6 | [apache/logging-log4j2](https://github.com/apache/logging-log4j2) | 3.6k | 🟢 beginner | 2026-11-07 | 🤖 disclose AI use |
 | [\[Feature\] Support for reading and importing embedded images within cells](https://github.com/apache/fesod/issues/22) 💬 4 | [apache/fesod](https://github.com/apache/fesod) | 6.3k | 🟡 help wanted | 2026-11-06 | ✍️ CLA · [📘 guide](https://github.com/apache/fesod/blob/HEAD/CONTRIBUTING.md) |
 | [Allow un-matching of an improperly automatched author](https://github.com/grimmory-tools/grimmory/issues/106) 💬 1 | [grimmory-tools/grimmory](https://github.com/grimmory-tools/grimmory) | 4.8k | 🟢 beginner | 2026-11-06 | 🤖 disclose AI use · [📘 guide](https://github.com/grimmory-tools/grimmory/blob/HEAD/CONTRIBUTING.md) |
@@ -213,4 +213,4 @@
 | [\[Doc\]\[Task\] Could not add step to AWS EMR](https://github.com/apache/dolphinscheduler/issues/16963) 💬 2 | [apache/dolphinscheduler](https://github.com/apache/dolphinscheduler) | 14.6k | 🟡 help wanted | 2026-08-07 | [📘 guide](https://github.com/apache/dolphinscheduler/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\] \[SeaTunnel\] SeaTunnel streaming job status incorrect & task cannot be stopped from DolphinScheduler](https://github.com/apache/dolphinscheduler/issues/17786) 💬 14 | [apache/dolphinscheduler](https://github.com/apache/dolphinscheduler) | 14.6k | 🟡 help wanted | 2026-08-07 | [📘 guide](https://github.com/apache/dolphinscheduler/blob/HEAD/CONTRIBUTING.md) |
 
-Showing the 200 most recently updated. See all 249 on the website.
+Showing the 200 most recently updated. See all 250 on the website.
