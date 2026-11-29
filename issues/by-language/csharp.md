@@ -1,10 +1,10 @@
 # C# issues
 
-**234** open issues (59 labeled for beginners) across **79** active C# projects.
+**232** open issues (58 labeled for beginners) across **79** active C# projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/csharp.xml)
 
-> Updated automatically on **2026-11-29 14:57 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-11-29 23:52 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -14,6 +14,7 @@
 | --- | --- | ---: | --- | --- | --- |
 | [MudTextField with Mask enabled has unexpected behavior on mobile browsers](https://github.com/MudBlazor/MudBlazor/issues/4487) 💬 32 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-11-29 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
 | [Allow MudTable Virtualize mode to fetch data from server using ItemsProvider](https://github.com/MudBlazor/MudBlazor/issues/5309) 💬 18 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-11-29 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
+| [Are there no arm64 Vulkan libs in Linux or Windows runtimes?](https://github.com/SciSharp/LLamaSharp/issues/1495) 💬 1 | [SciSharp/LLamaSharp](https://github.com/SciSharp/LLamaSharp) | 3.8k | 🟢 beginner | 2026-11-29 | [📘 guide](https://github.com/SciSharp/LLamaSharp/blob/HEAD/CONTRIBUTING.md) |
 | [lz4 as compression method](https://github.com/duplicati/duplicati/issues/2575) 💬 19 | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.2k | 🟡 help wanted | 2026-11-28 |  |
 | [NUnitLite calls .NET Core 2.0 “.NET Core 4.0.0.0”](https://github.com/nunit/nunit/issues/2435) 💬 25 | [nunit/nunit](https://github.com/nunit/nunit) | 2.6k | 🟢 beginner | 2026-11-28 | ⚠️ AI restricted · [📘 guide](https://github.com/nunit/nunit/blob/HEAD/CONTRIBUTING.md) |
 | [It looks like significance of 'allowRefOmittedArguments' and 'expanded' in 'HasCollectionExpressionApplicableA](https://github.com/dotnet/roslyn/issues/86509) 💬 5 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20.8k | 🟡 help wanted | 2026-11-27 | ✍️ CLA · [📘 guide](https://github.com/dotnet/roslyn/blob/HEAD/CONTRIBUTING.md) |
@@ -74,7 +75,6 @@
 | [MudSelect list does not close on mobile](https://github.com/MudBlazor/MudBlazor/issues/12661) 💬 2 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-11-16 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
 | [Enhancement: create ActorTaskScheduler overload that schedules Task to dispatcher without blocking current act](https://github.com/akkadotnet/akka.net/issues/4363) 💬 3 | [akkadotnet/akka.net](https://github.com/akkadotnet/akka.net) | 5.1k | 🟡 help wanted | 2026-11-16 |  |
 | [Customize the Papercut inbox](https://github.com/ChangemakerStudios/Papercut-SMTP/issues/250) 💬 5 | [ChangemakerStudios/Papercut-SMTP](https://github.com/ChangemakerStudios/Papercut-SMTP) | 3.3k | 🟡 help wanted | 2026-11-15 |  |
-| [Add ability for MudCardContent to behave as MudGrid](https://github.com/MudBlazor/MudBlazor/issues/7974) | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟢 beginner | 2026-11-14 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
 | [Buffered FileStream incorrectly reads past end of FileStream, causing IOException on raw disk device streams.](https://github.com/dotnet/runtime/issues/122521) 💬 7 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.5k | 🟡 help wanted | 2026-11-13 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
 | [Update all possible %result% text messages/errors/warning with quotation marks (") to single quotation marks (](https://github.com/duplicati/duplicati/issues/2493) 💬 1 | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.2k | 🟡 help wanted | 2026-11-13 |  |
 | [Add GrainCancellationTokenSource.Cancel(CancellationToken) overload](https://github.com/dotnet/orleans/issues/8634) 💬 1 | [dotnet/orleans](https://github.com/dotnet/orleans) | 10.9k | 🟡 help wanted | 2026-11-13 | ✍️ CLA · [📘 guide](https://github.com/dotnet/orleans/blob/HEAD/CONTRIBUTING.md) |
@@ -89,7 +89,6 @@
 | [\[Docs\] Mapping (Xamarin.Essentials)/.NET MAUI Platform APIs to WinRT APIs](https://github.com/unoplatform/uno/issues/16665) 💬 6 | [unoplatform/uno](https://github.com/unoplatform/uno) | 10.1k | 🟢 beginner | 2026-11-07 | [📘 guide](https://github.com/unoplatform/uno/blob/HEAD/CONTRIBUTING.md) |
 | [\[2.X\] Tracking issue for RID-related binary loading issues on Linux](https://github.com/dotnet/Silk.NET/issues/2610) 💬 2 | [dotnet/Silk.NET](https://github.com/dotnet/Silk.NET) | 5.3k | 🟢 beginner | 2026-11-07 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/dotnet/Silk.NET/blob/HEAD/CONTRIBUTING.md) |
 | [Choose the language for the $title](https://github.com/Tyrrrz/YoutubeDownloader/issues/817) 💬 1 | [Tyrrrz/YoutubeDownloader](https://github.com/Tyrrrz/YoutubeDownloader) | 16.8k | 🟡 help wanted | 2026-11-06 |  |
-| [Add properties to MudTextField for spellcheck, autocorrect and autocapitalize](https://github.com/MudBlazor/MudBlazor/issues/6214) 💬 3 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟢 beginner | 2026-11-06 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
 | [Add support for 'OAuth2Manager'](https://github.com/unoplatform/uno/issues/19787) 💬 14 | [unoplatform/uno](https://github.com/unoplatform/uno) | 10.1k | 🟡 help wanted | 2026-11-06 | [📘 guide](https://github.com/unoplatform/uno/blob/HEAD/CONTRIBUTING.md) |
 | [Crash just after loading screen due to 'ERROR: Parameter "tex" is null'](https://github.com/Revolutionary-Games/Thrive/issues/6981) 💬 12 | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 3.9k | 🟡 help wanted | 2026-11-06 | 📄 AI policy · [📘 guide](https://github.com/Revolutionary-Games/Thrive/blob/HEAD/CONTRIBUTING.md) |
 | [\[API Proposal\]: ChannelOptions.ProcessingOrder](https://github.com/dotnet/runtime/issues/125923) 💬 4 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.5k | 🟡 help wanted | 2026-11-05 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
@@ -165,7 +164,7 @@
 | [Add OnBindingContextChanging](https://github.com/dotnet/maui/issues/24804) 💬 6 | [dotnet/maui](https://github.com/dotnet/maui) | 23.3k | 🟢 beginner | 2026-09-27 | ✍️ CLA · [📘 guide](https://github.com/dotnet/maui/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Add option to Dump service and config summary](https://github.com/winsw/winsw/issues/193) 💬 2 | [winsw/winsw](https://github.com/winsw/winsw) | 14.5k | 🟢 beginner | 2026-09-27 | [📘 guide](https://github.com/winsw/winsw/blob/HEAD/CONTRIBUTING.md) |
 | [Clean up csproj files](https://github.com/dotnet/eShop/issues/26) 💬 3 | [dotnet/eShop](https://github.com/dotnet/eShop) | 11k | 🟢 beginner | 2026-09-26 | [📘 guide](https://github.com/dotnet/eShop/blob/HEAD/CONTRIBUTING.md) |
-| [Resize the window on startup](https://github.com/microsoft/WinUI-Gallery/issues/1606) 💬 17 | [microsoft/WinUI-Gallery](https://github.com/microsoft/WinUI-Gallery) | 3.7k | 🟡 help wanted | 2026-09-26 | ✍️ CLA · [📘 guide](https://github.com/microsoft/WinUI-Gallery/blob/HEAD/.github/CONTRIBUTING.md) |
+| [Resize the window on startup](https://github.com/microsoft/WinUI-Gallery/issues/1606) 💬 17 | [microsoft/WinUI-Gallery](https://github.com/microsoft/WinUI-Gallery) | 3.8k | 🟡 help wanted | 2026-09-26 | ✍️ CLA · [📘 guide](https://github.com/microsoft/WinUI-Gallery/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Blocker: Unable to differentiate "10moons" tablets](https://github.com/OpenTabletDriver/OpenTabletDriver/issues/4345) 💬 2 | [OpenTabletDriver/OpenTabletDriver](https://github.com/OpenTabletDriver/OpenTabletDriver) | 4.3k | 🟡 help wanted | 2026-09-25 | ⚠️ AI restricted · [📘 guide](https://github.com/OpenTabletDriver/OpenTabletDriver/blob/HEAD/CONTRIBUTING.md) |
 | [Add unit tests to System.ComponentModel.Design.* components](https://github.com/dotnet/winforms/issues/715) 💬 5 | [dotnet/winforms](https://github.com/dotnet/winforms) | 4.9k | 🟢 beginner | 2026-09-24 | [📘 guide](https://github.com/dotnet/winforms/blob/HEAD/CONTRIBUTING.md) |
 | [Add unrestricted panning](https://github.com/Ruben2776/PicView/issues/381) | [Ruben2776/PicView](https://github.com/Ruben2776/PicView) | 3.8k | 🟡 help wanted | 2026-09-24 | [📘 guide](https://github.com/Ruben2776/PicView/blob/HEAD/CONTRIBUTING.md) |
@@ -212,5 +211,6 @@
 | [Image Position And Pixel Info](https://github.com/Ruben2776/PicView/issues/151) 💬 1 | [Ruben2776/PicView](https://github.com/Ruben2776/PicView) | 3.8k | 🟡 help wanted | 2026-08-06 | [📘 guide](https://github.com/Ruben2776/PicView/blob/HEAD/CONTRIBUTING.md) |
 | [Add support for cropping function to work when zoomed in](https://github.com/Ruben2776/PicView/issues/44) 💬 1 | [Ruben2776/PicView](https://github.com/Ruben2776/PicView) | 3.8k | 🟡 help wanted | 2026-08-06 | [📘 guide](https://github.com/Ruben2776/PicView/blob/HEAD/CONTRIBUTING.md) |
 | [Centralize more toolsetversion-related data for tests](https://github.com/dotnet/sdk/issues/41583) 💬 3 | [dotnet/sdk](https://github.com/dotnet/sdk) | 3.3k | 🟢 beginner | 2026-08-03 |  |
+| [Telemetry - use the request path for name of trace](https://github.com/dotnet/yarp/issues/2667) 💬 9 | [dotnet/yarp](https://github.com/dotnet/yarp) | 9.7k | 🟡 help wanted | 2026-07-29 | ✍️ CLA · [📘 guide](https://github.com/dotnet/yarp/blob/HEAD/CONTRIBUTING.md) |
 
-Showing the 200 most recently updated. See all 234 on the website.
+Showing the 200 most recently updated. See all 232 on the website.
