@@ -1,10 +1,10 @@
 # C issues
 
-**141** open issues (28 labeled for beginners) across **52** active C projects.
+**139** open issues (26 labeled for beginners) across **52** active C projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/c.xml)
 
-> Updated automatically on **2026-11-28 23:29 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-11-29 14:57 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -39,7 +39,6 @@
 | [\[DocDB\] GetSplitKey keeps running after the master's RPC times out, so slow calls pile up on the tablet leader](https://github.com/yugabyte/yugabyte-db/issues/39028) | [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db) | 10.7k | 🟢 beginner | 2026-11-23 | 🤖 disclose AI use |
 | [\[BUG\] sockops port error](https://github.com/eunomia-bpf/bpf-developer-tutorial/issues/115) 💬 3 | [eunomia-bpf/bpf-developer-tutorial](https://github.com/eunomia-bpf/bpf-developer-tutorial) | 4.4k | 🟡 help wanted | 2026-11-20 |  |
 | [学习29-sockops遇到报错“iperf3: error - unable to send control message: Permission denied](https://github.com/eunomia-bpf/bpf-developer-tutorial/issues/117) 💬 4 | [eunomia-bpf/bpf-developer-tutorial](https://github.com/eunomia-bpf/bpf-developer-tutorial) | 4.4k | 🟢 beginner | 2026-11-20 |  |
-| [Programmable vertex shaders: point sprite size is not scaled by the resolution scale (sprites shrink at 2x/3x)](https://github.com/xemu-project/xemu/issues/3179) 💬 3 | [xemu-project/xemu](https://github.com/xemu-project/xemu) | 4.3k | 🟢 beginner | 2026-11-20 | [📘 guide](https://github.com/xemu-project/xemu/blob/HEAD/CONTRIBUTING.md) |
 | [Missing support for parameter sets that use SHA256/192 hashes from draft-fluhrer-lms-more-parm-sets](https://github.com/open-quantum-safe/liboqs/issues/2143) 💬 8 | [open-quantum-safe/liboqs](https://github.com/open-quantum-safe/liboqs) | 3.1k | 🟡 help wanted | 2026-11-19 | [📘 guide](https://github.com/open-quantum-safe/liboqs/blob/HEAD/CONTRIBUTING.md) |
 | [Compiler wrapper symlinks naming convenction.](https://github.com/AFLplusplus/AFLplusplus/issues/1926) 💬 3 | [AFLplusplus/AFLplusplus](https://github.com/AFLplusplus/AFLplusplus) | 6.9k | 🟡 help wanted | 2026-11-18 | [📘 guide](https://github.com/AFLplusplus/AFLplusplus/blob/HEAD/CONTRIBUTING.md) |
 | [Document the SPSel = 0 / SP_EL0 requirement of the ARMv8-A ports](https://github.com/eclipse-threadx/threadx/issues/703) 💬 1 | [eclipse-threadx/threadx](https://github.com/eclipse-threadx/threadx) | 3.6k | 🟡 help wanted | 2026-11-18 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/eclipse-threadx/threadx/blob/HEAD/CONTRIBUTING.md) |
@@ -47,7 +46,6 @@
 | [\[Bug\] Waiting buffer overflow drops all queued key events, even with default tap-hold settings](https://github.com/qmk/qmk_firmware/issues/26589) | [qmk/qmk_firmware](https://github.com/qmk/qmk_firmware) | 20.8k | 🟡 help wanted | 2026-11-17 |  |
 | [\[Bug\] Ploopy Classic scrolls erratically and erroneously during mouse movement after reconnect](https://github.com/qmk/qmk_firmware/issues/16567) 💬 11 | [qmk/qmk_firmware](https://github.com/qmk/qmk_firmware) | 20.8k | 🟡 help wanted | 2026-11-17 |  |
 | [New Feature Suggestion: Custom Search Path & Preview in Command Palette](https://github.com/microsoft/PowerToys/issues/40379) 💬 3 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 141.5k | 🟡 help wanted | 2026-11-16 | [📘 guide](https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md) |
-| ['SET_POINT_SIZE' commands received within a BEGIN/END block should be ignored but are handled](https://github.com/xemu-project/xemu/issues/3173) 💬 1 | [xemu-project/xemu](https://github.com/xemu-project/xemu) | 4.3k | 🟢 beginner | 2026-11-15 | [📘 guide](https://github.com/xemu-project/xemu/blob/HEAD/CONTRIBUTING.md) |
 | [Razer Kraken V4 Pro (1532:0568): protocol documented, working reference tool, looking for guidance on driver l](https://github.com/openrazer/openrazer/issues/2965) 💬 1 | [openrazer/openrazer](https://github.com/openrazer/openrazer) | 4.6k | 🟡 help wanted | 2026-11-14 |  |
 | [Windows x64: upper halves of ymm6-ymm15 are zeroed when the app passes through the dispatcher](https://github.com/DynamoRIO/dynamorio/issues/8256) | [DynamoRIO/dynamorio](https://github.com/DynamoRIO/dynamorio) | 3.2k | 🟡 help wanted | 2026-11-13 | ✍️ CLA · [📘 guide](https://github.com/DynamoRIO/dynamorio/blob/HEAD/CONTRIBUTING.md) |
 | [Tap to change page](https://github.com/pwmt/zathura/issues/938) 💬 5 | [pwmt/zathura](https://github.com/pwmt/zathura) | 3.4k | 🟡 help wanted | 2026-11-12 |  |
