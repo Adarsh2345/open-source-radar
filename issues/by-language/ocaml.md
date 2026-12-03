@@ -1,10 +1,10 @@
 # OCaml issues
 
-**12** open issues (10 labeled for beginners) across **7** active OCaml projects.
+**11** open issues (9 labeled for beginners) across **6** active OCaml projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/ocaml.xml)
 
-> Updated automatically on **2026-12-02 15:16 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-03 19:41 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,7 +12,6 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [Locate fails with "Several source files…" on OCaml 5.5: 'cmt_source_digest' is now BLAKE128, but candidates ar](https://github.com/ocaml/merlin/issues/2173) 💬 1 | [ocaml/merlin](https://github.com/ocaml/merlin) | 1.7k | 🟢 beginner | 2026-12-02 | [📘 guide](https://github.com/ocaml/merlin/blob/HEAD/CONTRIBUTING.md) |
 | [SSReflect rewrite cannot rewrite with unfolded definition of setoid](https://github.com/rocq-prover/rocq/issues/7693) 💬 5 | [rocq-prover/rocq](https://github.com/rocq-prover/rocq) | 5.7k | 🟡 help wanted | 2026-11-15 | 📄 AI policy · [📘 guide](https://github.com/rocq-prover/rocq/blob/HEAD/CONTRIBUTING.md) |
 | [CoqIDE input mode broken sometimes?](https://github.com/rocq-prover/rocq/issues/14501) 💬 49 | [rocq-prover/rocq](https://github.com/rocq-prover/rocq) | 5.7k | 🟡 help wanted | 2026-11-02 | 📄 AI policy · [📘 guide](https://github.com/rocq-prover/rocq/blob/HEAD/CONTRIBUTING.md) |
 | [\[wish\] coq_makefile flag -findlib-package dep](https://github.com/rocq-prover/rocq/issues/15660) 💬 2 | [rocq-prover/rocq](https://github.com/rocq-prover/rocq) | 5.7k | 🟢 beginner | 2026-11-01 | 📄 AI policy · [📘 guide](https://github.com/rocq-prover/rocq/blob/HEAD/CONTRIBUTING.md) |

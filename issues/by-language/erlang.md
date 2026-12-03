@@ -1,10 +1,10 @@
 # Erlang issues
 
-**23** open issues (0 labeled for beginners) across **1** active Erlang projects.
+**23** open issues (0 labeled for beginners) across **2** active Erlang projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/erlang.xml)
 
-> Updated automatically on **2026-12-02 15:16 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-03 19:41 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,10 +12,10 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Count invalid PROXY protocol headers separately in listener shutdown_count](https://github.com/emqx/emqx/issues/20335) | [emqx/emqx](https://github.com/emqx/emqx) | 17k | 🟡 help wanted | 2026-12-03 | ⚠️ AI restricted · [📘 guide](https://github.com/emqx/emqx/blob/HEAD/CONTRIBUTING.md) |
 | [A port opened with exit_status closes with epipe and never sends {exit_status, N} when a write finds its progr](https://github.com/erlang/otp/issues/12233) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-11-23 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [SIGTERM sent to a port program's os_pid right after open_port/2 returns is silently discarded](https://github.com/erlang/otp/issues/12234) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-11-23 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [erlang:disconnect_node/1 blocks net_kernel, and every tick and connection with it, until the connection's cont](https://github.com/erlang/otp/issues/12266) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-11-23 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
-| [ssl:format_error/1 gives "Invalid TLS option" for a certfile or keyfile ssl:listen cannot read](https://github.com/erlang/otp/issues/12211) 💬 1 | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-11-16 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [Windows: a port with exit_status can lose a child's output that is still in the pipe when the child exits](https://github.com/erlang/otp/issues/12170) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-11-16 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [erl_child_setup: "failed with error 32 on line 284" when the emulator dies while a port is starting](https://github.com/erlang/otp/issues/12203) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-11-16 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [SIGTERM sent in the emulator's first ~250 ms is silently ignored](https://github.com/erlang/otp/issues/12204) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-11-16 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
