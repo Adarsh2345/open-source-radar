@@ -2,7 +2,7 @@
 
 **58** open issues (24 labeled for beginners) across **12** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `trading`.
 
-> Updated automatically on **2026-12-05 00:34 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-05 15:03 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -10,6 +10,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [spurious 'X509_PUBKEY_get0()' decode error on 'X509_REQ_dup' with null provider](https://github.com/openssl/openssl/issues/20187) 💬 4 | [openssl/openssl](https://github.com/openssl/openssl) | 31.6k | 🟡 help wanted | 2026-12-05 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [EC_GROUP_set_generator() accepts singular curves — no discriminant validation](https://github.com/openssl/openssl/issues/31553) 💬 2 | [openssl/openssl](https://github.com/openssl/openssl) | 31.6k | 🟡 help wanted | 2026-12-04 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [asn1_item_print_ctx treats (Z)LONG like a pointer rather than implicitly embedded](https://github.com/openssl/openssl/issues/27823) 💬 7 | [openssl/openssl](https://github.com/openssl/openssl) | 31.6k | 🟡 help wanted | 2026-12-04 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | ['openssl speed -bytes &lt;non-block size&gt;' for &lt;a block cipher in a block-based mode of operation&gt; does not handl](https://github.com/openssl/openssl/issues/31825) 💬 3 | [openssl/openssl](https://github.com/openssl/openssl) | 31.6k | 🟢 beginner | 2026-12-03 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
@@ -24,7 +25,6 @@
 | [Create externally loadable provider for PQC algorithms](https://github.com/openssl/openssl/issues/26649) 💬 10 | [openssl/openssl](https://github.com/openssl/openssl) | 31.6k | 🟡 help wanted | 2026-12-02 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [LNK2019: unresolved external symbol __dtoul3_legacy](https://github.com/openssl/openssl/issues/27701) 💬 7 | [openssl/openssl](https://github.com/openssl/openssl) | 31.6k | 🟡 help wanted | 2026-12-02 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [Bug in "crypto/cversion.c"?](https://github.com/openssl/openssl/issues/28330) 💬 4 | [openssl/openssl](https://github.com/openssl/openssl) | 31.6k | 🟡 help wanted | 2026-12-02 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
-| [Make 'X509_LOOKUP_{file,hash_dir}' skip over any PKEY, PUBKEY, and/or PARAMS in PEM input](https://github.com/openssl/openssl/issues/28491) 💬 1 | [openssl/openssl](https://github.com/openssl/openssl) | 31.6k | 🟡 help wanted | 2026-12-02 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [Bug: Reduce repr for checkoutInfo & checkoutLineInfo](https://github.com/saleor/saleor/issues/15123) 💬 9 | [saleor/saleor](https://github.com/saleor/saleor) | 23.6k | 🟢 beginner | 2026-11-30 | [📘 guide](https://github.com/saleor/saleor/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\]: Enable Banking with "imagin / CaixaBank" bank linking fails on desktop but works on mobile browser](https://github.com/actualbudget/actual/issues/8326) 💬 9 | [actualbudget/actual](https://github.com/actualbudget/actual) | 30.7k | 🟡 help wanted | 2026-11-27 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [Syncing archive node from era files](https://github.com/ethereum/go-ethereum/issues/35354) 💬 6 | [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) | 51.5k | 🟡 help wanted | 2026-11-24 | [📘 guide](https://github.com/ethereum/go-ethereum/blob/HEAD/.github/CONTRIBUTING.md) |
