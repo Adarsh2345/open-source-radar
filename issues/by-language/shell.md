@@ -1,10 +1,10 @@
 # Shell issues
 
-**86** open issues (34 labeled for beginners) across **48** active Shell projects.
+**85** open issues (34 labeled for beginners) across **47** active Shell projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/shell.xml)
 
-> Updated automatically on **2026-12-05 15:03 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-05 23:57 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,11 +12,11 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [Certain VST GUIs not functioning right](https://github.com/shibco/ableton-linux/issues/379) 💬 7 | [shibco/ableton-linux](https://github.com/shibco/ableton-linux) | 976 | 🟡 help wanted | 2026-12-05 |  |
+| [Certain VST GUIs not functioning right](https://github.com/shibco/ableton-linux/issues/379) 💬 7 | [shibco/ableton-linux](https://github.com/shibco/ableton-linux) | 979 | 🟡 help wanted | 2026-12-05 |  |
 | [Add optional auto-update feature](https://github.com/marlonrichert/zsh-snap/issues/102) 💬 5 | [marlonrichert/zsh-snap](https://github.com/marlonrichert/zsh-snap) | 1.6k | 🟡 help wanted | 2026-12-04 |  |
 | [Handle moved or deleted repos](https://github.com/marlonrichert/zsh-snap/issues/155) | [marlonrichert/zsh-snap](https://github.com/marlonrichert/zsh-snap) | 1.6k | 🟢 beginner | 2026-12-04 |  |
 | [Automation for promoting changes from main to stable](https://github.com/ublue-os/aurora/issues/3390) | [ublue-os/aurora](https://github.com/ublue-os/aurora) | 852 | 🟡 help wanted | 2026-12-04 | [📘 guide](https://github.com/ublue-os/aurora/blob/HEAD/CONTRIBUTING.md) |
-| [Help wanted: add support for more coding-agent hosts](https://github.com/orwa-mahmoud/nightshift/issues/349) | [orwa-mahmoud/nightshift](https://github.com/orwa-mahmoud/nightshift) | 691 | 🟡 help wanted | 2026-12-04 | [📘 guide](https://github.com/orwa-mahmoud/nightshift/blob/HEAD/CONTRIBUTING.md) |
+| [Help wanted: add support for more coding-agent hosts](https://github.com/orwa-mahmoud/nightshift/issues/349) | [orwa-mahmoud/nightshift](https://github.com/orwa-mahmoud/nightshift) | 694 | 🟡 help wanted | 2026-12-04 | [📘 guide](https://github.com/orwa-mahmoud/nightshift/blob/HEAD/CONTRIBUTING.md) |
 | [Add typing to grimoirelab-core](https://github.com/chaoss/grimoirelab/issues/895) 💬 2 | [chaoss/grimoirelab](https://github.com/chaoss/grimoirelab) | 643 | 🟢 beginner | 2026-12-03 | [📘 guide](https://github.com/chaoss/grimoirelab/blob/HEAD/CONTRIBUTING.md) |
 | [Leaks user passwords via parameter expansion of variables in command arguments and command substitution](https://github.com/Macjutsu/super/issues/301) 💬 5 | [Macjutsu/super](https://github.com/Macjutsu/super) | 910 | 🟡 help wanted | 2026-12-01 |  |
 | [Support for devuan Linux](https://github.com/mkasberg/ghostty-ubuntu/issues/254) | [mkasberg/ghostty-ubuntu](https://github.com/mkasberg/ghostty-ubuntu) | 1.3k | 🟢 beginner | 2026-11-30 |  |
@@ -33,10 +33,10 @@
 | [Build for 'dm1q' Samsung Galaxy S23 has never worked](https://github.com/lineageos4microg/docker-lineage-cicd/issues/947) 💬 5 | [lineageos4microg/docker-lineage-cicd](https://github.com/lineageos4microg/docker-lineage-cicd) | 558 | 🟡 help wanted | 2026-11-11 |  |
 | [Compatible with UOS / deepin operating systems](https://github.com/mkasberg/ghostty-ubuntu/issues/234) | [mkasberg/ghostty-ubuntu](https://github.com/mkasberg/ghostty-ubuntu) | 1.3k | 🟢 beginner | 2026-11-08 |  |
 | [Issue ghostty on Parrot OS](https://github.com/mkasberg/ghostty-ubuntu/issues/235) | [mkasberg/ghostty-ubuntu](https://github.com/mkasberg/ghostty-ubuntu) | 1.3k | 🟢 beginner | 2026-11-08 |  |
-| [moving prefix to a new linux install](https://github.com/shibco/ableton-linux/issues/367) 💬 1 | [shibco/ableton-linux](https://github.com/shibco/ableton-linux) | 976 | 🟡 help wanted | 2026-11-08 |  |
+| [moving prefix to a new linux install](https://github.com/shibco/ableton-linux/issues/367) 💬 1 | [shibco/ableton-linux](https://github.com/shibco/ableton-linux) | 979 | 🟡 help wanted | 2026-11-08 |  |
 | [evals: contribute pinned Hermes CLI file-only recovery receipts](https://github.com/OthmanAdi/planning-with-files/issues/371) | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 28.4k | 🟡 help wanted | 2026-11-07 | [📘 guide](https://github.com/OthmanAdi/planning-with-files/blob/HEAD/CONTRIBUTING.md) |
 | [Notebookbar tooltips: Allow custom tooltips](https://github.com/CollaboraOnline/online/issues/10044) 💬 2 | [CollaboraOnline/online](https://github.com/CollaboraOnline/online) | 3.4k | 🟡 help wanted | 2026-11-06 | 📄 AI policy · 🔏 DCO · [📘 guide](https://github.com/CollaboraOnline/online/blob/HEAD/CONTRIBUTING.md) |
-| [Problem with transferring ableton-linux install to wires.](https://github.com/shibco/ableton-linux/issues/365) 💬 2 | [shibco/ableton-linux](https://github.com/shibco/ableton-linux) | 976 | 🟡 help wanted | 2026-11-06 |  |
+| [Problem with transferring ableton-linux install to wires.](https://github.com/shibco/ableton-linux/issues/365) 💬 2 | [shibco/ableton-linux](https://github.com/shibco/ableton-linux) | 979 | 🟡 help wanted | 2026-11-06 |  |
 | [Can you please do for GetX](https://github.com/evanca/flutter-ai-rules/issues/2) 💬 1 | [evanca/flutter-ai-rules](https://github.com/evanca/flutter-ai-rules) | 678 | 🟢 beginner | 2026-11-05 |  |
 | [Add Basalt](https://github.com/awesome-lists/awesome-bash/issues/119) 💬 1 | [awesome-lists/awesome-bash](https://github.com/awesome-lists/awesome-bash) | 10.2k | 🟡 help wanted | 2026-11-03 |  |
 | [\[Cinnamon 6.6.7\] Missing icons](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/issues/4239) 💬 2 | [PapirusDevelopmentTeam/papirus-icon-theme](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) | 8.3k | 🟡 help wanted | 2026-11-02 |  |
@@ -50,10 +50,9 @@
 | [experiment with gnome os zswap-generator and replace zram-generator](https://github.com/ublue-os/aurora/issues/3104) | [ublue-os/aurora](https://github.com/ublue-os/aurora) | 852 | 🟡 help wanted | 2026-10-27 | [📘 guide](https://github.com/ublue-os/aurora/blob/HEAD/CONTRIBUTING.md) |
 | [cr index does not remove old releases that no longer exist.](https://github.com/helm/chart-releaser-action/issues/145) 💬 1 | [helm/chart-releaser-action](https://github.com/helm/chart-releaser-action) | 668 | 🟡 help wanted | 2026-10-27 |  |
 | [Spreadsheets: Insert row below](https://github.com/Euro-Office/DocumentServer/issues/225) 💬 4 | [Euro-Office/DocumentServer](https://github.com/Euro-Office/DocumentServer) | 1.9k | 🟢 beginner | 2026-10-26 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/Euro-Office/DocumentServer/blob/HEAD/CONTRIBUTING.md) |
-| [Renegade X Using HTTPS](https://github.com/uklans/cache-domains/issues/232) 💬 12 | [uklans/cache-domains](https://github.com/uklans/cache-domains) | 704 | 🟡 help wanted | 2026-10-25 |  |
+| [Renegade X Using HTTPS](https://github.com/uklans/cache-domains/issues/232) 💬 12 | [uklans/cache-domains](https://github.com/uklans/cache-domains) | 705 | 🟡 help wanted | 2026-10-25 |  |
 | [PCIe Gen 3/4 support](https://github.com/amoghmunikote/cmpunlocker/issues/9) 💬 20 | [amoghmunikote/cmpunlocker](https://github.com/amoghmunikote/cmpunlocker) | 985 | 🟡 help wanted | 2026-10-24 | [📘 guide](https://github.com/amoghmunikote/cmpunlocker/blob/HEAD/docs/CONTRIBUTING.md) |
 | [\[Swift\] Initial support](https://github.com/sublimehq/Packages/issues/3918) 💬 8 | [sublimehq/Packages](https://github.com/sublimehq/Packages) | 3k | 🟡 help wanted | 2026-10-23 |  |
-| [Release dependency management improvements umbrella](https://github.com/kubernetes/sig-release/issues/601) 💬 26 | [kubernetes/sig-release](https://github.com/kubernetes/sig-release) | 644 | 🟡 help wanted | 2026-10-22 | ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/kubernetes/sig-release/blob/HEAD/CONTRIBUTING.md) |
 | [Re-measure the native-Windows headless hang (#6) on agy 1.4.x](https://github.com/yuting0624/antigravity-for-claude-code/issues/88) 💬 1 | [yuting0624/antigravity-for-claude-code](https://github.com/yuting0624/antigravity-for-claude-code) | 565 | 🟢 beginner | 2026-10-19 | [📘 guide](https://github.com/yuting0624/antigravity-for-claude-code/blob/HEAD/CONTRIBUTING.md) |
 | [\[FEATURE\] Expose metrics of data plane's underlying components including share manager/nfs ganesha and spdk da](https://github.com/longhorn/longhorn/issues/12046) | [longhorn/longhorn](https://github.com/longhorn/longhorn) | 8.1k | 🟡 help wanted | 2026-10-14 | 🔏 DCO · [📘 guide](https://github.com/longhorn/longhorn/blob/HEAD/CONTRIBUTING.md) |
 | [Video Thumbnails Failing to Generate on NextCloud Snap](https://github.com/nextcloud-snap/nextcloud-snap/issues/1327) 💬 61 | [nextcloud-snap/nextcloud-snap](https://github.com/nextcloud-snap/nextcloud-snap) | 1.8k | 🟡 help wanted | 2026-10-08 | [📘 guide](https://github.com/nextcloud-snap/nextcloud-snap/blob/HEAD/CONTRIBUTING.md) |
@@ -94,7 +93,7 @@
 | [welcome page - security question](https://github.com/Euro-Office/DocumentServer/issues/183) 💬 2 | [Euro-Office/DocumentServer](https://github.com/Euro-Office/DocumentServer) | 1.9k | 🟢 beginner | 2026-07-03 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/Euro-Office/DocumentServer/blob/HEAD/CONTRIBUTING.md) |
 | ["🙋 问题交流。。。 \| 设备别名可否保存到/etc/config/wechatpush里](https://github.com/tty228/luci-app-wechatpush/issues/404) | [tty228/luci-app-wechatpush](https://github.com/tty228/luci-app-wechatpush) | 1.4k | 🟡 help wanted | 2026-06-30 |  |
 | [bug? Cancel/Exclude object in Fluidd not working correctly](https://github.com/OpenNeptune3D/OpenNept4une/issues/287) 💬 5 | [OpenNeptune3D/OpenNept4une](https://github.com/OpenNeptune3D/OpenNept4une) | 697 | 🟡 help wanted | 2026-06-28 |  |
-| [App Request: TBlock & TBlock GUI](https://github.com/wimpysworld/deb-get/issues/1915) | [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get) | 1.8k | 🟢 beginner | 2026-06-24 | [📘 guide](https://github.com/wimpysworld/deb-get/blob/HEAD/CONTRIBUTING.md) |
+| [App Request: TBlock & TBlock GUI](https://github.com/wimpysworld/deb-get/issues/1915) | [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get) | 1.8k | 🟢 beginner | 2026-06-24 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/wimpysworld/deb-get/blob/HEAD/CONTRIBUTING.md) |
 | ["🙋 问题交流。。。 openwrt 25.12无法推送ipv4变动后的ip](https://github.com/tty228/luci-app-wechatpush/issues/402) 💬 1 | [tty228/luci-app-wechatpush](https://github.com/tty228/luci-app-wechatpush) | 1.4k | 🟡 help wanted | 2026-06-21 |  |
 | ["🙋 问题交流。。。 \| \[Question\] Some question..."昨天刷新固件，把wrtbwmon删除了，推送的数据，还提有【 总流量 】](https://github.com/tty228/luci-app-wechatpush/issues/401) | [tty228/luci-app-wechatpush](https://github.com/tty228/luci-app-wechatpush) | 1.4k | 🟡 help wanted | 2026-06-12 |  |
 | [Containerization with Podman](https://github.com/Euro-Office/DocumentServer/issues/54) 💬 3 | [Euro-Office/DocumentServer](https://github.com/Euro-Office/DocumentServer) | 1.9k | 🟢 beginner | 2026-06-11 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/Euro-Office/DocumentServer/blob/HEAD/CONTRIBUTING.md) |
