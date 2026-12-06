@@ -1,8 +1,8 @@
 # Finance and Web3 issues
 
-**58** open issues (26 labeled for beginners) across **13** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `trading`.
+**59** open issues (26 labeled for beginners) across **13** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `trading`.
 
-> Updated automatically on **2026-12-05 23:57 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-06 15:07 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -23,6 +23,7 @@
 | [Deprecate EVP_BytesToKey()](https://github.com/openssl/openssl/issues/27618) 💬 11 | [openssl/openssl](https://github.com/openssl/openssl) | 31.6k | 🟡 help wanted | 2026-12-02 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [OpenSSL 3.4.1 is crashing at startup under WOA (Windows on ARM - arm64 Windows)](https://github.com/openssl/openssl/issues/27724) 💬 5 | [openssl/openssl](https://github.com/openssl/openssl) | 31.6k | 🟡 help wanted | 2026-12-02 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [Create externally loadable provider for PQC algorithms](https://github.com/openssl/openssl/issues/26649) 💬 10 | [openssl/openssl](https://github.com/openssl/openssl) | 31.6k | 🟡 help wanted | 2026-12-02 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
+| [LNK2019: unresolved external symbol __dtoul3_legacy](https://github.com/openssl/openssl/issues/27701) 💬 7 | [openssl/openssl](https://github.com/openssl/openssl) | 31.6k | 🟡 help wanted | 2026-12-02 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [Bug: Reduce repr for checkoutInfo & checkoutLineInfo](https://github.com/saleor/saleor/issues/15123) 💬 9 | [saleor/saleor](https://github.com/saleor/saleor) | 23.6k | 🟢 beginner | 2026-11-30 | [📘 guide](https://github.com/saleor/saleor/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\]: Enable Banking with "imagin / CaixaBank" bank linking fails on desktop but works on mobile browser](https://github.com/actualbudget/actual/issues/8326) 💬 9 | [actualbudget/actual](https://github.com/actualbudget/actual) | 30.7k | 🟡 help wanted | 2026-11-27 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [Syncing archive node from era files](https://github.com/ethereum/go-ethereum/issues/35354) 💬 6 | [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) | 51.5k | 🟡 help wanted | 2026-11-24 | [📘 guide](https://github.com/ethereum/go-ethereum/blob/HEAD/.github/CONTRIBUTING.md) |

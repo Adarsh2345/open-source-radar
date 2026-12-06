@@ -1,10 +1,10 @@
 # Erlang issues
 
-**22** open issues (0 labeled for beginners) across **1** active Erlang projects.
+**23** open issues (0 labeled for beginners) across **1** active Erlang projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/erlang.xml)
 
-> Updated automatically on **2026-12-05 23:57 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-06 15:07 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -34,3 +34,4 @@
 | [asn1: BER decoding accepts empty and redundant INTEGER and ENUMERATED contents](https://github.com/erlang/otp/issues/11850) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [asn1: a REAL component equal to its DEFAULT is always encoded](https://github.com/erlang/otp/issues/11887) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [asn1: PER encodes a DEFAULT extension addition whose value equals the default](https://github.com/erlang/otp/issues/11886) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
+| [asn1: BER code for a component relation constraint inside a CHOICE uses an unbound ObjFun](https://github.com/erlang/otp/issues/11885) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
