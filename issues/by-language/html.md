@@ -1,10 +1,10 @@
 # HTML issues
 
-**80** open issues (31 labeled for beginners) across **28** active HTML projects.
+**76** open issues (28 labeled for beginners) across **26** active HTML projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/html.xml)
 
-> Updated automatically on **2026-12-07 00:04 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-07 17:47 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,10 +12,8 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [test: a stop_nodes() failure in shutdown() ends the script on a traceback and skips the failure summary](https://github.com/gridcoin-community/Gridcoin-Research/issues/3628) | [gridcoin-community/Gridcoin-Research](https://github.com/gridcoin-community/Gridcoin-Research) | 613 | 🟢 beginner | 2026-12-06 | [📘 guide](https://github.com/gridcoin-community/Gridcoin-Research/blob/HEAD/CONTRIBUTING.md) |
 | [Photo intake: support HEIC photos (iPhone) without exporting first](https://github.com/feimacode/open-design-agent-kit/issues/223) | [feimacode/open-design-agent-kit](https://github.com/feimacode/open-design-agent-kit) | 1.2k | 🟡 help wanted | 2026-12-05 | [📘 guide](https://github.com/feimacode/open-design-agent-kit/blob/HEAD/CONTRIBUTING.md) |
 | [Gallery: contribute a photo book spread to awesome-open-design](https://github.com/feimacode/open-design-agent-kit/issues/222) | [feimacode/open-design-agent-kit](https://github.com/feimacode/open-design-agent-kit) | 1.2k | 🟢 beginner | 2026-12-05 | [📘 guide](https://github.com/feimacode/open-design-agent-kit/blob/HEAD/CONTRIBUTING.md) |
-| [Docs: add photo album prompts to "Prompts to try"](https://github.com/feimacode/open-design-agent-kit/issues/219) | [feimacode/open-design-agent-kit](https://github.com/feimacode/open-design-agent-kit) | 1.2k | 🟢 beginner | 2026-12-05 | [📘 guide](https://github.com/feimacode/open-design-agent-kit/blob/HEAD/CONTRIBUTING.md) |
 | [Photo book: add a print profile for another printer that takes PDFs](https://github.com/feimacode/open-design-agent-kit/issues/218) | [feimacode/open-design-agent-kit](https://github.com/feimacode/open-design-agent-kit) | 1.2k | 🟡 help wanted | 2026-12-05 | [📘 guide](https://github.com/feimacode/open-design-agent-kit/blob/HEAD/CONTRIBUTING.md) |
 | [Gallery: contribute a business card design to awesome-open-design](https://github.com/feimacode/open-design-agent-kit/issues/147) | [feimacode/open-design-agent-kit](https://github.com/feimacode/open-design-agent-kit) | 1.2k | 🟢 beginner | 2026-12-05 | [📘 guide](https://github.com/feimacode/open-design-agent-kit/blob/HEAD/CONTRIBUTING.md) |
 | [Really remove pictures when deleted by admins/moderators](https://github.com/openfoodfacts/openfoodfacts-server/issues/6240) 💬 6 | [openfoodfacts/openfoodfacts-server](https://github.com/openfoodfacts/openfoodfacts-server) | 1.2k | 🟢 beginner | 2026-12-05 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/openfoodfacts/openfoodfacts-server/blob/HEAD/CONTRIBUTING.md) |
@@ -90,5 +88,3 @@
 | [Add FishAudio as a selectable TTS provider for narration](https://github.com/nexu-io/html-video/issues/53) 💬 2 | [nexu-io/html-video](https://github.com/nexu-io/html-video) | 5k | 🟡 help wanted | 2026-06-15 | ✍️ CLA · [📘 guide](https://github.com/nexu-io/html-video/blob/HEAD/CONTRIBUTING.md) |
 | [Windows build fails due to 'chmod' command not recognized](https://github.com/nexu-io/html-video/issues/27) 💬 10 | [nexu-io/html-video](https://github.com/nexu-io/html-video) | 5k | 🟢 beginner | 2026-06-13 | ✍️ CLA · [📘 guide](https://github.com/nexu-io/html-video/blob/HEAD/CONTRIBUTING.md) |
 | [Moving away from Anki](https://github.com/badlydrawnrob/anki/issues/181) | [badlydrawnrob/anki](https://github.com/badlydrawnrob/anki) | 941 | 🟡 help wanted | 2026-06-12 |  |
-| [Develop example of a datagrid with advanced, spreadsheet-like features](https://github.com/w3c/aria-practices/issues/155) 💬 19 | [w3c/aria-practices](https://github.com/w3c/aria-practices) | 1.4k | 🟡 help wanted | 2026-06-10 | [📘 guide](https://github.com/w3c/aria-practices/blob/HEAD/CONTRIBUTING.md) |
-| [\[Worlds Without Number\] Text is barely readable/showing the wrong color in the roll macro window](https://github.com/Roll20/roll20-character-sheets/issues/13773) 💬 3 | [Roll20/roll20-character-sheets](https://github.com/Roll20/roll20-character-sheets) | 1.2k | 🟢 beginner | 2026-06-10 |  |
