@@ -1,10 +1,10 @@
 # JavaScript issues
 
-**154** open issues (57 labeled for beginners) across **60** active JavaScript projects.
+**154** open issues (56 labeled for beginners) across **59** active JavaScript projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/javascript.xml)
 
-> Updated automatically on **2026-12-06 15:07 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-07 00:04 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,9 +12,10 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [Use Android Phone Camera as a USB Webcam in PhoneBox](https://github.com/ersinkoc/phonebox/issues/1324) 💬 3 | [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | 12.8k | 🟡 help wanted | 2026-12-06 | [📘 guide](https://github.com/ersinkoc/phonebox/blob/HEAD/CONTRIBUTING.md) |
-| [Android panel dies overnight: WebView renderer memory grows ~25 MB/h until it is killed, app does not recover](https://github.com/ersinkoc/phonebox/issues/1335) 💬 1 | [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | 12.8k | 🟡 help wanted | 2026-12-06 | [📘 guide](https://github.com/ersinkoc/phonebox/blob/HEAD/CONTRIBUTING.md) |
-| [Zoom on Windows: meeting state and mute / video / leave keys (local, no account)](https://github.com/ersinkoc/phonebox/issues/1331) 💬 1 | [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | 12.8k | 🟡 help wanted | 2026-12-06 | [📘 guide](https://github.com/ersinkoc/phonebox/blob/HEAD/CONTRIBUTING.md) |
+| [Allow preview on a specific device](https://github.com/ersinkoc/phonebox/issues/1320) 💬 4 | [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | 13.1k | 🟡 help wanted | 2026-12-06 | [📘 guide](https://github.com/ersinkoc/phonebox/blob/HEAD/CONTRIBUTING.md) |
+| [Full Android TV / Fire TV remote (D-pad) navigation & AOD exit support](https://github.com/ersinkoc/phonebox/issues/1321) 💬 3 | [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | 13.1k | 🟡 help wanted | 2026-12-06 | [📘 guide](https://github.com/ersinkoc/phonebox/blob/HEAD/CONTRIBUTING.md) |
+| [Use Android Phone Camera as a USB Webcam in PhoneBox](https://github.com/ersinkoc/phonebox/issues/1324) 💬 3 | [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | 13.1k | 🟡 help wanted | 2026-12-06 | [📘 guide](https://github.com/ersinkoc/phonebox/blob/HEAD/CONTRIBUTING.md) |
+| [Zoom on Windows: meeting state and mute / video / leave keys (local, no account)](https://github.com/ersinkoc/phonebox/issues/1331) 💬 1 | [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | 13.1k | 🟡 help wanted | 2026-12-06 | [📘 guide](https://github.com/ersinkoc/phonebox/blob/HEAD/CONTRIBUTING.md) |
 | [Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/GOVERNANCE.md](https://github.com/stdlib-js/stdlib/issues/17025) 💬 2 | [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | 6k | 🟢 beginner | 2026-12-06 | 🤖 disclose AI use · [📘 guide](https://github.com/stdlib-js/stdlib/blob/HEAD/CONTRIBUTING.md) |
 | [Long list of errors with Cordova-IOS on a new app install](https://github.com/meteor/meteor/issues/12682) 💬 5 | [meteor/meteor](https://github.com/meteor/meteor) | 44.8k | 🟡 help wanted | 2026-12-05 | ✍️ CLA · [📘 guide](https://github.com/meteor/meteor/blob/HEAD/CONTRIBUTING.md) |
 | [Module imports not working properly](https://github.com/meteor/meteor/issues/13737) 💬 16 | [meteor/meteor](https://github.com/meteor/meteor) | 44.8k | 🟡 help wanted | 2026-12-05 | ✍️ CLA · [📘 guide](https://github.com/meteor/meteor/blob/HEAD/CONTRIBUTING.md) |
@@ -63,7 +64,6 @@
 | [\[Bug\]: Click causes black screen and unresponsiveness](https://github.com/hovancik/stretchly/issues/1860) 💬 2 | [hovancik/stretchly](https://github.com/hovancik/stretchly) | 6.7k | 🟡 help wanted | 2026-11-03 | 🤖 disclose AI use · [📘 guide](https://github.com/hovancik/stretchly/blob/HEAD/CONTRIBUTING.md) |
 | [Nested derivatives fail](https://github.com/josdejong/mathjs/issues/3528) 💬 4 | [josdejong/mathjs](https://github.com/josdejong/mathjs) | 15.1k | 🟡 help wanted | 2026-11-02 | 🤖 disclose AI use · [📘 guide](https://github.com/josdejong/mathjs/blob/HEAD/CONTRIBUTING.md) |
 | [Add react-virtual support](https://github.com/downshift-js/downshift/issues/1654) 💬 3 | [downshift-js/downshift](https://github.com/downshift-js/downshift) | 12.3k | 🟡 help wanted | 2026-11-02 | [📘 guide](https://github.com/downshift-js/downshift/blob/HEAD/CONTRIBUTING.md) |
-| [🇪🇸 Spanish (es) UI translation](https://github.com/jason5ng32/MyIP/issues/420) 💬 1 | [jason5ng32/MyIP](https://github.com/jason5ng32/MyIP) | 12.5k | 🟢 beginner | 2026-11-01 | [📘 guide](https://github.com/jason5ng32/MyIP/blob/HEAD/CONTRIBUTING.md) |
 | [Limitation: Windows ARM64: Extend fails – Virtual Display Driver rejected by Code Integrity (0x800B0109)](https://github.com/InukaAsith/TwinDesk/issues/14) 💬 2 | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) | 5.8k | 🟡 help wanted | 2026-11-01 | [📘 guide](https://github.com/InukaAsith/TwinDesk/blob/HEAD/CONTRIBUTING.md) |
 | [\[ACTION\]](https://github.com/PipedreamHQ/pipedream/issues/22372) | [PipedreamHQ/pipedream](https://github.com/PipedreamHQ/pipedream) | 11.8k | 🟢 beginner | 2026-10-29 | [📘 guide](https://github.com/PipedreamHQ/pipedream/blob/HEAD/CONTRIBUTING.md) |
 | [\[jsx-no-literals\] elementOverrides crashes on let without initializer](https://github.com/jsx-eslint/eslint-plugin-react/issues/4051) 💬 2 | [jsx-eslint/eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) | 9.3k | 🟡 help wanted | 2026-10-29 | [📘 guide](https://github.com/jsx-eslint/eslint-plugin-react/blob/HEAD/CONTRIBUTING.md) |

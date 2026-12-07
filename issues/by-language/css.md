@@ -1,10 +1,10 @@
 # CSS issues
 
-**34** open issues (33 labeled for beginners) across **3** active CSS projects.
+**33** open issues (32 labeled for beginners) across **3** active CSS projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/css.xml)
 
-> Updated automatically on **2026-12-06 15:07 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-07 00:04 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -36,7 +36,6 @@
 | [Fork, Commit, Merge - Medium Issue (CoffeeScript)](https://github.com/fork-commit-merge/fork-commit-merge/issues/8748) | [fork-commit-merge/fork-commit-merge](https://github.com/fork-commit-merge/fork-commit-merge) | 526 | 🟢 beginner | 2026-12-01 | [📘 guide](https://github.com/fork-commit-merge/fork-commit-merge/blob/HEAD/CONTRIBUTING.md) |
 | [Fork, Commit, Merge - Easy Issue (Perl)](https://github.com/fork-commit-merge/fork-commit-merge/issues/8747) | [fork-commit-merge/fork-commit-merge](https://github.com/fork-commit-merge/fork-commit-merge) | 526 | 🟢 beginner | 2026-12-01 | [📘 guide](https://github.com/fork-commit-merge/fork-commit-merge/blob/HEAD/CONTRIBUTING.md) |
 | [Fork, Commit, Merge - Easy Issue (Vue)](https://github.com/fork-commit-merge/fork-commit-merge/issues/8746) | [fork-commit-merge/fork-commit-merge](https://github.com/fork-commit-merge/fork-commit-merge) | 526 | 🟢 beginner | 2026-12-01 | [📘 guide](https://github.com/fork-commit-merge/fork-commit-merge/blob/HEAD/CONTRIBUTING.md) |
-| [Fork, Commit, Merge - Easy Issue (Svelte)](https://github.com/fork-commit-merge/fork-commit-merge/issues/8745) | [fork-commit-merge/fork-commit-merge](https://github.com/fork-commit-merge/fork-commit-merge) | 526 | 🟢 beginner | 2026-12-01 | [📘 guide](https://github.com/fork-commit-merge/fork-commit-merge/blob/HEAD/CONTRIBUTING.md) |
 | [Link Checker Report](https://github.com/data-engineering-community/data-engineering-wiki/issues/184) | [data-engineering-community/data-engineering-wiki](https://github.com/data-engineering-community/data-engineering-wiki) | 2.1k | 🟢 beginner | 2026-11-30 | ⚠️ AI restricted · [📘 guide](https://github.com/data-engineering-community/data-engineering-wiki/blob/HEAD/CONTRIBUTING.md) |
 | [\[ICON REQUEST\]: Project IDX](https://github.com/devicons/devicon/issues/2392) | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-11-26 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |
 | [\[ICON REQUEST\]: Grails GORM](https://github.com/devicons/devicon/issues/2366) | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-11-25 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |

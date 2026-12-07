@@ -1,10 +1,10 @@
 # HTML issues
 
-**81** open issues (32 labeled for beginners) across **28** active HTML projects.
+**80** open issues (31 labeled for beginners) across **28** active HTML projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/html.xml)
 
-> Updated automatically on **2026-12-06 15:07 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-07 00:04 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -15,7 +15,6 @@
 | [test: a stop_nodes() failure in shutdown() ends the script on a traceback and skips the failure summary](https://github.com/gridcoin-community/Gridcoin-Research/issues/3628) | [gridcoin-community/Gridcoin-Research](https://github.com/gridcoin-community/Gridcoin-Research) | 613 | 🟢 beginner | 2026-12-06 | [📘 guide](https://github.com/gridcoin-community/Gridcoin-Research/blob/HEAD/CONTRIBUTING.md) |
 | [Photo intake: support HEIC photos (iPhone) without exporting first](https://github.com/feimacode/open-design-agent-kit/issues/223) | [feimacode/open-design-agent-kit](https://github.com/feimacode/open-design-agent-kit) | 1.2k | 🟡 help wanted | 2026-12-05 | [📘 guide](https://github.com/feimacode/open-design-agent-kit/blob/HEAD/CONTRIBUTING.md) |
 | [Gallery: contribute a photo book spread to awesome-open-design](https://github.com/feimacode/open-design-agent-kit/issues/222) | [feimacode/open-design-agent-kit](https://github.com/feimacode/open-design-agent-kit) | 1.2k | 🟢 beginner | 2026-12-05 | [📘 guide](https://github.com/feimacode/open-design-agent-kit/blob/HEAD/CONTRIBUTING.md) |
-| [VS Code walkthrough: add a step for making a photo book](https://github.com/feimacode/open-design-agent-kit/issues/221) | [feimacode/open-design-agent-kit](https://github.com/feimacode/open-design-agent-kit) | 1.2k | 🟢 beginner | 2026-12-05 | [📘 guide](https://github.com/feimacode/open-design-agent-kit/blob/HEAD/CONTRIBUTING.md) |
 | [Docs: add photo album prompts to "Prompts to try"](https://github.com/feimacode/open-design-agent-kit/issues/219) | [feimacode/open-design-agent-kit](https://github.com/feimacode/open-design-agent-kit) | 1.2k | 🟢 beginner | 2026-12-05 | [📘 guide](https://github.com/feimacode/open-design-agent-kit/blob/HEAD/CONTRIBUTING.md) |
 | [Photo book: add a print profile for another printer that takes PDFs](https://github.com/feimacode/open-design-agent-kit/issues/218) | [feimacode/open-design-agent-kit](https://github.com/feimacode/open-design-agent-kit) | 1.2k | 🟡 help wanted | 2026-12-05 | [📘 guide](https://github.com/feimacode/open-design-agent-kit/blob/HEAD/CONTRIBUTING.md) |
 | [Gallery: contribute a business card design to awesome-open-design](https://github.com/feimacode/open-design-agent-kit/issues/147) | [feimacode/open-design-agent-kit](https://github.com/feimacode/open-design-agent-kit) | 1.2k | 🟢 beginner | 2026-12-05 | [📘 guide](https://github.com/feimacode/open-design-agent-kit/blob/HEAD/CONTRIBUTING.md) |

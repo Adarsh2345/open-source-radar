@@ -1,10 +1,10 @@
 # Scala issues
 
-**31** open issues (14 labeled for beginners) across **16** active Scala projects.
+**32** open issues (14 labeled for beginners) across **17** active Scala projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/scala.xml)
 
-> Updated automatically on **2026-12-06 15:07 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-07 00:04 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Recorder: Record WebSocket Upgrade requests as ws.connect](https://github.com/gatling/gatling/issues/3595) 💬 1 | [gatling/gatling](https://github.com/gatling/gatling) | 7k | 🟡 help wanted | 2026-12-06 | [📘 guide](https://github.com/gatling/gatling/blob/HEAD/CONTRIBUTING.md) |
 | [perf: let a partial aggregate skip aggregation when it computes AVG](https://github.com/apache/datafusion-comet/issues/7791) 💬 2 | [apache/datafusion-comet](https://github.com/apache/datafusion-comet) | 1.3k | 🟡 help wanted | 2026-12-02 | ✍️ CLA · [📘 guide](https://github.com/apache/datafusion-comet/blob/HEAD/CONTRIBUTING.md) |
 | [perf: measure whether exporting the output schema with every native batch matters outside microbenchmarks](https://github.com/apache/datafusion-comet/issues/7790) 💬 1 | [apache/datafusion-comet](https://github.com/apache/datafusion-comet) | 1.3k | 🟡 help wanted | 2026-12-01 | ✍️ CLA · [📘 guide](https://github.com/apache/datafusion-comet/blob/HEAD/CONTRIBUTING.md) |
 | [Automate version discovery for bundled tools / tool modules](https://github.com/com-lihaoyi/mill/issues/7844) | [com-lihaoyi/mill](https://github.com/com-lihaoyi/mill) | 2.8k | 🟡 help wanted | 2026-11-12 |  |
