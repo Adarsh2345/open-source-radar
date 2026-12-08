@@ -1,10 +1,10 @@
 # HTML issues
 
-**76** open issues (28 labeled for beginners) across **26** active HTML projects.
+**79** open issues (28 labeled for beginners) across **26** active HTML projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/html.xml)
 
-> Updated automatically on **2026-12-07 17:47 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-08 06:23 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -40,10 +40,12 @@
 | [\[ja\] Translate docs/reference/access-authn-authz/authorization.md into Japanese](https://github.com/kubernetes/website/issues/58141) 💬 7 | [kubernetes/website](https://github.com/kubernetes/website) | 5.5k | 🟡 help wanted | 2026-10-30 | [📘 guide](https://github.com/kubernetes/website/blob/HEAD/CONTRIBUTING.md) |
 | [switch cutout for back body plate doesn't fit switch](https://github.com/nasa-jpl/open-source-rover/issues/499) 💬 1 | [nasa-jpl/open-source-rover](https://github.com/nasa-jpl/open-source-rover) | 9.8k | 🟡 help wanted | 2026-10-28 | [📘 guide](https://github.com/nasa-jpl/open-source-rover/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Gateway API: implement client cert verification \[experimental\]](https://github.com/projectcontour/contour/issues/6428) 💬 6 | [projectcontour/contour](https://github.com/projectcontour/contour) | 4k | 🟡 help wanted | 2026-10-28 | 🔏 DCO · [📘 guide](https://github.com/projectcontour/contour/blob/HEAD/CONTRIBUTING.md) |
+| [\[ja\] Translate docs/reference/access-authn-authz/certificate-signing-requests.md into Japanese](https://github.com/kubernetes/website/issues/58144) 💬 4 | [kubernetes/website](https://github.com/kubernetes/website) | 5.5k | 🟡 help wanted | 2026-10-27 | [📘 guide](https://github.com/kubernetes/website/blob/HEAD/CONTRIBUTING.md) |
 | [JWKS Async Fetch](https://github.com/projectcontour/contour/issues/6524) 💬 5 | [projectcontour/contour](https://github.com/projectcontour/contour) | 4k | 🟡 help wanted | 2026-10-27 | 🔏 DCO · [📘 guide](https://github.com/projectcontour/contour/blob/HEAD/CONTRIBUTING.md) |
 | [\[Marketplace\] Add Strapi plugin](https://github.com/ToolJet/ToolJet/issues/18232) 💬 8 | [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | 41.4k | 🟡 help wanted | 2026-10-23 | 🤖 disclose AI use · [📘 guide](https://github.com/ToolJet/ToolJet/blob/HEAD/CONTRIBUTING.md) |
 | [\[Marketplace\] Add Paddle plugin](https://github.com/ToolJet/ToolJet/issues/18235) 💬 2 | [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | 41.4k | 🟡 help wanted | 2026-10-23 | 🤖 disclose AI use · [📘 guide](https://github.com/ToolJet/ToolJet/blob/HEAD/CONTRIBUTING.md) |
 | [Service Worker Offline](https://github.com/TandoorRecipes/recipes/issues/621) 💬 6 | [TandoorRecipes/recipes](https://github.com/TandoorRecipes/recipes) | 8.8k | 🟢 beginner | 2026-10-23 |  |
+| [\[ja\] Translate docs/concepts/extend-kubernetes/compute-storage-net/device-plugins.md into Japanese](https://github.com/kubernetes/website/issues/58143) 💬 3 | [kubernetes/website](https://github.com/kubernetes/website) | 5.5k | 🟡 help wanted | 2026-10-23 | [📘 guide](https://github.com/kubernetes/website/blob/HEAD/CONTRIBUTING.md) |
 | [\[Marketplace\] Add Zoho Desk plugin](https://github.com/ToolJet/ToolJet/issues/18225) 💬 4 | [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | 41.4k | 🟡 help wanted | 2026-10-22 | 🤖 disclose AI use · [📘 guide](https://github.com/ToolJet/ToolJet/blob/HEAD/CONTRIBUTING.md) |
 | [\[Marketplace\] Add Zoho Inventory plugin](https://github.com/ToolJet/ToolJet/issues/18226) 💬 1 | [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | 41.4k | 🟡 help wanted | 2026-10-21 | 🤖 disclose AI use · [📘 guide](https://github.com/ToolJet/ToolJet/blob/HEAD/CONTRIBUTING.md) |
 | [\[Marketplace\] Add Chargebee plugin](https://github.com/ToolJet/ToolJet/issues/18234) 💬 2 | [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | 41.4k | 🟡 help wanted | 2026-10-21 | 🤖 disclose AI use · [📘 guide](https://github.com/ToolJet/ToolJet/blob/HEAD/CONTRIBUTING.md) |
@@ -60,6 +62,7 @@
 | [Background music preview player shows incorrect progress on Windows](https://github.com/nexu-io/html-video/issues/68) 💬 27 | [nexu-io/html-video](https://github.com/nexu-io/html-video) | 5k | 🟡 help wanted | 2026-09-21 | ✍️ CLA · [📘 guide](https://github.com/nexu-io/html-video/blob/HEAD/CONTRIBUTING.md) |
 | [Allow disable generating full mobile navigation tree](https://github.com/imfing/hextra/issues/275) 💬 1 | [imfing/hextra](https://github.com/imfing/hextra) | 2.4k | 🟢 beginner | 2026-09-15 | [📘 guide](https://github.com/imfing/hextra/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Headscale with reverse proxy Zoraxy not working because allegedly WebSockets are not passing through](https://github.com/tobychui/zoraxy/issues/1012) 💬 9 | [tobychui/zoraxy](https://github.com/tobychui/zoraxy) | 5.6k | 🟡 help wanted | 2026-09-09 |  |
+| [(1.37) Move resource managers page to new section](https://github.com/kubernetes/website/issues/56615) 💬 4 | [kubernetes/website](https://github.com/kubernetes/website) | 5.5k | 🟡 help wanted | 2026-09-09 | [📘 guide](https://github.com/kubernetes/website/blob/HEAD/CONTRIBUTING.md) |
 | [Check for obsoletes](https://github.com/mgaudet/CompilerJobs/issues/83) 💬 5 | [mgaudet/CompilerJobs](https://github.com/mgaudet/CompilerJobs) | 785 | 🟢 beginner | 2026-09-08 |  |
 | [update HTTPProxy status reporting documentation](https://github.com/projectcontour/contour/issues/3144) 💬 2 | [projectcontour/contour](https://github.com/projectcontour/contour) | 4k | 🟢 beginner | 2026-08-30 | 🔏 DCO · [📘 guide](https://github.com/projectcontour/contour/blob/HEAD/CONTRIBUTING.md) |
 | [Add play store promo](https://github.com/openfoodfacts/openfoodfacts-server/issues/604) 💬 6 | [openfoodfacts/openfoodfacts-server](https://github.com/openfoodfacts/openfoodfacts-server) | 1.2k | 🟢 beginner | 2026-08-21 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/openfoodfacts/openfoodfacts-server/blob/HEAD/CONTRIBUTING.md) |

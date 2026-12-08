@@ -1,8 +1,8 @@
 # Finance and Web3 issues
 
-**51** open issues (26 labeled for beginners) across **14** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `trading`.
+**51** open issues (26 labeled for beginners) across **15** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `trading`.
 
-> Updated automatically on **2026-12-07 17:47 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-08 06:23 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -10,9 +10,10 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Navigator - a minimap for the entire dataset](https://github.com/tradingview/lightweight-charts/issues/2083) 💬 2 | [tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) | 18.2k | 🟡 help wanted | 2026-12-08 | [📘 guide](https://github.com/tradingview/lightweight-charts/blob/HEAD/CONTRIBUTING.md) |
+| [Missing support for parameter sets that use SHA256/192 hashes from draft-fluhrer-lms-more-parm-sets](https://github.com/open-quantum-safe/liboqs/issues/2143) 💬 9 | [open-quantum-safe/liboqs](https://github.com/open-quantum-safe/liboqs) | 3.2k | 🟡 help wanted | 2026-12-08 | [📘 guide](https://github.com/open-quantum-safe/liboqs/blob/HEAD/CONTRIBUTING.md) |
 | ['openssl x509 -text' output can contain control characters](https://github.com/openssl/openssl/issues/15254) 💬 5 | [openssl/openssl](https://github.com/openssl/openssl) | 31.7k | 🟡 help wanted | 2026-12-07 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
-| [Argon2id KDF silently computes a wrong volume key in the early-boot (initramfs) context - LUKS2 unlock fails w](https://github.com/openssl/openssl/issues/34192) 💬 2 | [openssl/openssl](https://github.com/openssl/openssl) | 31.7k | 🟡 help wanted | 2026-12-07 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
-| [Require/enforce test coverage in pull requests](https://github.com/PrivateBin/PrivateBin/issues/2167) | [PrivateBin/PrivateBin](https://github.com/PrivateBin/PrivateBin) | 8.8k | 🟢 beginner | 2026-12-07 | 🤖 disclose AI use · [📘 guide](https://github.com/PrivateBin/PrivateBin/blob/HEAD/.github/CONTRIBUTING.md) |
+| [Require/enforce test coverage in pull requests](https://github.com/PrivateBin/PrivateBin/issues/2167) 💬 1 | [PrivateBin/PrivateBin](https://github.com/PrivateBin/PrivateBin) | 8.8k | 🟢 beginner | 2026-12-07 | 🤖 disclose AI use · [📘 guide](https://github.com/PrivateBin/PrivateBin/blob/HEAD/.github/CONTRIBUTING.md) |
 | [EC_GROUP_set_generator() accepts singular curves — no discriminant validation](https://github.com/openssl/openssl/issues/31553) 💬 2 | [openssl/openssl](https://github.com/openssl/openssl) | 31.7k | 🟡 help wanted | 2026-12-04 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [asn1_item_print_ctx treats (Z)LONG like a pointer rather than implicitly embedded](https://github.com/openssl/openssl/issues/27823) 💬 7 | [openssl/openssl](https://github.com/openssl/openssl) | 31.7k | 🟡 help wanted | 2026-12-04 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | ['openssl speed -bytes &lt;non-block size&gt;' for &lt;a block cipher in a block-based mode of operation&gt; does not handl](https://github.com/openssl/openssl/issues/31825) 💬 3 | [openssl/openssl](https://github.com/openssl/openssl) | 31.7k | 🟢 beginner | 2026-12-03 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
@@ -21,7 +22,6 @@
 | [Syncing archive node from era files](https://github.com/ethereum/go-ethereum/issues/35354) 💬 6 | [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) | 51.5k | 🟡 help wanted | 2026-11-24 | [📘 guide](https://github.com/ethereum/go-ethereum/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Proof-edit Jeff Emmett episode transcription](https://github.com/life-itself/web3/issues/209) 💬 2 | [life-itself/web3](https://github.com/life-itself/web3) | 1.9k | 🟢 beginner | 2026-11-21 |  |
 | [\[FEAT\] - Online synchronization](https://github.com/flow-mn/flow/issues/93) 💬 5 | [flow-mn/flow](https://github.com/flow-mn/flow) | 527 | 🟡 help wanted | 2026-11-21 | 📄 AI policy · [📘 guide](https://github.com/flow-mn/flow/blob/HEAD/CONTRIBUTING.md) |
-| [Missing support for parameter sets that use SHA256/192 hashes from draft-fluhrer-lms-more-parm-sets](https://github.com/open-quantum-safe/liboqs/issues/2143) 💬 8 | [open-quantum-safe/liboqs](https://github.com/open-quantum-safe/liboqs) | 3.2k | 🟡 help wanted | 2026-11-19 | [📘 guide](https://github.com/open-quantum-safe/liboqs/blob/HEAD/CONTRIBUTING.md) |
 | [\[FEAT\] Add transactions from incoming SMS](https://github.com/flow-mn/flow/issues/673) 💬 7 | [flow-mn/flow](https://github.com/flow-mn/flow) | 527 | 🟡 help wanted | 2026-11-14 | 📄 AI policy · [📘 guide](https://github.com/flow-mn/flow/blob/HEAD/CONTRIBUTING.md) |
 | [\[Serialize the transaction in ApplyStateTable::apply only when it is written\] (Version: \[xrpld 3.5.0\])](https://github.com/XRPLF/rippled/issues/8671) 💬 1 | [XRPLF/rippled](https://github.com/XRPLF/rippled) | 5.3k | 🟢 beginner | 2026-11-13 | [📘 guide](https://github.com/XRPLF/rippled/blob/HEAD/CONTRIBUTING.md) |
 | [Identify all the places we are using 'anyhow' on trait interfaces](https://github.com/FuelLabs/fuel-core/issues/2592) 💬 2 | [FuelLabs/fuel-core](https://github.com/FuelLabs/fuel-core) | 56.7k | 🟢 beginner | 2026-11-05 | [📘 guide](https://github.com/FuelLabs/fuel-core/blob/HEAD/CONTRIBUTING.md) |

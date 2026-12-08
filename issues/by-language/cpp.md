@@ -1,10 +1,10 @@
 # C++ issues
 
-**327** open issues (111 labeled for beginners) across **99** active C++ projects.
+**321** open issues (110 labeled for beginners) across **98** active C++ projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/cpp.xml)
 
-> Updated automatically on **2026-12-07 17:47 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-08 06:23 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,8 +12,8 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [PartDesign: using '_Body' in a expression results in a lack of touch](https://github.com/FreeCAD/FreeCAD/issues/21252) 💬 4 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | 36.3k | 🟡 help wanted | 2026-12-08 | ⚠️ AI restricted · [📘 guide](https://github.com/FreeCAD/FreeCAD/blob/HEAD/CONTRIBUTING.md) |
 | [PartDesign: Groove not Performed Correctly on One Side of a Profile (Regression introduced between r38728 and](https://github.com/FreeCAD/FreeCAD/issues/18656) 💬 14 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | 36.3k | 🟡 help wanted | 2026-12-07 | ⚠️ AI restricted · [📘 guide](https://github.com/FreeCAD/FreeCAD/blob/HEAD/CONTRIBUTING.md) |
-| [PartDesign: using '_Body' in a expression results in a lack of touch](https://github.com/FreeCAD/FreeCAD/issues/21252) 💬 4 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | 36.3k | 🟡 help wanted | 2026-12-07 | ⚠️ AI restricted · [📘 guide](https://github.com/FreeCAD/FreeCAD/blob/HEAD/CONTRIBUTING.md) |
 | [Filter Bar Bug](https://github.com/transmission/transmission/issues/9126) 💬 1 | [transmission/transmission](https://github.com/transmission/transmission) | 15.5k | 🟡 help wanted | 2026-12-07 | [📘 guide](https://github.com/transmission/transmission/blob/HEAD/CONTRIBUTING.md) |
 | [PgConnection::handleClosed() calls epoll_ctl() on a socket that libpq has already closed](https://github.com/drogonframework/drogon/issues/2685) | [drogonframework/drogon](https://github.com/drogonframework/drogon) | 14.5k | 🟢 beginner | 2026-12-07 | [📘 guide](https://github.com/drogonframework/drogon/blob/HEAD/CONTRIBUTING.md) |
 | [Ensure all systemcalls auxiliary structures are multi threading safe](https://github.com/FEX-Emu/FEX/issues/866) 💬 2 | [FEX-Emu/FEX](https://github.com/FEX-Emu/FEX) | 8.5k | 🟢 beginner | 2026-12-07 | [📘 guide](https://github.com/FEX-Emu/FEX/blob/HEAD/CONTRIBUTING.md) |
@@ -100,7 +100,6 @@
 | [use 'CMakePresets.json' for all CI jobs](https://github.com/rizinorg/cutter/issues/3689) 💬 3 | [rizinorg/cutter](https://github.com/rizinorg/cutter) | 20.4k | 🟢 beginner | 2026-11-26 | 🤖 disclose AI use · [📘 guide](https://github.com/rizinorg/cutter/blob/HEAD/CONTRIBUTING.md) |
 | [Add 'serialize' and 'deserialize' features to 'Module' \[Rust SDK\]](https://github.com/WasmEdge/WasmEdge/issues/1679) 💬 7 | [WasmEdge/WasmEdge](https://github.com/WasmEdge/WasmEdge) | 10.9k | 🟡 help wanted | 2026-11-26 | 🔏 DCO · [📘 guide](https://github.com/WasmEdge/WasmEdge/blob/HEAD/docs/CONTRIBUTING.md) |
 | [fd_fdstat_set_rights difference?](https://github.com/WasmEdge/WasmEdge/issues/3477) 💬 12 | [WasmEdge/WasmEdge](https://github.com/WasmEdge/WasmEdge) | 10.9k | 🟡 help wanted | 2026-11-25 | 🔏 DCO · [📘 guide](https://github.com/WasmEdge/WasmEdge/blob/HEAD/docs/CONTRIBUTING.md) |
-| [FR: Allow background uploads and downloads](https://github.com/firebase/firebase-ios-sdk/issues/147) 💬 54 | [firebase/firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk) | 7k | 🟡 help wanted | 2026-11-24 | ✍️ CLA · [📘 guide](https://github.com/firebase/firebase-ios-sdk/blob/HEAD/CONTRIBUTING.md) |
 | [BIM_Setup dialogue has different set of licenses than Preferences dialogue](https://github.com/FreeCAD/FreeCAD/issues/22995) 💬 4 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | 36.3k | 🟢 beginner | 2026-11-23 | ⚠️ AI restricted · [📘 guide](https://github.com/FreeCAD/FreeCAD/blob/HEAD/CONTRIBUTING.md) |
 | [Envoy Prefers Expired Certificate for Validation and Fails Under Certain Circumstances, Despite Listing the Co](https://github.com/envoyproxy/envoy/issues/38302) 💬 5 | [envoyproxy/envoy](https://github.com/envoyproxy/envoy) | 29.4k | 🟡 help wanted | 2026-11-23 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/envoyproxy/envoy/blob/HEAD/CONTRIBUTING.md) |
 | [Android builds need tests enabled](https://github.com/OpenRCT2/OpenRCT2/issues/7717) 💬 6 | [OpenRCT2/OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) | 16.7k | 🟢 beginner | 2026-11-23 | [📘 guide](https://github.com/OpenRCT2/OpenRCT2/blob/HEAD/CONTRIBUTING.md) |
@@ -117,7 +116,6 @@
 | [Decrease the logging level for health checks](https://github.com/ClickHouse/ClickHouse/issues/23858) 💬 12 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | 51.4k | 🟡 help wanted | 2026-11-19 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/ClickHouse/ClickHouse/blob/HEAD/CONTRIBUTING.md) |
 | [Add ClickHouse test to PerfKitBenchmarker](https://github.com/ClickHouse/ClickHouse/issues/10296) 💬 3 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | 51.4k | 🟡 help wanted | 2026-11-19 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/ClickHouse/ClickHouse/blob/HEAD/CONTRIBUTING.md) |
 | [Sketcher: Trim does not work with an external line and a circle](https://github.com/FreeCAD/FreeCAD/issues/24238) 💬 16 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | 36.3k | 🟢 beginner | 2026-11-19 | ⚠️ AI restricted · [📘 guide](https://github.com/FreeCAD/FreeCAD/blob/HEAD/CONTRIBUTING.md) |
-| [Material: SIGABRT after Tab in 3D array editor (when compiled in debug mode) due to: 'libc++abi: terminating d](https://github.com/FreeCAD/FreeCAD/issues/15896) 💬 13 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | 36.3k | 🟢 beginner | 2026-11-19 | ⚠️ AI restricted · [📘 guide](https://github.com/FreeCAD/FreeCAD/blob/HEAD/CONTRIBUTING.md) |
 | [UsdGenSchema generates PlugInfo with incorrect comment tags](https://github.com/PixarAnimationStudios/OpenUSD/issues/3632) 💬 8 | [PixarAnimationStudios/OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD) | 7.7k | 🟢 beginner | 2026-11-19 | ✍️ CLA · [📘 guide](https://github.com/PixarAnimationStudios/OpenUSD/blob/HEAD/CONTRIBUTING.md) |
 | [Support Falco running with sandboxed runtimes](https://github.com/falcosecurity/falco/issues/1413) 💬 61 | [falcosecurity/falco](https://github.com/falcosecurity/falco) | 9.7k | 🟡 help wanted | 2026-11-18 |  |
 | [linux: GetBounds doesn't consider window decoration. SetBounds does.](https://github.com/chromiumembedded/cef/issues/3477) 💬 1 | [chromiumembedded/cef](https://github.com/chromiumembedded/cef) | 4.9k | 🟡 help wanted | 2026-11-18 | 🤖 disclose AI use · [📘 guide](https://github.com/chromiumembedded/cef/blob/HEAD/CONTRIBUTING.md) |
@@ -145,7 +143,6 @@
 | [Move Wiki into doc/ folder in repo](https://github.com/ninja-build/ninja/issues/2843) 💬 3 | [ninja-build/ninja](https://github.com/ninja-build/ninja) | 13.4k | 🟡 help wanted | 2026-11-07 | [📘 guide](https://github.com/ninja-build/ninja/blob/HEAD/CONTRIBUTING.md) |
 | [\[Epic\] Requested 3D formats](https://github.com/assimp/assimp/issues/6097) 💬 1 | [assimp/assimp](https://github.com/assimp/assimp) | 13.4k | 🟡 help wanted | 2026-11-07 | [📘 guide](https://github.com/assimp/assimp/blob/HEAD/CONTRIBUTING.md) |
 | [Fullscreen: enable revealing the tabs by hovering at the top of the screen](https://github.com/microsoft/terminal/issues/5677) 💬 6 | [microsoft/terminal](https://github.com/microsoft/terminal) | 105.6k | 🟡 help wanted | 2026-11-06 | 🤖 disclose AI use · [📘 guide](https://github.com/microsoft/terminal/blob/HEAD/CONTRIBUTING.md) |
-| [rbac: principals evaluation performance](https://github.com/envoyproxy/envoy/issues/12285) 💬 9 | [envoyproxy/envoy](https://github.com/envoyproxy/envoy) | 29.4k | 🟡 help wanted | 2026-11-05 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/envoyproxy/envoy/blob/HEAD/CONTRIBUTING.md) |
 | [Paste to current window intermittently fails quietly (no effect or empty paste) on Windows](https://github.com/hluk/CopyQ/issues/3744) 💬 5 | [hluk/CopyQ](https://github.com/hluk/CopyQ) | 12.8k | 🟡 help wanted | 2026-11-04 |  |
 | [Incorrect behavior when viewing and collapsing statistics](https://github.com/organicmaps/organicmaps/issues/11775) 💬 3 | [organicmaps/organicmaps](https://github.com/organicmaps/organicmaps) | 16.3k | 🟢 beginner | 2026-11-03 | 🔏 DCO · [📘 guide](https://github.com/organicmaps/organicmaps/blob/HEAD/CONTRIBUTING.md) |
 | [🚀 Faster UV Unwrapping](https://github.com/isl-org/Open3D/issues/6774) 💬 1 | [isl-org/Open3D](https://github.com/isl-org/Open3D) | 14.3k | 🟡 help wanted | 2026-11-03 |  |
@@ -160,7 +157,7 @@
 | [Need reliable commitment for maintainers.](https://github.com/cp-algorithms/cp-algorithms/issues/1489) 💬 14 | [cp-algorithms/cp-algorithms](https://github.com/cp-algorithms/cp-algorithms) | 11.6k | 🟡 help wanted | 2026-10-26 | 🤖 disclose AI use · [📘 guide](https://github.com/cp-algorithms/cp-algorithms/blob/HEAD/CONTRIBUTING.md) |
 | [Better docs/name needed for "multi-threaded" benchmarking](https://github.com/google/benchmark/issues/813) 💬 2 | [google/benchmark](https://github.com/google/benchmark) | 10.6k | 🟡 help wanted | 2026-10-26 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/google/benchmark/blob/HEAD/CONTRIBUTING.md) |
 | [Add testing for special_id/special_type weapon filters](https://github.com/wesnoth/wesnoth/issues/4482) 💬 4 | [wesnoth/wesnoth](https://github.com/wesnoth/wesnoth) | 7k | 🟢 beginner | 2026-10-26 | [📘 guide](https://github.com/wesnoth/wesnoth/blob/HEAD/CONTRIBUTING.md) |
-| [Feature Request: support the multi-modal Bagel model](https://github.com/ggml-org/llama.cpp/issues/17861) 💬 3 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 138k | 🟡 help wanted | 2026-10-25 | 🤖 disclose AI use · [📘 guide](https://github.com/ggml-org/llama.cpp/blob/HEAD/CONTRIBUTING.md) |
+| [Feature Request: support the multi-modal Bagel model](https://github.com/ggml-org/llama.cpp/issues/17861) 💬 3 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 138.1k | 🟡 help wanted | 2026-10-25 | 🤖 disclose AI use · [📘 guide](https://github.com/ggml-org/llama.cpp/blob/HEAD/CONTRIBUTING.md) |
 | [saved position slowly drifts down](https://github.com/mumble-voip/mumble/issues/7112) 💬 6 | [mumble-voip/mumble](https://github.com/mumble-voip/mumble) | 8.5k | 🟡 help wanted | 2026-10-25 |  |
 | [webdav 删除文件报错，实际已经删除。文件夹和文件按名称排序异常](https://github.com/filecxx/FileCentipede/issues/656) 💬 1 | [filecxx/FileCentipede](https://github.com/filecxx/FileCentipede) | 11k | 🟢 beginner | 2026-10-24 |  |
 | [这个网址的视频能下载但是不能播放](https://github.com/filecxx/FileCentipede/issues/702) 💬 3 | [filecxx/FileCentipede](https://github.com/filecxx/FileCentipede) | 11k | 🟢 beginner | 2026-10-24 |  |
@@ -212,5 +209,8 @@
 | [Homebrew cask is now deprecated because CopyQ fails Gatekeeper checks](https://github.com/hluk/CopyQ/issues/3498) 💬 12 | [hluk/CopyQ](https://github.com/hluk/CopyQ) | 12.8k | 🟡 help wanted | 2026-10-03 |  |
 | [gzip filter: support chunked transfer encoding](https://github.com/envoyproxy/envoy/issues/6632) 💬 14 | [envoyproxy/envoy](https://github.com/envoyproxy/envoy) | 29.4k | 🟡 help wanted | 2026-10-02 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/envoyproxy/envoy/blob/HEAD/CONTRIBUTING.md) |
 | [Preference file damaged after content disk got full. After restart are no content files shown, but seeding wor](https://github.com/transmission/transmission/issues/9119) | [transmission/transmission](https://github.com/transmission/transmission) | 15.5k | 🟡 help wanted | 2026-10-02 | [📘 guide](https://github.com/transmission/transmission/blob/HEAD/CONTRIBUTING.md) |
+| [Add keyboard maximize shortcut](https://github.com/mumble-voip/mumble/issues/6871) 💬 16 | [mumble-voip/mumble](https://github.com/mumble-voip/mumble) | 8.5k | 🟢 beginner | 2026-10-02 |  |
+| [Segfault and application crash when clicking outside the tray menu](https://github.com/hluk/CopyQ/issues/3187) 💬 6 | [hluk/CopyQ](https://github.com/hluk/CopyQ) | 12.8k | 🟡 help wanted | 2026-09-30 |  |
+| [end-to-end tests for ioredis and dragonfly](https://github.com/dragonflydb/dragonfly/issues/383) 💬 7 | [dragonflydb/dragonfly](https://github.com/dragonflydb/dragonfly) | 32.1k | 🟢 beginner | 2026-09-29 | ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/dragonflydb/dragonfly/blob/HEAD/CONTRIBUTING.md) |
 
-Showing the 200 most recently updated. See all 327 on the website.
+Showing the 200 most recently updated. See all 321 on the website.

@@ -1,10 +1,10 @@
 # PHP issues
 
-**125** open issues (65 labeled for beginners) across **42** active PHP projects.
+**125** open issues (66 labeled for beginners) across **43** active PHP projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/php.xml)
 
-> Updated automatically on **2026-12-07 17:47 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-08 06:23 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,7 +12,10 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [Require/enforce test coverage in pull requests](https://github.com/PrivateBin/PrivateBin/issues/2167) | [PrivateBin/PrivateBin](https://github.com/PrivateBin/PrivateBin) | 8.8k | 🟢 beginner | 2026-12-07 | 🤖 disclose AI use · [📘 guide](https://github.com/PrivateBin/PrivateBin/blob/HEAD/.github/CONTRIBUTING.md) |
+| [Missing translations for Burmese (my)](https://github.com/symfony/symfony/issues/51897) 💬 3 | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-07 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
+| [Require/enforce test coverage in pull requests](https://github.com/PrivateBin/PrivateBin/issues/2167) 💬 1 | [PrivateBin/PrivateBin](https://github.com/PrivateBin/PrivateBin) | 8.8k | 🟢 beginner | 2026-12-07 | 🤖 disclose AI use · [📘 guide](https://github.com/PrivateBin/PrivateBin/blob/HEAD/.github/CONTRIBUTING.md) |
+| [Feature Request: message field](https://github.com/ErugoOSS/Erugo/issues/300) | [ErugoOSS/Erugo](https://github.com/ErugoOSS/Erugo) | 1.2k | 🟢 beginner | 2026-12-07 |  |
+| [failure upload in azure web app](https://github.com/ErugoOSS/Erugo/issues/221) 💬 3 | [ErugoOSS/Erugo](https://github.com/ErugoOSS/Erugo) | 1.2k | 🟡 help wanted | 2026-12-07 |  |
 | [The queue task was delayed in ttr seconds](https://github.com/yiisoft/yii2-queue/issues/438) 💬 7 | [yiisoft/yii2-queue](https://github.com/yiisoft/yii2-queue) | 1.1k | 🟡 help wanted | 2026-12-07 | [📘 guide](https://github.com/yiisoft/yii2-queue/blob/HEAD/.github/CONTRIBUTING.md) |
 | [This error is reported when the queue performs for more than 20 minutes](https://github.com/yiisoft/yii2-queue/issues/440) | [yiisoft/yii2-queue](https://github.com/yiisoft/yii2-queue) | 1.1k | 🟡 help wanted | 2026-12-07 | [📘 guide](https://github.com/yiisoft/yii2-queue/blob/HEAD/.github/CONTRIBUTING.md) |
 | [How to retrieve info about Job object from queue?](https://github.com/yiisoft/yii2-queue/issues/418) | [yiisoft/yii2-queue](https://github.com/yiisoft/yii2-queue) | 1.1k | 🟡 help wanted | 2026-12-07 | [📘 guide](https://github.com/yiisoft/yii2-queue/blob/HEAD/.github/CONTRIBUTING.md) |
@@ -43,11 +46,8 @@
 | [Improve user share suggestions](https://github.com/nextcloud/server/issues/1963) 💬 2 | [nextcloud/server](https://github.com/nextcloud/server) | 37.8k | 🟢 beginner | 2026-12-06 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Set Start of Week, 12/24 hour, Celsius/Fahrenheit, etc. Separately](https://github.com/nextcloud/server/issues/36233) 💬 3 | [nextcloud/server](https://github.com/nextcloud/server) | 37.8k | 🟢 beginner | 2026-12-06 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Settings navigation: selected category out of viewable range after select](https://github.com/nextcloud/server/issues/13087) 💬 11 | [nextcloud/server](https://github.com/nextcloud/server) | 37.8k | 🟢 beginner | 2026-12-06 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md) |
-| [Missing translations for Burmese (my)](https://github.com/symfony/symfony/issues/51897) 💬 3 | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-06 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
 | [gettext locale overrides not applied](https://github.com/glpi-project/glpi/issues/22377) 💬 8 | [glpi-project/glpi](https://github.com/glpi-project/glpi) | 6.7k | 🟢 beginner | 2026-12-06 | 🤖 disclose AI use · [📘 guide](https://github.com/glpi-project/glpi/blob/HEAD/CONTRIBUTING.md) |
 | [Bulk-create person and family custom field definitions](https://github.com/ChurchCRM/CRM/issues/12679) | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟢 beginner | 2026-12-05 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
-| [Enable and disable person and family custom fields](https://github.com/ChurchCRM/CRM/issues/12678) | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟡 help wanted | 2026-12-05 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
-| [Epic: Properties — enable/disable, starter set, localization, and bulk workflows](https://github.com/ChurchCRM/CRM/issues/12680) | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟡 help wanted | 2026-12-05 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
 | [argument not modified when passed by reference to a mocked method in an overloaded class](https://github.com/mockery/mockery/issues/1440) 💬 5 | [mockery/mockery](https://github.com/mockery/mockery) | 10.7k | 🟡 help wanted | 2026-12-04 | [📘 guide](https://github.com/mockery/mockery/blob/HEAD/CONTRIBUTING.md) |
 | [\[Feature\] Persian (jalali) calendar](https://github.com/FreshRSS/FreshRSS/issues/8379) 💬 4 | [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) | 16.7k | 🟡 help wanted | 2026-12-02 | [📘 guide](https://github.com/FreshRSS/FreshRSS/blob/HEAD/CONTRIBUTING.md) |
 | [Porting command: dev:setup:script:attribute](https://github.com/netz98/n98-magerun2/issues/89) | [netz98/n98-magerun2](https://github.com/netz98/n98-magerun2) | 926 | 🟡 help wanted | 2026-12-02 | [📘 guide](https://github.com/netz98/n98-magerun2/blob/HEAD/CONTRIBUTING.md) |
@@ -77,7 +77,7 @@
 | [\[Enhancement\]: Add timeframe parameters into wc_get_customer_total_spent](https://github.com/woocommerce/woocommerce/issues/32342) 💬 5 | [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce) | 10.6k | 🟢 beginner | 2026-10-31 | ⚠️ AI restricted · [📘 guide](https://github.com/woocommerce/woocommerce/blob/HEAD/CONTRIBUTING.md) |
 | [RepeaterFieldTest::testFieldOnAcfBlock is stubbed out because it fails when run with the full wpunit suite](https://github.com/wp-graphql/wp-graphql/issues/4555) 💬 1 | [wp-graphql/wp-graphql](https://github.com/wp-graphql/wp-graphql) | 3.8k | 🟡 help wanted | 2026-10-23 | [📘 guide](https://github.com/wp-graphql/wp-graphql/blob/HEAD/.github/CONTRIBUTING.md) |
 | [\[Feature\] Notification to Admin when an update is actually ready for installation](https://github.com/FreshRSS/FreshRSS/issues/6487) 💬 5 | [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) | 16.7k | 🟡 help wanted | 2026-10-20 | [📘 guide](https://github.com/FreshRSS/FreshRSS/blob/HEAD/CONTRIBUTING.md) |
-| [New tags layout in sentence page](https://github.com/Tatoeba/tatoeba2/issues/3350) 💬 1 | [Tatoeba/tatoeba2](https://github.com/Tatoeba/tatoeba2) | 903 | 🟢 beginner | 2026-10-14 |  |
+| [New tags layout in sentence page](https://github.com/Tatoeba/tatoeba2/issues/3350) 💬 1 | [Tatoeba/tatoeba2](https://github.com/Tatoeba/tatoeba2) | 904 | 🟢 beginner | 2026-10-14 |  |
 | [Feature request: skip to the next folder with card (or button)](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/574) 💬 9 | [MiczFlor/RPi-Jukebox-RFID](https://github.com/MiczFlor/RPi-Jukebox-RFID) | 1.8k | 🟡 help wanted | 2026-10-13 | [📘 guide](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/HEAD/CONTRIBUTING.md) |
 | [Make CHUNKED_READ_BLOCK_SIZE configurable](https://github.com/maennchen/ZipStream-PHP/issues/436) 💬 2 | [maennchen/ZipStream-PHP](https://github.com/maennchen/ZipStream-PHP) | 1.9k | 🟡 help wanted | 2026-10-12 | [📘 guide](https://github.com/maennchen/ZipStream-PHP/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Artisan Console Components should use STDERR for auxiliary output](https://github.com/laravel/framework/issues/56602) 💬 8 | [laravel/framework](https://github.com/laravel/framework) | 35.4k | 🟡 help wanted | 2026-10-11 | [📘 guide](https://github.com/laravel/framework/blob/HEAD/.github/CONTRIBUTING.md) |

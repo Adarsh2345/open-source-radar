@@ -1,10 +1,10 @@
 # Zig issues
 
-**7** open issues (5 labeled for beginners) across **4** active Zig projects.
+**8** open issues (6 labeled for beginners) across **5** active Zig projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/zig.xml)
 
-> Updated automatically on **2026-12-07 17:47 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-08 06:23 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [lookup 'zls.json' config file in a subdirectory](https://github.com/zigtools/zls/issues/3347) | [zigtools/zls](https://github.com/zigtools/zls) | 5.5k | 🟢 beginner | 2026-12-07 | 📄 AI policy · [📘 guide](https://github.com/zigtools/zls/blob/HEAD/CONTRIBUTING.md) |
 | [add asdf plugin to repo](https://github.com/roc-lang/roc/issues/6076) 💬 4 | [roc-lang/roc](https://github.com/roc-lang/roc) | 6.3k | 🟢 beginner | 2026-12-03 |  |
 | [Session persistence on machine restart](https://github.com/neurosnap/zmx/issues/76) 💬 12 | [neurosnap/zmx](https://github.com/neurosnap/zmx) | 2.3k | 🟡 help wanted | 2026-11-22 | 🤖 disclose AI use · [📘 guide](https://github.com/neurosnap/zmx/blob/HEAD/CONTRIBUTING.md) |
 | [Logarithm builtins for F32, F64, Dec](https://github.com/roc-lang/roc/issues/5107) 💬 4 | [roc-lang/roc](https://github.com/roc-lang/roc) | 6.3k | 🟢 beginner | 2026-11-05 |  |

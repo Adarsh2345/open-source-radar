@@ -1,10 +1,10 @@
 # C# issues
 
-**230** open issues (59 labeled for beginners) across **77** active C# projects.
+**228** open issues (58 labeled for beginners) across **77** active C# projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/csharp.xml)
 
-> Updated automatically on **2026-12-07 17:47 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-08 06:23 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,14 +12,15 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [KemRecipientInfo: CryptographicException shows an unfilled '{0}' for an unsupported KDF or key-wrap algorithm](https://github.com/dotnet/runtime/issues/138680) 💬 1 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.5k | 🟡 help wanted | 2026-12-08 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
 | [File.CopyTo: experiment with truncation and pre-allocation](https://github.com/dotnet/runtime/issues/64539) 💬 5 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.5k | 🟡 help wanted | 2026-12-07 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
-| [winui-sync seed-area.ps1 maps mirrored theme XAML as regular sources too](https://github.com/unoplatform/uno/issues/27127) 💬 1 | [unoplatform/uno](https://github.com/unoplatform/uno) | 10.1k | 🟢 beginner | 2026-12-07 | [📘 guide](https://github.com/unoplatform/uno/blob/HEAD/CONTRIBUTING.md) |
 | [Nginx migration guide to YARP](https://github.com/dotnet/yarp/issues/2037) 💬 1 | [dotnet/yarp](https://github.com/dotnet/yarp) | 9.7k | 🟡 help wanted | 2026-12-07 | ✍️ CLA · [📘 guide](https://github.com/dotnet/yarp/blob/HEAD/CONTRIBUTING.md) |
+| [\[Feature Request\]: 'WriteLinesToFile' should support specifying a UTF8 encoding that doesn't write a BOM](https://github.com/dotnet/msbuild/issues/10521) 💬 13 | [dotnet/msbuild](https://github.com/dotnet/msbuild) | 5.6k | 🟡 help wanted | 2026-12-07 |  |
 | [The ATP a plant cell generates in a 0 Glucose patch is wrongly calculated](https://github.com/Revolutionary-Games/Thrive/issues/7642) 💬 3 | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 3.9k | 🟢 beginner | 2026-12-07 | 📄 AI policy · [📘 guide](https://github.com/Revolutionary-Games/Thrive/blob/HEAD/CONTRIBUTING.md) |
 | [Meteorites not getting affected by Compound levels set to None and Compound levels affecting events set to Ful](https://github.com/Revolutionary-Games/Thrive/issues/7643) 💬 2 | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 3.9k | 🟢 beginner | 2026-12-07 | 📄 AI policy · [📘 guide](https://github.com/Revolutionary-Games/Thrive/blob/HEAD/CONTRIBUTING.md) |
 | ['dotnet store' doesn't set the Framework and Runtime options as required](https://github.com/dotnet/sdk/issues/23682) 💬 2 | [dotnet/sdk](https://github.com/dotnet/sdk) | 3.3k | 🟢 beginner | 2026-12-07 |  |
 | [Some tests fail on Linux (CI doesn't run all tests)](https://github.com/dotnet/sdk/issues/19783) 💬 2 | [dotnet/sdk](https://github.com/dotnet/sdk) | 3.3k | 🟢 beginner | 2026-12-07 |  |
-| [功能请求：增加对Intel BE211支持](https://github.com/zheznanohana/nekodrop/issues/321) 💬 7 | [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) | 2.5k | 🟡 help wanted | 2026-12-07 |  |
+| [功能请求：增加对Intel BE211支持](https://github.com/zheznanohana/nekodrop/issues/321) 💬 7 | [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) | 2.7k | 🟡 help wanted | 2026-12-07 |  |
 | [Library view scrolls "up" after going into a series and back out again.](https://github.com/Kareadita/Kavita/issues/3229) 💬 2 | [Kareadita/Kavita](https://github.com/Kareadita/Kavita) | 12.3k | 🟡 help wanted | 2026-12-06 | ⚠️ AI restricted · [📘 guide](https://github.com/Kareadita/Kavita/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\]: Turkish keyboard layout incorrectly maps Numpad Divide to period (.)](https://github.com/CosmosOS/Cosmos/issues/3433) 💬 1 | [CosmosOS/Cosmos](https://github.com/CosmosOS/Cosmos) | 3.2k | 🟡 help wanted | 2026-12-06 | [📘 guide](https://github.com/CosmosOS/Cosmos/blob/HEAD/CONTRIBUTING.md) |
 | [\[機能提案\] 学習データ削除前の確認ダイアログにも削除対象の「件数」を表示してほしい](https://github.com/yksr-melt/Meltype/issues/1386) | [yksr-melt/Meltype](https://github.com/yksr-melt/Meltype) | 1.9k | 🟢 beginner | 2026-12-06 | ✍️ CLA · [📘 guide](https://github.com/yksr-melt/Meltype/blob/HEAD/CONTRIBUTING.md) |
@@ -32,7 +33,6 @@
 | [Illustrator (.ai) Files?](https://github.com/Ruben2776/PicView/issues/339) 💬 1 | [Ruben2776/PicView](https://github.com/Ruben2776/PicView) | 3.9k | 🟡 help wanted | 2026-12-05 | [📘 guide](https://github.com/Ruben2776/PicView/blob/HEAD/CONTRIBUTING.md) |
 | [Need HDR support](https://github.com/Ruben2776/PicView/issues/310) 💬 5 | [Ruben2776/PicView](https://github.com/Ruben2776/PicView) | 3.9k | 🟡 help wanted | 2026-12-05 | [📘 guide](https://github.com/Ruben2776/PicView/blob/HEAD/CONTRIBUTING.md) |
 | [Allow customization of cookie consent value for more flexibility](https://github.com/dotnet/aspnetcore/issues/39597) 💬 7 | [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore) | 38.6k | 🟡 help wanted | 2026-12-04 | ✍️ CLA · [📘 guide](https://github.com/dotnet/aspnetcore/blob/HEAD/CONTRIBUTING.md) |
-| [JIT: Remove trivial 32-&gt;64bit zero-extensions on x64](https://github.com/dotnet/runtime/issues/138390) 💬 2 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.5k | 🟡 help wanted | 2026-12-04 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
 | [\[機能提案\] 句読点の候補](https://github.com/yksr-melt/Meltype/issues/1217) | [yksr-melt/Meltype](https://github.com/yksr-melt/Meltype) | 1.9k | 🟢 beginner | 2026-12-04 | ✍️ CLA · [📘 guide](https://github.com/yksr-melt/Meltype/blob/HEAD/CONTRIBUTING.md) |
 | [ユーザー辞書のショートカットについて](https://github.com/yksr-melt/Meltype/issues/946) | [yksr-melt/Meltype](https://github.com/yksr-melt/Meltype) | 1.9k | 🟢 beginner | 2026-12-04 | ✍️ CLA · [📘 guide](https://github.com/yksr-melt/Meltype/blob/HEAD/CONTRIBUTING.md) |
 | [Bigger size of the gadget for 4K ?](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/issues/1093) 💬 4 | [LibreHardwareMonitor/LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) | 9.6k | 🟡 help wanted | 2026-12-03 |  |
@@ -61,7 +61,6 @@
 | [\[JIT\] Idea: rebalance chains of relational compares against constants (switch 'when' guards) into a binary sea](https://github.com/dotnet/runtime/issues/136039) 💬 3 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.5k | 🟡 help wanted | 2026-11-25 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
 | [\[Feature\] DotNet New Template](https://github.com/BrighterCommand/Brighter/issues/3566) | [BrighterCommand/Brighter](https://github.com/BrighterCommand/Brighter) | 2.5k | 🟡 help wanted | 2026-11-25 | ✍️ CLA · [📘 guide](https://github.com/BrighterCommand/Brighter/blob/HEAD/CONTRIBUTING.md) |
 | [\[Feature\] Add support to SQS Temporary Queues](https://github.com/BrighterCommand/Brighter/issues/3491) | [BrighterCommand/Brighter](https://github.com/BrighterCommand/Brighter) | 2.5k | 🟡 help wanted | 2026-11-25 | ✍️ CLA · [📘 guide](https://github.com/BrighterCommand/Brighter/blob/HEAD/CONTRIBUTING.md) |
-| [\[Feature\] Support Aspire](https://github.com/BrighterCommand/Brighter/issues/3076) 💬 4 | [BrighterCommand/Brighter](https://github.com/BrighterCommand/Brighter) | 2.5k | 🟡 help wanted | 2026-11-25 | ✍️ CLA · [📘 guide](https://github.com/BrighterCommand/Brighter/blob/HEAD/CONTRIBUTING.md) |
 | [\[Feature\] BoxProvisioning: Add lower case with snake case for field names and table names in PostgreSQL's inbo](https://github.com/BrighterCommand/Brighter/issues/2850) 💬 2 | [BrighterCommand/Brighter](https://github.com/BrighterCommand/Brighter) | 2.5k | 🟡 help wanted | 2026-11-25 | ✍️ CLA · [📘 guide](https://github.com/BrighterCommand/Brighter/blob/HEAD/CONTRIBUTING.md) |
 | [Invalid IDE0059 Suggestion](https://github.com/dotnet/roslyn/issues/44010) 💬 24 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20.8k | 🟡 help wanted | 2026-11-24 | ✍️ CLA · [📘 guide](https://github.com/dotnet/roslyn/blob/HEAD/CONTRIBUTING.md) |
 | [【可视化】GUI/WebUI 收集](https://github.com/nilaoda/N_m3u8DL-RE/issues/239) 💬 34 | [nilaoda/N_m3u8DL-RE](https://github.com/nilaoda/N_m3u8DL-RE) | 9.2k | 🟢 beginner | 2026-11-24 |  |
@@ -102,7 +101,6 @@
 | [MudSelect list does not close on mobile](https://github.com/MudBlazor/MudBlazor/issues/12661) 💬 2 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-11-16 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
 | [Customize the Papercut inbox](https://github.com/ChangemakerStudios/Papercut-SMTP/issues/250) 💬 5 | [ChangemakerStudios/Papercut-SMTP](https://github.com/ChangemakerStudios/Papercut-SMTP) | 3.3k | 🟡 help wanted | 2026-11-15 |  |
 | [Display device restrictions in SpecifiedInputKey.GenerateGraphicalRepresentation](https://github.com/Revolutionary-Games/Thrive/issues/4047) 💬 1 | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 3.9k | 🟢 beginner | 2026-11-14 | 📄 AI policy · [📘 guide](https://github.com/Revolutionary-Games/Thrive/blob/HEAD/CONTRIBUTING.md) |
-| [Buffered FileStream incorrectly reads past end of FileStream, causing IOException on raw disk device streams.](https://github.com/dotnet/runtime/issues/122521) 💬 7 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.5k | 🟡 help wanted | 2026-11-13 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
 | [Add GrainCancellationTokenSource.Cancel(CancellationToken) overload](https://github.com/dotnet/orleans/issues/8634) 💬 1 | [dotnet/orleans](https://github.com/dotnet/orleans) | 10.9k | 🟡 help wanted | 2026-11-13 | ✍️ CLA · [📘 guide](https://github.com/dotnet/orleans/blob/HEAD/CONTRIBUTING.md) |
 | [MudTable: Allow changing sort direction on mobile](https://github.com/MudBlazor/MudBlazor/issues/3125) 💬 3 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟢 beginner | 2026-11-13 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
 | [IDE0004 Cast is redundant false positive VB](https://github.com/dotnet/roslyn/issues/78185) 💬 1 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20.8k | 🟡 help wanted | 2026-11-11 | ✍️ CLA · [📘 guide](https://github.com/dotnet/roslyn/blob/HEAD/CONTRIBUTING.md) |
@@ -212,5 +210,7 @@
 | [allow unpack msi if some cab are missing](https://github.com/activescott/lessmsi/issues/175) 💬 5 | [activescott/lessmsi](https://github.com/activescott/lessmsi) | 1.8k | 🟢 beginner | 2026-08-17 | [📘 guide](https://github.com/activescott/lessmsi/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Feature: Use IPTC Location metadata fields instead of reverse geocoding addresses](https://github.com/files-community/Files/issues/10472) 💬 2 | [files-community/Files](https://github.com/files-community/Files) | 47k | 🟢 beginner | 2026-08-14 | [📘 guide](https://github.com/files-community/Files/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Implement cache tagging (RemoveByTagAsync + tagged writes)](https://github.com/FoundatioFx/Foundatio/issues/8) 💬 6 | [FoundatioFx/Foundatio](https://github.com/FoundatioFx/Foundatio) | 2.1k | 🟡 help wanted | 2026-08-13 |  |
+| [Centralize more toolsetversion-related data for tests](https://github.com/dotnet/sdk/issues/41583) 💬 3 | [dotnet/sdk](https://github.com/dotnet/sdk) | 3.3k | 🟢 beginner | 2026-08-03 |  |
+| [Telemetry - use the request path for name of trace](https://github.com/dotnet/yarp/issues/2667) 💬 9 | [dotnet/yarp](https://github.com/dotnet/yarp) | 9.7k | 🟡 help wanted | 2026-07-29 | ✍️ CLA · [📘 guide](https://github.com/dotnet/yarp/blob/HEAD/CONTRIBUTING.md) |
 
-Showing the 200 most recently updated. See all 230 on the website.
+Showing the 200 most recently updated. See all 228 on the website.
