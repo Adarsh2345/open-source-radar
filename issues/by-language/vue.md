@@ -1,10 +1,10 @@
 # Vue issues
 
-**23** open issues (15 labeled for beginners) across **10** active Vue projects.
+**22** open issues (14 labeled for beginners) across **9** active Vue projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/vue.xml)
 
-> Updated automatically on **2026-12-08 06:23 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-09 03:23 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,8 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [\[Feature Request\]: Support the new error state API](https://github.com/VueTorrent/VueTorrent/issues/2319) 💬 5 | [VueTorrent/VueTorrent](https://github.com/VueTorrent/VueTorrent) | 7.1k | 🟢 beginner | 2026-11-11 | [📘 guide](https://github.com/VueTorrent/VueTorrent/blob/HEAD/.github/CONTRIBUTING.md) |
-| [Linux 点「安装根证书」100% 失败：传给 '@vscode/sudo-prompt' 的 'name' 含连字符不通过校验；附带：'trust' 命令存在导致非 Arch 系误入 Arch 分支](https://github.com/docmirror/dev-sidecar/issues/740) 💬 2 | [docmirror/dev-sidecar](https://github.com/docmirror/dev-sidecar) | 25.4k | 🟢 beginner | 2026-11-06 | 🤖 disclose AI use |
+| [使用客户端发送消息时没有选择压缩条件，但实际消息好像还是进行了Snappy 压缩](https://github.com/Bronya0/Kafka-King/issues/117) 💬 2 | [Bronya0/Kafka-King](https://github.com/Bronya0/Kafka-King) | 1.4k | 🟢 beginner | 2026-12-08 |  |
 | [Improve public documents sharing](https://github.com/Smaug6739/Alexandrie/issues/608) | [Smaug6739/Alexandrie](https://github.com/Smaug6739/Alexandrie) | 4k | 🟢 beginner | 2026-11-01 | [📘 guide](https://github.com/Smaug6739/Alexandrie/blob/HEAD/CONTRIBUTING.md) |
 | [\[Feature Request\]: Grey option for main and secondary color theme](https://github.com/FreeTubeApp/FreeTube/issues/2600) 💬 7 | [FreeTubeApp/FreeTube](https://github.com/FreeTubeApp/FreeTube) | 22.7k | 🟢 beginner | 2026-10-31 | [📘 guide](https://github.com/FreeTubeApp/FreeTube/blob/HEAD/CONTRIBUTING.md) |
 | [Instance-level custom CSS (or permalink-disable flag) for published documents](https://github.com/Smaug6739/Alexandrie/issues/795) 💬 1 | [Smaug6739/Alexandrie](https://github.com/Smaug6739/Alexandrie) | 4k | 🟢 beginner | 2026-10-31 | [📘 guide](https://github.com/Smaug6739/Alexandrie/blob/HEAD/CONTRIBUTING.md) |
