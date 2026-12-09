@@ -1,10 +1,10 @@
 # C issues
 
-**166** open issues (27 labeled for beginners) across **55** active C projects.
+**163** open issues (29 labeled for beginners) across **56** active C projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/c.xml)
 
-> Updated automatically on **2026-12-09 03:23 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-09 19:42 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,8 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [test coverage: libcrypto interning on ARM platforms](https://github.com/aws/s2n-tls/issues/5018) 💬 2 | [aws/s2n-tls](https://github.com/aws/s2n-tls) | 4.8k | 🟢 beginner | 2026-12-09 |  |
+| [Improve the code readability with more comments](https://github.com/namhyung/uftrace/issues/881) 💬 2 | [namhyung/uftrace](https://github.com/namhyung/uftrace) | 3.5k | 🟢 beginner | 2026-12-09 | 🔏 DCO · [📘 guide](https://github.com/namhyung/uftrace/blob/HEAD/CONTRIBUTING.md) |
 | [Request for Guidance on GPL Compliance and Source Code Release – YUNZII Tri-Mode Boards](https://github.com/qmk/qmk_firmware/issues/25737) 💬 25 | [qmk/qmk_firmware](https://github.com/qmk/qmk_firmware) | 20.9k | 🟡 help wanted | 2026-12-08 |  |
 | [WASI-NN support for Zephyr Os](https://github.com/wasm-micro-runtime/wasm-micro-runtime/issues/3821) 💬 1 | [wasm-micro-runtime/wasm-micro-runtime](https://github.com/wasm-micro-runtime/wasm-micro-runtime) | 6.3k | 🟡 help wanted | 2026-12-08 | [📘 guide](https://github.com/wasm-micro-runtime/wasm-micro-runtime/blob/HEAD/CONTRIBUTING.md) |
 | [Adding support for new hardware platform (MCU)](https://github.com/wasm-micro-runtime/wasm-micro-runtime/issues/3161) 💬 1 | [wasm-micro-runtime/wasm-micro-runtime](https://github.com/wasm-micro-runtime/wasm-micro-runtime) | 6.3k | 🟡 help wanted | 2026-12-08 | [📘 guide](https://github.com/wasm-micro-runtime/wasm-micro-runtime/blob/HEAD/CONTRIBUTING.md) |
@@ -81,7 +83,7 @@
 | [Interval of Find My Mouse Shortcut](https://github.com/microsoft/PowerToys/issues/19806) 💬 2 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 142k | 🟡 help wanted | 2026-11-07 | [📘 guide](https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\] PC not waking up from sleep](https://github.com/qmk/qmk_firmware/issues/26429) 💬 16 | [qmk/qmk_firmware](https://github.com/qmk/qmk_firmware) | 20.9k | 🟡 help wanted | 2026-11-04 |  |
 | [The latest docker image is about one year ago, you are not updating it anymore?](https://github.com/taosdata/TDengine/issues/35717) 💬 1 | [taosdata/TDengine](https://github.com/taosdata/TDengine) | 25.2k | 🟡 help wanted | 2026-11-03 |  |
-| [分享一下我解决进不去里站的方法](https://github.com/xiaojieonly/Ehviewer_CN_SXJ/issues/96) 💬 57 | [xiaojieonly/Ehviewer_CN_SXJ](https://github.com/xiaojieonly/Ehviewer_CN_SXJ) | 30.1k | 🟡 help wanted | 2026-11-02 |  |
+| [分享一下我解决进不去里站的方法](https://github.com/xiaojieonly/Ehviewer_CN_SXJ/issues/96) 💬 57 | [xiaojieonly/Ehviewer_CN_SXJ](https://github.com/xiaojieonly/Ehviewer_CN_SXJ) | 30.2k | 🟡 help wanted | 2026-11-02 |  |
 | [kew roadmap: "Project Joy"](https://github.com/ravachol/kew/issues/575) 💬 92 | [ravachol/kew](https://github.com/ravachol/kew) | 3.2k | 🟡 help wanted | 2026-11-01 |  |
 | [Logitech G502 Profile Names](https://github.com/libratbag/libratbag/issues/680) 💬 6 | [libratbag/libratbag](https://github.com/libratbag/libratbag) | 2.6k | 🟡 help wanted | 2026-10-31 |  |
 | [CmdPal not finding a extension (winget)](https://github.com/microsoft/PowerToys/issues/38718) 💬 4 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 142k | 🟡 help wanted | 2026-10-29 | [📘 guide](https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md) |
@@ -93,7 +95,6 @@
 | [有人知道这个 10/26 17:32:58.635344 00062911 C QRY ERROR get table taosd_stream_failure meta with 0 failed cause of T](https://github.com/taosdata/TDengine/issues/35714) | [taosdata/TDengine](https://github.com/taosdata/TDengine) | 25.2k | 🟡 help wanted | 2026-10-26 |  |
 | [FreeRTOS support](https://github.com/nanomsg/nng/issues/15) 💬 12 | [nanomsg/nng](https://github.com/nanomsg/nng) | 4.7k | 🟡 help wanted | 2026-10-25 |  |
 | [Constify 'RzBuffer' API](https://github.com/rizinorg/rizin/issues/4817) 💬 1 | [rizinorg/rizin](https://github.com/rizinorg/rizin) | 4.3k | 🟢 beginner | 2026-10-24 | 🤖 disclose AI use · [📘 guide](https://github.com/rizinorg/rizin/blob/HEAD/CONTRIBUTING.md) |
-| [Client derives Initial keys from the server's SCID after a v1 server Initial, breaking compatible version nego](https://github.com/microsoft/msquic/issues/6407) 💬 2 | [microsoft/msquic](https://github.com/microsoft/msquic) | 4.8k | 🟡 help wanted | 2026-10-22 | ✍️ CLA · [📘 guide](https://github.com/microsoft/msquic/blob/HEAD/.github/CONTRIBUTING.md) |
 | [\[Preview Pane\] HEIC, WEBP File Explorer support](https://github.com/microsoft/PowerToys/issues/3990) 💬 12 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 142k | 🟡 help wanted | 2026-10-21 | [📘 guide](https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md) |
 | [Update speed tests to measure GPU performance for cuPQC code](https://github.com/open-quantum-safe/liboqs/issues/2160) 💬 43 | [open-quantum-safe/liboqs](https://github.com/open-quantum-safe/liboqs) | 3.2k | 🟡 help wanted | 2026-10-21 | [📘 guide](https://github.com/open-quantum-safe/liboqs/blob/HEAD/CONTRIBUTING.md) |
 | [Disabling columnstore does not pause columnstore policies](https://github.com/timescale/timescaledb/issues/8960) 💬 4 | [timescale/timescaledb](https://github.com/timescale/timescaledb) | 23.9k | 🟢 beginner | 2026-10-20 | ✍️ CLA · [📘 guide](https://github.com/timescale/timescaledb/blob/HEAD/CONTRIBUTING.md) |
@@ -104,8 +105,6 @@
 | [\[Bug\] B104 lock LEDs go dark until reboot (Leyden Jar firmware) - patch attached](https://github.com/qmk/qmk_firmware/issues/26496) 💬 1 | [qmk/qmk_firmware](https://github.com/qmk/qmk_firmware) | 20.9k | 🟡 help wanted | 2026-10-16 |  |
 | [Preserve layout after coming back from sleep](https://github.com/asmvik/yabai/issues/259) 💬 20 | [asmvik/yabai](https://github.com/asmvik/yabai) | 29.9k | 🟡 help wanted | 2026-10-15 |  |
 | [Failing to use close-on-exec](https://github.com/microsoft/msquic/issues/4980) 💬 7 | [microsoft/msquic](https://github.com/microsoft/msquic) | 4.8k | 🟢 beginner | 2026-10-13 | ✍️ CLA · [📘 guide](https://github.com/microsoft/msquic/blob/HEAD/.github/CONTRIBUTING.md) |
-| [Listener close does not release the UDP endpoint synchronously: deferred socket close on kqueue/epoll, and bin](https://github.com/microsoft/msquic/issues/6374) 💬 1 | [microsoft/msquic](https://github.com/microsoft/msquic) | 4.8k | 🟡 help wanted | 2026-10-13 | ✍️ CLA · [📘 guide](https://github.com/microsoft/msquic/blob/HEAD/.github/CONTRIBUTING.md) |
-| [\[Crates.IO\] When will you be restarting publishing updates on crates.io](https://github.com/microsoft/msquic/issues/6366) 💬 1 | [microsoft/msquic](https://github.com/microsoft/msquic) | 4.8k | 🟡 help wanted | 2026-10-13 | ✍️ CLA · [📘 guide](https://github.com/microsoft/msquic/blob/HEAD/.github/CONTRIBUTING.md) |
 | [GPO to disable the "awake indefinitely" feature & screen on](https://github.com/microsoft/PowerToys/issues/40546) 💬 20 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 142k | 🟡 help wanted | 2026-10-12 | [📘 guide](https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md) |
 | [\[KBM\] Adding exceptions to "All Apps", or defining a list of apps for a same shortcut](https://github.com/microsoft/PowerToys/issues/6276) 💬 14 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 142k | 🟡 help wanted | 2026-10-11 | [📘 guide](https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md) |
 | [Display mouse location and windows clipboard manager not working after switching 'ctrl' and 'alt'](https://github.com/microsoft/PowerToys/issues/11878) 💬 3 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 142k | 🟡 help wanted | 2026-10-11 | [📘 guide](https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md) |
@@ -121,7 +120,6 @@
 | [\[Bug\] DOIO KB16-01 (rev1) large knob registers two inputs per detent](https://github.com/qmk/qmk_firmware/issues/26378) 💬 3 | [qmk/qmk_firmware](https://github.com/qmk/qmk_firmware) | 20.9k | 🟡 help wanted | 2026-10-04 |  |
 | [\[Bug\] GMMK Pro rev1 ANSI: LEDs on first AW20216S driver stay dark on master; fixed by lowering SPI speed](https://github.com/qmk/qmk_firmware/issues/26492) | [qmk/qmk_firmware](https://github.com/qmk/qmk_firmware) | 20.9k | 🟡 help wanted | 2026-09-30 |  |
 | [Bank MSB shouldn't always be ignored in XG mode](https://github.com/FluidSynth/fluidsynth/issues/1378) 💬 26 | [FluidSynth/fluidsynth](https://github.com/FluidSynth/fluidsynth) | 2.6k | 🟡 help wanted | 2026-09-29 | [📘 guide](https://github.com/FluidSynth/fluidsynth/blob/HEAD/CONTRIBUTING.md) |
-| [macOS: intermittent CONNECTION_IDLE during handshake on loopback under sustained connect load](https://github.com/microsoft/msquic/issues/6265) 💬 2 | [microsoft/msquic](https://github.com/microsoft/msquic) | 4.8k | 🟡 help wanted | 2026-09-26 | ✍️ CLA · [📘 guide](https://github.com/microsoft/msquic/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Add render scale to about window (and compatibility reports)](https://github.com/xemu-project/xemu/issues/1000) 💬 2 | [xemu-project/xemu](https://github.com/xemu-project/xemu) | 4.4k | 🟢 beginner | 2026-09-25 | [📘 guide](https://github.com/xemu-project/xemu/blob/HEAD/CONTRIBUTING.md) |
 | [\[BUG\] Unable to restore the database](https://github.com/mydumper/mydumper/issues/2355) 💬 3 | [mydumper/mydumper](https://github.com/mydumper/mydumper) | 3.3k | 🟡 help wanted | 2026-09-24 |  |
 | [Investigate AddressSanitizer-like diagnostics for ThreadX](https://github.com/eclipse-threadx/threadx/issues/764) | [eclipse-threadx/threadx](https://github.com/eclipse-threadx/threadx) | 3.6k | 🟡 help wanted | 2026-09-22 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/eclipse-threadx/threadx/blob/HEAD/CONTRIBUTING.md) |
@@ -163,7 +161,6 @@
 | [OSX compatibility](https://github.com/cboxdoerfer/fsearch/issues/7) 💬 14 | [cboxdoerfer/fsearch](https://github.com/cboxdoerfer/fsearch) | 4.6k | 🟡 help wanted | 2026-07-14 | [📘 guide](https://github.com/cboxdoerfer/fsearch/blob/HEAD/CONTRIBUTING.md) |
 | [s2n_config_set_session_cache_onoff Only Works if Caching Callbacks are Already Set](https://github.com/aws/s2n-tls/issues/3463) 💬 2 | [aws/s2n-tls](https://github.com/aws/s2n-tls) | 4.8k | 🟢 beginner | 2026-07-12 |  |
 | [Sioyek does not start](https://github.com/ahrm/sioyek/issues/1283) 💬 18 | [ahrm/sioyek](https://github.com/ahrm/sioyek) | 10.1k | 🟡 help wanted | 2026-07-09 |  |
-| [Support Client Migration (Client Side)](https://github.com/microsoft/msquic/issues/1946) 💬 5 | [microsoft/msquic](https://github.com/microsoft/msquic) | 4.8k | 🟡 help wanted | 2026-07-09 | ✍️ CLA · [📘 guide](https://github.com/microsoft/msquic/blob/HEAD/.github/CONTRIBUTING.md) |
 | [External datagram I/O for the connection state machine](https://github.com/microsoft/msquic/issues/6132) 💬 2 | [microsoft/msquic](https://github.com/microsoft/msquic) | 4.8k | 🟡 help wanted | 2026-07-07 | ✍️ CLA · [📘 guide](https://github.com/microsoft/msquic/blob/HEAD/.github/CONTRIBUTING.md) |
 | [minor security issue: file descriptor leakage](https://github.com/DynamoRIO/dynamorio/issues/2884) 💬 1 | [DynamoRIO/dynamorio](https://github.com/DynamoRIO/dynamorio) | 3.2k | 🟢 beginner | 2026-07-07 | ✍️ CLA · [📘 guide](https://github.com/DynamoRIO/dynamorio/blob/HEAD/CONTRIBUTING.md) |
 | [\[YSQL\] Investigate point-lookup path for fully-bound hash PK IN queries](https://github.com/yugabyte/yugabyte-db/issues/32026) 💬 1 | [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db) | 10.7k | 🟢 beginner | 2026-07-06 | 🤖 disclose AI use |

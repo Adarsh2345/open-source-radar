@@ -1,10 +1,10 @@
 # Haskell issues
 
-**40** open issues (10 labeled for beginners) across **6** active Haskell projects.
+**41** open issues (10 labeled for beginners) across **6** active Haskell projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/haskell.xml)
 
-> Updated automatically on **2026-12-09 03:23 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-09 19:42 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [New-pipeline: Update utility packages](https://github.com/AccelerateHS/accelerate/issues/573) 💬 2 | [AccelerateHS/accelerate](https://github.com/AccelerateHS/accelerate) | 1k | 🟡 help wanted | 2026-12-09 |  |
 | [Rename a hero in-game](https://github.com/LambdaHack/LambdaHack/issues/264) 💬 1 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟡 help wanted | 2026-11-24 |  |
 | [Add more tutorial hints](https://github.com/LambdaHack/LambdaHack/issues/241) 💬 1 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟢 beginner | 2026-11-24 |  |
 | [Set up Windows CI, with artifacts](https://github.com/LambdaHack/LambdaHack/issues/299) 💬 1 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟡 help wanted | 2026-11-24 |  |
