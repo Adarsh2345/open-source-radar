@@ -1,10 +1,10 @@
 # Scala issues
 
-**33** open issues (14 labeled for beginners) across **18** active Scala projects.
+**32** open issues (13 labeled for beginners) across **17** active Scala projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/scala.xml)
 
-> Updated automatically on **2026-12-09 19:42 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-10 21:39 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,7 +12,6 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [\[BUG\] VowpalWabbitPythonBase.setInitialModel is unreachable, returns None, and expects a model instead of byte](https://github.com/microsoft/SynapseML/issues/2922) 💬 3 | [microsoft/SynapseML](https://github.com/microsoft/SynapseML) | 5.3k | 🟢 beginner | 2026-12-09 | ✍️ CLA · [📘 guide](https://github.com/microsoft/SynapseML/blob/HEAD/CONTRIBUTING.md) |
 | [Recorder: Record WebSocket Upgrade requests as ws.connect](https://github.com/gatling/gatling/issues/3595) 💬 1 | [gatling/gatling](https://github.com/gatling/gatling) | 7k | 🟡 help wanted | 2026-12-06 | [📘 guide](https://github.com/gatling/gatling/blob/HEAD/CONTRIBUTING.md) |
 | [perf: let a partial aggregate skip aggregation when it computes AVG](https://github.com/apache/datafusion-comet/issues/7791) 💬 2 | [apache/datafusion-comet](https://github.com/apache/datafusion-comet) | 1.3k | 🟡 help wanted | 2026-12-02 | ✍️ CLA · [📘 guide](https://github.com/apache/datafusion-comet/blob/HEAD/CONTRIBUTING.md) |
 | [perf: measure whether exporting the output schema with every native batch matters outside microbenchmarks](https://github.com/apache/datafusion-comet/issues/7790) 💬 1 | [apache/datafusion-comet](https://github.com/apache/datafusion-comet) | 1.3k | 🟡 help wanted | 2026-12-01 | ✍️ CLA · [📘 guide](https://github.com/apache/datafusion-comet/blob/HEAD/CONTRIBUTING.md) |
@@ -32,9 +31,9 @@
 | [Unable to create a routes file with same name as a method in Predef](https://github.com/playframework/playframework/issues/10204) 💬 7 | [playframework/playframework](https://github.com/playframework/playframework) | 12.6k | 🟡 help wanted | 2026-09-18 |  |
 | [EntityDecoder MediaRange translation](https://github.com/http4s/http4s/issues/4973) 💬 11 | [http4s/http4s](https://github.com/http4s/http4s) | 2.6k | 🟢 beginner | 2026-09-05 | [📘 guide](https://github.com/http4s/http4s/blob/HEAD/CONTRIBUTING.md) |
 | [\[FEATURE\] Extract kyuubiClientPrincipal/kyuubiClientKeytab from JDBC connection properties](https://github.com/apache/kyuubi/issues/6689) 💬 1 | [apache/kyuubi](https://github.com/apache/kyuubi) | 2.4k | 🟢 beginner | 2026-08-31 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/apache/kyuubi/blob/HEAD/CONTRIBUTING.md) |
-| [\[feature\]: Make methods like 'Kyo.collectAll' available in objects like 'Sync'](https://github.com/getkyo/kyo/issues/1640) 💬 2 | [getkyo/kyo](https://github.com/getkyo/kyo) | 829 | 🟢 beginner | 2026-08-28 | [📘 guide](https://github.com/getkyo/kyo/blob/HEAD/CONTRIBUTING.md) |
-| [\[actor\] Opt-in per-actor dead-letter queue for unprocessed messages on shutdown](https://github.com/getkyo/kyo/issues/1690) | [getkyo/kyo](https://github.com/getkyo/kyo) | 829 | 🟡 help wanted | 2026-08-28 | [📘 guide](https://github.com/getkyo/kyo/blob/HEAD/CONTRIBUTING.md) |
-| [\[feature\]: Kerberos auth for kyo-sql-postgres](https://github.com/getkyo/kyo/issues/1841) | [getkyo/kyo](https://github.com/getkyo/kyo) | 829 | 🟡 help wanted | 2026-08-28 | [📘 guide](https://github.com/getkyo/kyo/blob/HEAD/CONTRIBUTING.md) |
+| [\[feature\]: Make methods like 'Kyo.collectAll' available in objects like 'Sync'](https://github.com/getkyo/kyo/issues/1640) 💬 2 | [getkyo/kyo](https://github.com/getkyo/kyo) | 830 | 🟢 beginner | 2026-08-28 | [📘 guide](https://github.com/getkyo/kyo/blob/HEAD/CONTRIBUTING.md) |
+| [\[actor\] Opt-in per-actor dead-letter queue for unprocessed messages on shutdown](https://github.com/getkyo/kyo/issues/1690) | [getkyo/kyo](https://github.com/getkyo/kyo) | 830 | 🟡 help wanted | 2026-08-28 | [📘 guide](https://github.com/getkyo/kyo/blob/HEAD/CONTRIBUTING.md) |
+| [\[feature\]: Kerberos auth for kyo-sql-postgres](https://github.com/getkyo/kyo/issues/1841) | [getkyo/kyo](https://github.com/getkyo/kyo) | 830 | 🟡 help wanted | 2026-08-28 | [📘 guide](https://github.com/getkyo/kyo/blob/HEAD/CONTRIBUTING.md) |
 | [Board editor: possibly disable 960 Castling in standard](https://github.com/lichess-org/lila/issues/12926) 💬 9 | [lichess-org/lila](https://github.com/lichess-org/lila) | 19.1k | 🟢 beginner | 2026-08-15 | 🤖 disclose AI use · [📘 guide](https://github.com/lichess-org/lila/blob/HEAD/CONTRIBUTING.md) |
 | [Clean constructor parameters for 'Indexer' and 'ScalaCli'](https://github.com/scalameta/metals/issues/4788) 💬 6 | [scalameta/metals](https://github.com/scalameta/metals) | 2.4k | 🟢 beginner | 2026-08-12 | [📘 guide](https://github.com/scalameta/metals/blob/HEAD/CONTRIBUTING.md) |
 | [Add chicken-bit support to BOOM](https://github.com/riscv-boom/riscv-boom/issues/36) 💬 5 | [riscv-boom/riscv-boom](https://github.com/riscv-boom/riscv-boom) | 2.3k | 🟢 beginner | 2026-08-03 |  |

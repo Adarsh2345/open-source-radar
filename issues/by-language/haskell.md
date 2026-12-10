@@ -1,10 +1,10 @@
 # Haskell issues
 
-**41** open issues (10 labeled for beginners) across **6** active Haskell projects.
+**40** open issues (10 labeled for beginners) across **6** active Haskell projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/haskell.xml)
 
-> Updated automatically on **2026-12-09 19:42 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-10 21:39 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,8 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Emacs mode: support emacs' own highlighting schema](https://github.com/agda/agda/issues/3321) 💬 4 | [agda/agda](https://github.com/agda/agda) | 3k | 🟡 help wanted | 2026-12-10 | [📘 guide](https://github.com/agda/agda/blob/HEAD/CONTRIBUTING.md) |
+| [Auto-scale fonts in full-screen mode](https://github.com/LambdaHack/LambdaHack/issues/249) 💬 4 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟢 beginner | 2026-12-10 |  |
 | [New-pipeline: Update utility packages](https://github.com/AccelerateHS/accelerate/issues/573) 💬 2 | [AccelerateHS/accelerate](https://github.com/AccelerateHS/accelerate) | 1k | 🟡 help wanted | 2026-12-09 |  |
 | [Rename a hero in-game](https://github.com/LambdaHack/LambdaHack/issues/264) 💬 1 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟡 help wanted | 2026-11-24 |  |
 | [Add more tutorial hints](https://github.com/LambdaHack/LambdaHack/issues/241) 💬 1 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟢 beginner | 2026-11-24 |  |
@@ -29,7 +31,6 @@
 | [Create the machinery to randomly generate human character backstories](https://github.com/LambdaHack/LambdaHack/issues/153) 💬 5 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟢 beginner | 2026-11-24 |  |
 | [Change cursor according to mode in SDL2 frontend](https://github.com/LambdaHack/LambdaHack/issues/95) 💬 4 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟡 help wanted | 2026-11-24 |  |
 | [Let the player take notes](https://github.com/LambdaHack/LambdaHack/issues/70) 💬 1 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟢 beginner | 2026-11-24 |  |
-| [Auto-scale fonts in full-screen mode](https://github.com/LambdaHack/LambdaHack/issues/249) 💬 2 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟢 beginner | 2026-11-24 |  |
 | [When item spotted and other things happen in the same turn, the item is no longer highlighted with a crosshair](https://github.com/LambdaHack/LambdaHack/issues/240) 💬 2 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟡 help wanted | 2026-11-24 |  |
 | [Borderless fullscreen window doesn't stay on top](https://github.com/LambdaHack/LambdaHack/issues/239) 💬 1 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟡 help wanted | 2026-11-24 |  |
 | [Make the Outcome type a content kind instead](https://github.com/LambdaHack/LambdaHack/issues/238) 💬 1 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟡 help wanted | 2026-11-24 |  |
@@ -38,7 +39,6 @@
 | [Add tooltips](https://github.com/LambdaHack/LambdaHack/issues/43) 💬 5 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟡 help wanted | 2026-11-24 |  |
 | [Make equipment capacity a stat, not a hardwired constant](https://github.com/LambdaHack/LambdaHack/issues/218) 💬 1 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟡 help wanted | 2026-11-24 |  |
 | [In the actor skills menu, display the list of all active bonuses/maluses for each skill](https://github.com/LambdaHack/LambdaHack/issues/163) 💬 1 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟡 help wanted | 2026-11-24 |  |
-| [Word64 quotient/remainder optimization changes proven results and introduces division by zero](https://github.com/agda/agda/issues/8931) | [agda/agda](https://github.com/agda/agda) | 3k | 🟡 help wanted | 2026-11-19 | [📘 guide](https://github.com/agda/agda/blob/HEAD/CONTRIBUTING.md) |
 | [Trusted registries don't work correctly for multi-part repo names](https://github.com/hadolint/hadolint/issues/401) 💬 9 | [hadolint/hadolint](https://github.com/hadolint/hadolint) | 12.6k | 🟡 help wanted | 2026-11-15 |  |
 | [Resurrecting the MySQL backend](https://github.com/haskell-beam/beam/issues/822) 💬 6 | [haskell-beam/beam](https://github.com/haskell-beam/beam) | 639 | 🟡 help wanted | 2026-11-10 |  |
 | [Warning that has been turned off is reported](https://github.com/agda/agda/issues/8886) 💬 2 | [agda/agda](https://github.com/agda/agda) | 3k | 🟡 help wanted | 2026-11-02 | [📘 guide](https://github.com/agda/agda/blob/HEAD/CONTRIBUTING.md) |
@@ -46,7 +46,6 @@
 | [Encourage using mutual/forward declarations over interleaved mutual](https://github.com/agda/agda/issues/8018) 💬 2 | [agda/agda](https://github.com/agda/agda) | 3k | 🟡 help wanted | 2026-10-21 | [📘 guide](https://github.com/agda/agda/blob/HEAD/CONTRIBUTING.md) |
 | ['ClashesViaRenaming' too strict](https://github.com/agda/agda/issues/8786) | [agda/agda](https://github.com/agda/agda) | 3k | 🟢 beginner | 2026-10-21 | [📘 guide](https://github.com/agda/agda/blob/HEAD/CONTRIBUTING.md) |
 | [New-pipeline: use Parlaylib allocator on Windows](https://github.com/AccelerateHS/accelerate/issues/576) 💬 3 | [AccelerateHS/accelerate](https://github.com/AccelerateHS/accelerate) | 1k | 🟡 help wanted | 2026-10-06 |  |
-| [Update utility packages for Accelerate 1.4](https://github.com/AccelerateHS/accelerate/issues/580) 💬 3 | [AccelerateHS/accelerate](https://github.com/AccelerateHS/accelerate) | 1k | 🟡 help wanted | 2026-10-06 |  |
 | [New pipeline: atrace on PTX](https://github.com/AccelerateHS/accelerate/issues/582) | [AccelerateHS/accelerate](https://github.com/AccelerateHS/accelerate) | 1k | 🟢 beginner | 2026-10-06 |  |
 | [RepeatedNamesInImportDirective error too strict](https://github.com/agda/agda/issues/8237) 💬 2 | [agda/agda](https://github.com/agda/agda) | 3k | 🟢 beginner | 2026-10-04 | [📘 guide](https://github.com/agda/agda/blob/HEAD/CONTRIBUTING.md) |
 | [Use github actions' cron to build additional libraries?](https://github.com/agda/agda/issues/4328) 💬 5 | [agda/agda](https://github.com/agda/agda) | 3k | 🟡 help wanted | 2026-09-02 | [📘 guide](https://github.com/agda/agda/blob/HEAD/CONTRIBUTING.md) |

@@ -1,10 +1,10 @@
 # Zig issues
 
-**9** open issues (7 labeled for beginners) across **5** active Zig projects.
+**10** open issues (7 labeled for beginners) across **5** active Zig projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/zig.xml)
 
-> Updated automatically on **2026-12-09 19:42 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-10 21:39 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,8 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Add CI check to check repo for any dangerous characters or substrings in text](https://github.com/roc-lang/roc/issues/6963) | [roc-lang/roc](https://github.com/roc-lang/roc) | 6.3k | 🟢 beginner | 2026-12-10 |  |
+| [How to help users with accidental copies](https://github.com/roc-lang/roc/issues/4198) | [roc-lang/roc](https://github.com/roc-lang/roc) | 6.3k | 🟡 help wanted | 2026-12-10 |  |
 | [add code action that simplifies variable initialization](https://github.com/zigtools/zls/issues/2098) 💬 4 | [zigtools/zls](https://github.com/zigtools/zls) | 5.5k | 🟢 beginner | 2026-12-08 | 📄 AI policy · [📘 guide](https://github.com/zigtools/zls/blob/HEAD/CONTRIBUTING.md) |
 | [lookup 'zls.json' config file in a subdirectory](https://github.com/zigtools/zls/issues/3347) | [zigtools/zls](https://github.com/zigtools/zls) | 5.5k | 🟢 beginner | 2026-12-08 | 📄 AI policy · [📘 guide](https://github.com/zigtools/zls/blob/HEAD/CONTRIBUTING.md) |
 | [add asdf plugin to repo](https://github.com/roc-lang/roc/issues/6076) 💬 4 | [roc-lang/roc](https://github.com/roc-lang/roc) | 6.3k | 🟢 beginner | 2026-12-03 |  |
@@ -19,5 +21,4 @@
 | [Logarithm builtins for F32, F64, Dec](https://github.com/roc-lang/roc/issues/5107) 💬 4 | [roc-lang/roc](https://github.com/roc-lang/roc) | 6.3k | 🟢 beginner | 2026-11-05 |  |
 | [H3: is there a supported way to chain windows with REF2VA references? (chained windows + ref_images are mutual](https://github.com/ddalcu/mlx-serve/issues/316) 💬 5 | [ddalcu/mlx-serve](https://github.com/ddalcu/mlx-serve) | 2.8k | 🟡 help wanted | 2026-10-26 | [📘 guide](https://github.com/ddalcu/mlx-serve/blob/HEAD/CONTRIBUTING.md) |
 | [Support all of WASI preview1 functions](https://github.com/mewz-project/mewz/issues/1) | [mewz-project/mewz](https://github.com/mewz-project/mewz) | 700 | 🟢 beginner | 2026-09-05 |  |
-| [Add CI check to check repo for any dangerous characters or substrings in text](https://github.com/roc-lang/roc/issues/6963) | [roc-lang/roc](https://github.com/roc-lang/roc) | 6.3k | 🟢 beginner | 2026-07-18 |  |
 | ['roc init'](https://github.com/roc-lang/roc/issues/3139) 💬 2 | [roc-lang/roc](https://github.com/roc-lang/roc) | 6.3k | 🟢 beginner | 2026-06-27 |  |
