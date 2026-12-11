@@ -1,10 +1,10 @@
 # Vue issues
 
-**22** open issues (14 labeled for beginners) across **9** active Vue projects.
+**21** open issues (13 labeled for beginners) across **8** active Vue projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/vue.xml)
 
-> Updated automatically on **2026-12-10 21:39 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-11 22:42 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,7 +12,6 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [使用客户端发送消息时没有选择压缩条件，但实际消息好像还是进行了Snappy 压缩](https://github.com/Bronya0/Kafka-King/issues/117) 💬 2 | [Bronya0/Kafka-King](https://github.com/Bronya0/Kafka-King) | 1.4k | 🟢 beginner | 2026-12-08 |  |
 | [Improve public documents sharing](https://github.com/Smaug6739/Alexandrie/issues/608) | [Smaug6739/Alexandrie](https://github.com/Smaug6739/Alexandrie) | 4k | 🟢 beginner | 2026-11-01 | [📘 guide](https://github.com/Smaug6739/Alexandrie/blob/HEAD/CONTRIBUTING.md) |
 | [\[Feature Request\]: Grey option for main and secondary color theme](https://github.com/FreeTubeApp/FreeTube/issues/2600) 💬 7 | [FreeTubeApp/FreeTube](https://github.com/FreeTubeApp/FreeTube) | 22.7k | 🟢 beginner | 2026-10-31 | [📘 guide](https://github.com/FreeTubeApp/FreeTube/blob/HEAD/CONTRIBUTING.md) |
 | [Instance-level custom CSS (or permalink-disable flag) for published documents](https://github.com/Smaug6739/Alexandrie/issues/795) 💬 1 | [Smaug6739/Alexandrie](https://github.com/Smaug6739/Alexandrie) | 4k | 🟢 beginner | 2026-10-31 | [📘 guide](https://github.com/Smaug6739/Alexandrie/blob/HEAD/CONTRIBUTING.md) |

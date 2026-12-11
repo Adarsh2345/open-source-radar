@@ -1,10 +1,10 @@
 # Julia issues
 
-**47** open issues (36 labeled for beginners) across **16** active Julia projects.
+**60** open issues (44 labeled for beginners) across **17** active Julia projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/julia.xml)
 
-> Updated automatically on **2026-12-10 21:39 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-11 22:42 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,9 +12,22 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [Possible hard wall boundary condition for particle?](https://github.com/qojulia/QuantumOptics.jl/issues/380) 💬 4 | [qojulia/QuantumOptics.jl](https://github.com/qojulia/QuantumOptics.jl) | 628 | 🟢 beginner | 2026-12-08 |  |
+| [Annotations do not pick up the Juno theme font color](https://github.com/JuliaPlots/Plots.jl/issues/2707) 💬 1 | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟢 beginner | 2026-12-11 |  |
+| [\[FR\] Atheme, similar to Mathematica's monochrome theme](https://github.com/JuliaPlots/Plots.jl/issues/5226) | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟢 beginner | 2026-12-11 |  |
+| [\[FR\] Way to modify series labels after plot creation.](https://github.com/JuliaPlots/Plots.jl/issues/2851) 💬 3 | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟢 beginner | 2026-12-11 |  |
+| [\[FR\] Series type pixel](https://github.com/JuliaPlots/Plots.jl/issues/2859) 💬 9 | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟢 beginner | 2026-12-11 |  |
+| [Polar plots radial axis limits. PGFPlots](https://github.com/JuliaPlots/Plots.jl/issues/1244) 💬 3 | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟡 help wanted | 2026-12-11 |  |
+| [Clean up temporary files, avoid leaking file handles](https://github.com/JuliaPlots/Plots.jl/issues/645) 💬 6 | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟢 beginner | 2026-12-11 |  |
+| [improvements for plotattr](https://github.com/JuliaPlots/Plots.jl/issues/676) | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟢 beginner | 2026-12-11 |  |
+| [Sparsify Data](https://github.com/JuliaPlots/Plots.jl/issues/847) 💬 4 | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟢 beginner | 2026-12-11 |  |
+| [Draw closed hollow shapes](https://github.com/JuliaPlots/Plots.jl/issues/972) 💬 2 | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟡 help wanted | 2026-12-11 |  |
+| [\[FR\] Skip writing GR figures to disk](https://github.com/JuliaPlots/Plots.jl/issues/3513) 💬 4 | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟢 beginner | 2026-12-11 |  |
+| [\[FR\] RTL text is not rendered correctly](https://github.com/JuliaPlots/Plots.jl/issues/4127) 💬 1 | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟡 help wanted | 2026-12-11 |  |
+| [\[FR\] Unicode barplot](https://github.com/JuliaPlots/Plots.jl/issues/4313) 💬 2 | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟡 help wanted | 2026-12-11 |  |
+| [\[FR\] Make it easier to have custom labels for levels in contour plot](https://github.com/JuliaPlots/Plots.jl/issues/4531) | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟡 help wanted | 2026-12-11 |  |
+| [Possible hard wall boundary condition for particle?](https://github.com/qojulia/QuantumOptics.jl/issues/380) 💬 4 | [qojulia/QuantumOptics.jl](https://github.com/qojulia/QuantumOptics.jl) | 627 | 🟢 beginner | 2026-12-08 |  |
 | [Implement '@formula' support in 'Kriging' model](https://github.com/JuliaEarth/GeoStats.jl/issues/573) 💬 2 | [JuliaEarth/GeoStats.jl](https://github.com/JuliaEarth/GeoStats.jl) | 596 | 🟡 help wanted | 2026-12-01 | [📘 guide](https://github.com/JuliaEarth/GeoStats.jl/blob/HEAD/CONTRIBUTING.md) |
-| [Tab completion of symbols](https://github.com/JuliaDebug/Debugger.jl/issues/233) 💬 3 | [JuliaDebug/Debugger.jl](https://github.com/JuliaDebug/Debugger.jl) | 516 | 🟢 beginner | 2026-12-01 |  |
+| [Tab completion of symbols](https://github.com/JuliaDebug/Debugger.jl/issues/233) 💬 3 | [JuliaDebug/Debugger.jl](https://github.com/JuliaDebug/Debugger.jl) | 515 | 🟢 beginner | 2026-12-01 |  |
 | [FR: Random sampler for 'Iterators.ProductIterator'](https://github.com/JuliaLang/julia/issues/43266) 💬 5 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49.3k | 🟢 beginner | 2026-11-13 | 🤖 disclose AI use · [📘 guide](https://github.com/JuliaLang/julia/blob/HEAD/CONTRIBUTING.md) |
 | [Explicitly document the 'missing' behavior for all functions that handle 'missing' values](https://github.com/JuliaLang/julia/issues/45142) 💬 4 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49.3k | 🟢 beginner | 2026-11-13 | 🤖 disclose AI use · [📘 guide](https://github.com/JuliaLang/julia/blob/HEAD/CONTRIBUTING.md) |
 | [Better error message when uuid is not present in Project.toml](https://github.com/JuliaLang/PackageCompiler.jl/issues/1033) 💬 3 | [JuliaLang/PackageCompiler.jl](https://github.com/JuliaLang/PackageCompiler.jl) | 1.6k | 🟢 beginner | 2026-11-11 |  |
@@ -57,5 +70,5 @@
 | [CI job to push automated fixes to PRs](https://github.com/JuliaDocs/Documenter.jl/issues/2229) 💬 6 | [JuliaDocs/Documenter.jl](https://github.com/JuliaDocs/Documenter.jl) | 924 | 🟢 beginner | 2026-07-23 | 🤖 disclose AI use |
 | [API for Hessian](https://github.com/EnzymeAD/Enzyme.jl/issues/1495) 💬 3 | [EnzymeAD/Enzyme.jl](https://github.com/EnzymeAD/Enzyme.jl) | 597 | 🟢 beginner | 2026-07-20 | [📘 guide](https://github.com/EnzymeAD/Enzyme.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Some Projects that are Available for Future Work](https://github.com/QuantEcon/QuantEcon.jl/issues/83) 💬 16 | [QuantEcon/QuantEcon.jl](https://github.com/QuantEcon/QuantEcon.jl) | 556 | 🟡 help wanted | 2026-07-15 |  |
-| [Provide interpolation function 'f(x, y)' for user-driven postprocessing of results](https://github.com/trixi-framework/Trixi.jl/issues/1291) 💬 4 | [trixi-framework/Trixi.jl](https://github.com/trixi-framework/Trixi.jl) | 740 | 🟢 beginner | 2026-07-13 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/trixi-framework/Trixi.jl/blob/HEAD/CONTRIBUTING.md) |
+| [Provide interpolation function 'f(x, y)' for user-driven postprocessing of results](https://github.com/trixi-framework/Trixi.jl/issues/1291) 💬 4 | [trixi-framework/Trixi.jl](https://github.com/trixi-framework/Trixi.jl) | 741 | 🟢 beginner | 2026-07-13 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/trixi-framework/Trixi.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Space between unary prefix operator and operand is not removed](https://github.com/JuliaEditorSupport/JuliaFormatter.jl/issues/281) 💬 5 | [JuliaEditorSupport/JuliaFormatter.jl](https://github.com/JuliaEditorSupport/JuliaFormatter.jl) | 652 | 🟢 beginner | 2026-07-01 |  |
