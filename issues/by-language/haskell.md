@@ -1,10 +1,10 @@
 # Haskell issues
 
-**39** open issues (10 labeled for beginners) across **6** active Haskell projects.
+**40** open issues (10 labeled for beginners) across **6** active Haskell projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/haskell.xml)
 
-> Updated automatically on **2026-12-12 21:29 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-13 20:32 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Confusing parse error message: not in scope name not mentioned](https://github.com/agda/agda/issues/3632) 💬 1 | [agda/agda](https://github.com/agda/agda) | 3k | 🟡 help wanted | 2026-12-13 | [📘 guide](https://github.com/agda/agda/blob/HEAD/CONTRIBUTING.md) |
 | [Auto-scale fonts in full-screen mode](https://github.com/LambdaHack/LambdaHack/issues/249) 💬 10 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟢 beginner | 2026-12-11 |  |
 | [Moving BigBorderlessWindow and ModeChange windows between monitors causes rendering and display issues](https://github.com/LambdaHack/LambdaHack/issues/310) 💬 1 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟡 help wanted | 2026-12-11 |  |
 | [Emacs mode: support emacs' own highlighting schema](https://github.com/agda/agda/issues/3321) 💬 4 | [agda/agda](https://github.com/agda/agda) | 3k | 🟡 help wanted | 2026-12-10 | [📘 guide](https://github.com/agda/agda/blob/HEAD/CONTRIBUTING.md) |
