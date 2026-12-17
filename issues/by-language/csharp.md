@@ -1,10 +1,10 @@
 # C# issues
 
-**211** open issues (53 labeled for beginners) across **73** active C# projects.
+**213** open issues (53 labeled for beginners) across **73** active C# projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/csharp.xml)
 
-> Updated automatically on **2026-12-17 00:07 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-17 12:22 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,9 +12,12 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Data Annotation Validation for MudSelect in Multiple Mode](https://github.com/MudBlazor/MudBlazor/issues/4781) 💬 4 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-12-17 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
+| [Customizable user-defined actions (in the context menu)](https://github.com/Ruben2776/PicView/issues/383) 💬 2 | [Ruben2776/PicView](https://github.com/Ruben2776/PicView) | 3.9k | 🟡 help wanted | 2026-12-17 | [📘 guide](https://github.com/Ruben2776/PicView/blob/HEAD/CONTRIBUTING.md) |
+| [JetBrains inspections don't see Arch query source generators and cause warnings on 'partial'](https://github.com/Revolutionary-Games/Thrive/issues/7699) 💬 1 | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 3.9k | 🟡 help wanted | 2026-12-17 | 📄 AI policy · [📘 guide](https://github.com/Revolutionary-Games/Thrive/blob/HEAD/CONTRIBUTING.md) |
 | [New save name picking based on existing saves works weirdly with selection](https://github.com/Revolutionary-Games/Thrive/issues/7695) | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 3.9k | 🟢 beginner | 2026-12-16 | 📄 AI policy · [📘 guide](https://github.com/Revolutionary-Games/Thrive/blob/HEAD/CONTRIBUTING.md) |
 | [FluentFTP.GnuTLS: Windows ARM64 binaries so x64 and ARM64 are covered on Windows and Linux](https://github.com/robinrodricks/FluentFTP/issues/1889) 💬 5 | [robinrodricks/FluentFTP](https://github.com/robinrodricks/FluentFTP) | 3.4k | 🟡 help wanted | 2026-12-16 |  |
-| [Passenger in Ukrainian](https://github.com/Zaneris/passenger/issues/3182) 💬 1 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | 1.9k | 🟡 help wanted | 2026-12-16 | [📘 guide](https://github.com/Zaneris/passenger/blob/HEAD/CONTRIBUTING.md) |
+| [Passenger in Ukrainian](https://github.com/Zaneris/passenger/issues/3182) 💬 1 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | 2k | 🟡 help wanted | 2026-12-16 | [📘 guide](https://github.com/Zaneris/passenger/blob/HEAD/CONTRIBUTING.md) |
 | [Slider TickMarkLabels do not display correctly when the label contains a space](https://github.com/MudBlazor/MudBlazor/issues/14039) 💬 2 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-12-14 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
 | [MudAutocomplete changes its width when showing progress indicator](https://github.com/MudBlazor/MudBlazor/issues/11013) 💬 3 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-12-14 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
 | [MudTable: ServerData MultiSelection doesn't reset header/group set checkbox state correcttly](https://github.com/MudBlazor/MudBlazor/issues/11128) 💬 7 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-12-14 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
@@ -93,7 +96,6 @@
 | [Test failure: System.Linq.Tests.SequenceTests.Numbers_ProduceExpectedSequence](https://github.com/dotnet/runtime/issues/127125) 💬 3 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.5k | 🟡 help wanted | 2026-11-18 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
 | [Nullable DateTimeOffset .Value is executed locally in F#](https://github.com/dotnet/efcore/issues/14013) 💬 12 | [dotnet/efcore](https://github.com/dotnet/efcore) | 14.8k | 🟡 help wanted | 2026-11-18 | ✍️ CLA · [📘 guide](https://github.com/dotnet/efcore/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Support for new Material You guidelines](https://github.com/MudBlazor/MudBlazor/issues/3332) 💬 13 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-11-17 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
-| [Customizable user-defined actions (in the context menu)](https://github.com/Ruben2776/PicView/issues/383) 💬 2 | [Ruben2776/PicView](https://github.com/Ruben2776/PicView) | 3.9k | 🟡 help wanted | 2026-11-17 | [📘 guide](https://github.com/Ruben2776/PicView/blob/HEAD/CONTRIBUTING.md) |
 | [Expose partition number to tests](https://github.com/nunit/nunit/issues/5435) 💬 7 | [nunit/nunit](https://github.com/nunit/nunit) | 2.6k | 🟢 beginner | 2026-11-17 | ⚠️ AI restricted · [📘 guide](https://github.com/nunit/nunit/blob/HEAD/CONTRIBUTING.md) |
 | [Support Extracting files from Windows Installer Merge Modules (.msm files)](https://github.com/activescott/lessmsi/issues/216) 💬 2 | [activescott/lessmsi](https://github.com/activescott/lessmsi) | 1.8k | 🟡 help wanted | 2026-11-17 | [📘 guide](https://github.com/activescott/lessmsi/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Customize the Papercut inbox](https://github.com/ChangemakerStudios/Papercut-SMTP/issues/250) 💬 5 | [ChangemakerStudios/Papercut-SMTP](https://github.com/ChangemakerStudios/Papercut-SMTP) | 3.3k | 🟡 help wanted | 2026-11-15 |  |
@@ -210,7 +212,5 @@
 | [\[PAID BOUNTY\]\[LOCKED\] MonoGame 2D advanced series - Networking](https://github.com/MonoGame/MonoGame/issues/8821) 💬 2 | [MonoGame/MonoGame](https://github.com/MonoGame/MonoGame) | 14.7k | 🟡 help wanted | 2026-07-08 | ⚠️ AI restricted · [📘 guide](https://github.com/MonoGame/MonoGame/blob/HEAD/CONTRIBUTING.md) |
 | [Displaying Camera Settings](https://github.com/immichFrame/ImmichFrame/issues/386) 💬 8 | [immichFrame/ImmichFrame](https://github.com/immichFrame/ImmichFrame) | 2.5k | 🟢 beginner | 2026-07-08 | [📘 guide](https://github.com/immichFrame/ImmichFrame/blob/HEAD/CONTRIBUTING.md) |
 | [Add support for 'after.{SolutionName}.slnx.targets' for slnx solutions](https://github.com/dotnet/msbuild/issues/12166) 💬 4 | [dotnet/msbuild](https://github.com/dotnet/msbuild) | 5.6k | 🟡 help wanted | 2026-06-30 |  |
-| [Windows Ink should be easier to setup (easy mode?)](https://github.com/OpenTabletDriver/OpenTabletDriver/issues/1585) 💬 3 | [OpenTabletDriver/OpenTabletDriver](https://github.com/OpenTabletDriver/OpenTabletDriver) | 4.3k | 🟡 help wanted | 2026-06-30 | ⚠️ AI restricted · [📘 guide](https://github.com/OpenTabletDriver/OpenTabletDriver/blob/HEAD/CONTRIBUTING.md) |
-| [Update documentation for Vector3.Transform](https://github.com/MonoGame/MonoGame/issues/4586) 💬 7 | [MonoGame/MonoGame](https://github.com/MonoGame/MonoGame) | 14.7k | 🟡 help wanted | 2026-06-29 | ⚠️ AI restricted · [📘 guide](https://github.com/MonoGame/MonoGame/blob/HEAD/CONTRIBUTING.md) |
 
-Showing the 200 most recently updated. See all 211 on the website.
+Showing the 200 most recently updated. See all 213 on the website.
