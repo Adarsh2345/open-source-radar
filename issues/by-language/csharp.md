@@ -1,10 +1,10 @@
 # C# issues
 
-**213** open issues (53 labeled for beginners) across **73** active C# projects.
+**212** open issues (53 labeled for beginners) across **73** active C# projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/csharp.xml)
 
-> Updated automatically on **2026-12-17 12:22 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-17 21:54 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -17,7 +17,7 @@
 | [JetBrains inspections don't see Arch query source generators and cause warnings on 'partial'](https://github.com/Revolutionary-Games/Thrive/issues/7699) 💬 1 | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 3.9k | 🟡 help wanted | 2026-12-17 | 📄 AI policy · [📘 guide](https://github.com/Revolutionary-Games/Thrive/blob/HEAD/CONTRIBUTING.md) |
 | [New save name picking based on existing saves works weirdly with selection](https://github.com/Revolutionary-Games/Thrive/issues/7695) | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 3.9k | 🟢 beginner | 2026-12-16 | 📄 AI policy · [📘 guide](https://github.com/Revolutionary-Games/Thrive/blob/HEAD/CONTRIBUTING.md) |
 | [FluentFTP.GnuTLS: Windows ARM64 binaries so x64 and ARM64 are covered on Windows and Linux](https://github.com/robinrodricks/FluentFTP/issues/1889) 💬 5 | [robinrodricks/FluentFTP](https://github.com/robinrodricks/FluentFTP) | 3.4k | 🟡 help wanted | 2026-12-16 |  |
-| [Passenger in Ukrainian](https://github.com/Zaneris/passenger/issues/3182) 💬 1 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | 2k | 🟡 help wanted | 2026-12-16 | [📘 guide](https://github.com/Zaneris/passenger/blob/HEAD/CONTRIBUTING.md) |
+| [Passenger in Ukrainian](https://github.com/Zaneris/passenger/issues/3182) 💬 1 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | 2.1k | 🟡 help wanted | 2026-12-16 | [📘 guide](https://github.com/Zaneris/passenger/blob/HEAD/CONTRIBUTING.md) |
 | [Slider TickMarkLabels do not display correctly when the label contains a space](https://github.com/MudBlazor/MudBlazor/issues/14039) 💬 2 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-12-14 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
 | [MudAutocomplete changes its width when showing progress indicator](https://github.com/MudBlazor/MudBlazor/issues/11013) 💬 3 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-12-14 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
 | [MudTable: ServerData MultiSelection doesn't reset header/group set checkbox state correcttly](https://github.com/MudBlazor/MudBlazor/issues/11128) 💬 7 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-12-14 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
@@ -129,7 +129,7 @@
 | [\[Feature\] Enhance ASB Subscription Maintenance](https://github.com/BrighterCommand/Brighter/issues/2074) | [BrighterCommand/Brighter](https://github.com/BrighterCommand/Brighter) | 2.5k | 🟡 help wanted | 2026-10-23 | ✍️ CLA · [📘 guide](https://github.com/BrighterCommand/Brighter/blob/HEAD/CONTRIBUTING.md) |
 | [\[Feature\] Add support to Bulk post for SQS/SNS](https://github.com/BrighterCommand/Brighter/issues/3522) 💬 1 | [BrighterCommand/Brighter](https://github.com/BrighterCommand/Brighter) | 2.5k | 🟡 help wanted | 2026-10-23 | ✍️ CLA · [📘 guide](https://github.com/BrighterCommand/Brighter/blob/HEAD/CONTRIBUTING.md) |
 | [Option to Normalize Results by an Additive Baseline](https://github.com/dotnet/BenchmarkDotNet/issues/431) 💬 5 | [dotnet/BenchmarkDotNet](https://github.com/dotnet/BenchmarkDotNet) | 11.5k | 🟢 beginner | 2026-10-21 | [📘 guide](https://github.com/dotnet/BenchmarkDotNet/blob/HEAD/.github/CONTRIBUTING.md) |
-| [Windows 11 compatibility](https://github.com/Tichau/FileConverter/issues/211) 💬 14 | [Tichau/FileConverter](https://github.com/Tichau/FileConverter) | 15.9k | 🟡 help wanted | 2026-10-19 |  |
+| [Windows 11 compatibility](https://github.com/Tichau/FileConverter/issues/211) 💬 14 | [Tichau/FileConverter](https://github.com/Tichau/FileConverter) | 16k | 🟡 help wanted | 2026-10-19 |  |
 | [NSAttributedString/NSString constructor from StringBuilder](https://github.com/dotnet/macios/issues/15446) 💬 1 | [dotnet/macios](https://github.com/dotnet/macios) | 2.9k | 🟡 help wanted | 2026-10-19 |  |
 | [\[otlp\] UseOtlpExporter and AddOtlpExporter extensions don't play nice together](https://github.com/open-telemetry/opentelemetry-dotnet/issues/5538) 💬 5 | [open-telemetry/opentelemetry-dotnet](https://github.com/open-telemetry/opentelemetry-dotnet) | 3.8k | 🟡 help wanted | 2026-10-18 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/open-telemetry/opentelemetry-dotnet/blob/HEAD/CONTRIBUTING.md) |
 | [End-of-life version of NodeJS](https://github.com/Flow-Launcher/Flow.Launcher/issues/3100) 💬 6 | [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | 16.3k | 🟡 help wanted | 2026-10-17 |  |
@@ -213,4 +213,4 @@
 | [Displaying Camera Settings](https://github.com/immichFrame/ImmichFrame/issues/386) 💬 8 | [immichFrame/ImmichFrame](https://github.com/immichFrame/ImmichFrame) | 2.5k | 🟢 beginner | 2026-07-08 | [📘 guide](https://github.com/immichFrame/ImmichFrame/blob/HEAD/CONTRIBUTING.md) |
 | [Add support for 'after.{SolutionName}.slnx.targets' for slnx solutions](https://github.com/dotnet/msbuild/issues/12166) 💬 4 | [dotnet/msbuild](https://github.com/dotnet/msbuild) | 5.6k | 🟡 help wanted | 2026-06-30 |  |
 
-Showing the 200 most recently updated. See all 213 on the website.
+Showing the 200 most recently updated. See all 212 on the website.

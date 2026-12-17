@@ -1,10 +1,10 @@
 # C++ issues
 
-**311** open issues (105 labeled for beginners) across **95** active C++ projects.
+**310** open issues (104 labeled for beginners) across **95** active C++ projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/cpp.xml)
 
-> Updated automatically on **2026-12-17 12:22 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-17 21:54 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -14,6 +14,7 @@
 | --- | --- | ---: | --- | --- | --- |
 | [UI/UX: Preferences dialog needs some polishing](https://github.com/FreeCAD/FreeCAD/issues/28272) 💬 5 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | 36.7k | 🟢 beginner | 2026-12-17 | ⚠️ AI restricted · [📘 guide](https://github.com/FreeCAD/FreeCAD/blob/HEAD/CONTRIBUTING.md) |
 | [Seed Ratio is being tracked from torrent size, not downloaded data](https://github.com/transmission/transmission/issues/6087) 💬 21 | [transmission/transmission](https://github.com/transmission/transmission) | 15.6k | 🟡 help wanted | 2026-12-17 | [📘 guide](https://github.com/transmission/transmission/blob/HEAD/CONTRIBUTING.md) |
+| [Report your benchmark results here!](https://github.com/ProjectPhysX/FluidX3D/issues/8) 💬 282 | [ProjectPhysX/FluidX3D](https://github.com/ProjectPhysX/FluidX3D) | 5.4k | 🟡 help wanted | 2026-12-17 |  |
 | [TechDraw: "Model threads" causes excessive HLR run time](https://github.com/FreeCAD/FreeCAD/issues/34965) 💬 4 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | 36.7k | 🟡 help wanted | 2026-12-16 | ⚠️ AI restricted · [📘 guide](https://github.com/FreeCAD/FreeCAD/blob/HEAD/CONTRIBUTING.md) |
 | [Color correction](https://github.com/wled/WLED/issues/3697) 💬 13 | [wled/WLED](https://github.com/wled/WLED) | 19.3k | 🟡 help wanted | 2026-12-16 | 🤖 disclose AI use · [📘 guide](https://github.com/wled/WLED/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\]: Catchment area gets deselected when expanding a station](https://github.com/OpenTTD/OpenTTD/issues/12654) 💬 8 | [OpenTTD/OpenTTD](https://github.com/OpenTTD/OpenTTD) | 8.6k | 🟢 beginner | 2026-12-16 | ⚠️ AI restricted · [📘 guide](https://github.com/OpenTTD/OpenTTD/blob/HEAD/CONTRIBUTING.md) |
@@ -111,7 +112,6 @@
 | [Icon on MenuFlyoutItem within a dark container turns black on pointer exit (with OS in light mode theme color)](https://github.com/microsoft/microsoft-ui-xaml/issues/5381) 💬 11 | [microsoft/microsoft-ui-xaml](https://github.com/microsoft/microsoft-ui-xaml) | 8.7k | 🟡 help wanted | 2026-11-27 | ✍️ CLA · [📘 guide](https://github.com/microsoft/microsoft-ui-xaml/blob/HEAD/CONTRIBUTING.md) |
 | [\[Crash\] Crash when using Islands with WPF app and MAUI WinUI](https://github.com/microsoft/microsoft-ui-xaml/issues/10698) 💬 3 | [microsoft/microsoft-ui-xaml](https://github.com/microsoft/microsoft-ui-xaml) | 8.7k | 🟡 help wanted | 2026-11-27 | ✍️ CLA · [📘 guide](https://github.com/microsoft/microsoft-ui-xaml/blob/HEAD/CONTRIBUTING.md) |
 | [Kernel - Allow passing the session information for the targeted mount](https://github.com/dokan-dev/dokany/issues/1196) 💬 1 | [dokan-dev/dokany](https://github.com/dokan-dev/dokany) | 6k | 🟡 help wanted | 2026-11-27 | [📘 guide](https://github.com/dokan-dev/dokany/blob/HEAD/CONTRIBUTING.md) |
-| [Report your benchmark results here!](https://github.com/ProjectPhysX/FluidX3D/issues/8) 💬 281 | [ProjectPhysX/FluidX3D](https://github.com/ProjectPhysX/FluidX3D) | 5.4k | 🟡 help wanted | 2026-11-27 |  |
 | [Add 'serialize' and 'deserialize' features to 'Module' \[Rust SDK\]](https://github.com/WasmEdge/WasmEdge/issues/1679) 💬 7 | [WasmEdge/WasmEdge](https://github.com/WasmEdge/WasmEdge) | 10.9k | 🟡 help wanted | 2026-11-26 | 🔏 DCO · [📘 guide](https://github.com/WasmEdge/WasmEdge/blob/HEAD/docs/CONTRIBUTING.md) |
 | [fd_fdstat_set_rights difference?](https://github.com/WasmEdge/WasmEdge/issues/3477) 💬 12 | [WasmEdge/WasmEdge](https://github.com/WasmEdge/WasmEdge) | 10.9k | 🟡 help wanted | 2026-11-25 | 🔏 DCO · [📘 guide](https://github.com/WasmEdge/WasmEdge/blob/HEAD/docs/CONTRIBUTING.md) |
 | [Envoy Prefers Expired Certificate for Validation and Fails Under Certain Circumstances, Despite Listing the Co](https://github.com/envoyproxy/envoy/issues/38302) 💬 5 | [envoyproxy/envoy](https://github.com/envoyproxy/envoy) | 29.4k | 🟡 help wanted | 2026-11-23 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/envoyproxy/envoy/blob/HEAD/CONTRIBUTING.md) |
@@ -121,7 +121,6 @@
 | [Add support for Source Engine formats.](https://github.com/f3d-app/f3d/issues/3740) 💬 1 | [f3d-app/f3d](https://github.com/f3d-app/f3d) | 5.2k | 🟡 help wanted | 2026-11-23 | 🤖 disclose AI use · [📘 guide](https://github.com/f3d-app/f3d/blob/HEAD/CONTRIBUTING.md) |
 | [Add depth of field support](https://github.com/f3d-app/f3d/issues/3731) 💬 4 | [f3d-app/f3d](https://github.com/f3d-app/f3d) | 5.2k | 🟡 help wanted | 2026-11-22 | 🤖 disclose AI use · [📘 guide](https://github.com/f3d-app/f3d/blob/HEAD/CONTRIBUTING.md) |
 | [Border issues reported since Plus 1.0.8 and Classic 5.55.8 on maximized windows](https://github.com/sandboxie-plus/Sandboxie/issues/1561) 💬 6 | [sandboxie-plus/Sandboxie](https://github.com/sandboxie-plus/Sandboxie) | 20.3k | 🟡 help wanted | 2026-11-21 | [📘 guide](https://github.com/sandboxie-plus/Sandboxie/blob/HEAD/CONTRIBUTING.md) |
-| [Move pasted objects for clarity](https://github.com/xournalpp/xournalpp/issues/1165) 💬 14 | [xournalpp/xournalpp](https://github.com/xournalpp/xournalpp) | 15.8k | 🟢 beginner | 2026-11-21 | [📘 guide](https://github.com/xournalpp/xournalpp/blob/HEAD/CONTRIBUTING.md) |
 | [Krecks seem to do blunt/bash damage despite being described as "biting" you, and leave bruises with no scratch](https://github.com/CleverRaven/Cataclysm-DDA/issues/89316) 💬 2 | [CleverRaven/Cataclysm-DDA](https://github.com/CleverRaven/Cataclysm-DDA) | 13.7k | 🟢 beginner | 2026-11-20 | [📘 guide](https://github.com/CleverRaven/Cataclysm-DDA/blob/HEAD/CONTRIBUTING.md) |
 | [MFW 在Win11环境下异常崩溃](https://github.com/MaaXYZ/MaaFramework/issues/1113) 💬 23 | [MaaXYZ/MaaFramework](https://github.com/MaaXYZ/MaaFramework) | 5.4k | 🟡 help wanted | 2026-11-20 |  |
 | [gcs : The request signature we calculated does not match the signature you provided](https://github.com/ClickHouse/ClickHouse/issues/37939) 💬 7 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | 51.6k | 🟡 help wanted | 2026-11-19 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/ClickHouse/ClickHouse/blob/HEAD/CONTRIBUTING.md) |
@@ -155,7 +154,7 @@
 | [\[Epic\] Requested 3D formats](https://github.com/assimp/assimp/issues/6097) 💬 1 | [assimp/assimp](https://github.com/assimp/assimp) | 13.4k | 🟡 help wanted | 2026-11-07 | [📘 guide](https://github.com/assimp/assimp/blob/HEAD/CONTRIBUTING.md) |
 | [Fullscreen: enable revealing the tabs by hovering at the top of the screen](https://github.com/microsoft/terminal/issues/5677) 💬 6 | [microsoft/terminal](https://github.com/microsoft/terminal) | 105.7k | 🟡 help wanted | 2026-11-06 | 🤖 disclose AI use · [📘 guide](https://github.com/microsoft/terminal/blob/HEAD/CONTRIBUTING.md) |
 | [Paste to current window intermittently fails quietly (no effect or empty paste) on Windows](https://github.com/hluk/CopyQ/issues/3744) 💬 5 | [hluk/CopyQ](https://github.com/hluk/CopyQ) | 12.8k | 🟡 help wanted | 2026-11-04 |  |
-| [🚀 Faster UV Unwrapping](https://github.com/isl-org/Open3D/issues/6774) 💬 1 | [isl-org/Open3D](https://github.com/isl-org/Open3D) | 14.3k | 🟡 help wanted | 2026-11-03 |  |
+| [🚀 Faster UV Unwrapping](https://github.com/isl-org/Open3D/issues/6774) 💬 1 | [isl-org/Open3D](https://github.com/isl-org/Open3D) | 14.4k | 🟡 help wanted | 2026-11-03 |  |
 | [using sumMap efficiently](https://github.com/ClickHouse/ClickHouse/issues/62535) 💬 5 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | 51.6k | 🟡 help wanted | 2026-11-02 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/ClickHouse/ClickHouse/blob/HEAD/CONTRIBUTING.md) |
 | [Support ledger parameters in tx command and deprecate/remove transaction_entry](https://github.com/XRPLF/xrpld/issues/2598) 💬 5 | [XRPLF/xrpld](https://github.com/XRPLF/xrpld) | 5.3k | 🟢 beginner | 2026-11-02 | [📘 guide](https://github.com/XRPLF/xrpld/blob/HEAD/CONTRIBUTING.md) |
 | [Evaluate Fuse as a RL replacement & consider other alternatives](https://github.com/ros-navigation/navigation2/issues/2598) 💬 12 | [ros-navigation/navigation2](https://github.com/ros-navigation/navigation2) | 5.2k | 🟡 help wanted | 2026-11-02 | 🔏 DCO · [📘 guide](https://github.com/ros-navigation/navigation2/blob/HEAD/CONTRIBUTING.md) |
@@ -165,7 +164,7 @@
 | [Hotkey action to cycle between specific computers](https://github.com/deskflow/deskflow/issues/9135) 💬 22 | [deskflow/deskflow](https://github.com/deskflow/deskflow) | 32.6k | 🟢 beginner | 2026-10-27 | [📘 guide](https://github.com/deskflow/deskflow/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Better docs/name needed for "multi-threaded" benchmarking](https://github.com/google/benchmark/issues/813) 💬 2 | [google/benchmark](https://github.com/google/benchmark) | 10.6k | 🟡 help wanted | 2026-10-26 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/google/benchmark/blob/HEAD/CONTRIBUTING.md) |
 | [Add testing for special_id/special_type weapon filters](https://github.com/wesnoth/wesnoth/issues/4482) 💬 4 | [wesnoth/wesnoth](https://github.com/wesnoth/wesnoth) | 7k | 🟢 beginner | 2026-10-26 | [📘 guide](https://github.com/wesnoth/wesnoth/blob/HEAD/CONTRIBUTING.md) |
-| [Feature Request: support the multi-modal Bagel model](https://github.com/ggml-org/llama.cpp/issues/17861) 💬 3 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 139.5k | 🟡 help wanted | 2026-10-25 | 🤖 disclose AI use · [📘 guide](https://github.com/ggml-org/llama.cpp/blob/HEAD/CONTRIBUTING.md) |
+| [Feature Request: support the multi-modal Bagel model](https://github.com/ggml-org/llama.cpp/issues/17861) 💬 3 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 139.6k | 🟡 help wanted | 2026-10-25 | 🤖 disclose AI use · [📘 guide](https://github.com/ggml-org/llama.cpp/blob/HEAD/CONTRIBUTING.md) |
 | [saved position slowly drifts down](https://github.com/mumble-voip/mumble/issues/7112) 💬 6 | [mumble-voip/mumble](https://github.com/mumble-voip/mumble) | 8.5k | 🟡 help wanted | 2026-10-25 |  |
 | [webdav 删除文件报错，实际已经删除。文件夹和文件按名称排序异常](https://github.com/filecxx/FileCentipede/issues/656) 💬 1 | [filecxx/FileCentipede](https://github.com/filecxx/FileCentipede) | 11k | 🟢 beginner | 2026-10-24 |  |
 | [这个网址的视频能下载但是不能播放](https://github.com/filecxx/FileCentipede/issues/702) 💬 3 | [filecxx/FileCentipede](https://github.com/filecxx/FileCentipede) | 11k | 🟢 beginner | 2026-10-24 |  |
@@ -212,5 +211,6 @@
 | [Preference file damaged after content disk got full. After restart are no content files shown, but seeding wor](https://github.com/transmission/transmission/issues/9119) | [transmission/transmission](https://github.com/transmission/transmission) | 15.6k | 🟡 help wanted | 2026-10-02 | [📘 guide](https://github.com/transmission/transmission/blob/HEAD/CONTRIBUTING.md) |
 | [Add keyboard maximize shortcut](https://github.com/mumble-voip/mumble/issues/6871) 💬 16 | [mumble-voip/mumble](https://github.com/mumble-voip/mumble) | 8.5k | 🟢 beginner | 2026-10-02 |  |
 | [Segfault and application crash when clicking outside the tray menu](https://github.com/hluk/CopyQ/issues/3187) 💬 6 | [hluk/CopyQ](https://github.com/hluk/CopyQ) | 12.8k | 🟡 help wanted | 2026-09-30 |  |
+| [end-to-end tests for ioredis and dragonfly](https://github.com/dragonflydb/dragonfly/issues/383) 💬 7 | [dragonflydb/dragonfly](https://github.com/dragonflydb/dragonfly) | 32k | 🟢 beginner | 2026-09-29 | ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/dragonflydb/dragonfly/blob/HEAD/CONTRIBUTING.md) |
 
-Showing the 200 most recently updated. See all 311 on the website.
+Showing the 200 most recently updated. See all 310 on the website.
