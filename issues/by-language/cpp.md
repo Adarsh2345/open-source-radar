@@ -1,10 +1,10 @@
 # C++ issues
 
-**316** open issues (114 labeled for beginners) across **95** active C++ projects.
+**318** open issues (117 labeled for beginners) across **97** active C++ projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/cpp.xml)
 
-> Updated automatically on **2026-12-18 12:08 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-18 21:55 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,8 +12,10 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [The developper toolbar doesn't show correctly when in responsive mode](https://github.com/zen-browser/desktop/issues/17293) 💬 2 | [zen-browser/desktop](https://github.com/zen-browser/desktop) | 46.4k | 🟢 beginner | 2026-12-18 | [📘 guide](https://github.com/zen-browser/desktop/blob/HEAD/CONTRIBUTING.md) |
+| [implement script commands gmi, ref, reset, opcode](https://github.com/x64dbg/x64dbg/issues/231) 💬 1 | [x64dbg/x64dbg](https://github.com/x64dbg/x64dbg) | 50.6k | 🟢 beginner | 2026-12-18 | 🤖 disclose AI use · [📘 guide](https://github.com/x64dbg/x64dbg/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Error when creating arc concentric with circle: Redundant constraint is not an autoconstraint. No autoconstrai](https://github.com/FreeCAD/FreeCAD/issues/35129) 💬 4 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | 36.7k | 🟢 beginner | 2026-12-18 | ⚠️ AI restricted · [📘 guide](https://github.com/FreeCAD/FreeCAD/blob/HEAD/CONTRIBUTING.md) |
+| [Pattern editor instrument buttons shrinks to oblivion](https://github.com/LMMS/lmms/issues/8750) | [LMMS/lmms](https://github.com/LMMS/lmms) | 10.9k | 🟢 beginner | 2026-12-18 |  |
+| [Add keyboard maximize shortcut](https://github.com/mumble-voip/mumble/issues/6871) 💬 17 | [mumble-voip/mumble](https://github.com/mumble-voip/mumble) | 8.5k | 🟢 beginner | 2026-12-18 |  |
 | [equiv_opt: tests use : as a dummy command](https://github.com/YosysHQ/yosys/issues/6663) 💬 2 | [YosysHQ/yosys](https://github.com/YosysHQ/yosys) | 5k | 🟢 beginner | 2026-12-18 | 📄 AI policy · [📘 guide](https://github.com/YosysHQ/yosys/blob/HEAD/CONTRIBUTING.md) |
 | [UI/UX: Preferences dialog needs some polishing](https://github.com/FreeCAD/FreeCAD/issues/28272) 💬 5 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | 36.7k | 🟢 beginner | 2026-12-17 | ⚠️ AI restricted · [📘 guide](https://github.com/FreeCAD/FreeCAD/blob/HEAD/CONTRIBUTING.md) |
 | [Seed Ratio is being tracked from torrent size, not downloaded data](https://github.com/transmission/transmission/issues/6087) 💬 21 | [transmission/transmission](https://github.com/transmission/transmission) | 15.6k | 🟡 help wanted | 2026-12-17 | [📘 guide](https://github.com/transmission/transmission/blob/HEAD/CONTRIBUTING.md) |
@@ -49,7 +51,6 @@
 | [List of formats planning to add support](https://github.com/M2Team/NanaZip/issues/302) 💬 24 | [M2Team/NanaZip](https://github.com/M2Team/NanaZip) | 16.9k | 🟡 help wanted | 2026-12-12 | [📘 guide](https://github.com/M2Team/NanaZip/blob/HEAD/CONTRIBUTING.md) |
 | [Ctrl+TAB/Ctrl+Shift+TAB should cycle forward/backwards in instance properties and download mods windows](https://github.com/PrismLauncher/PrismLauncher/issues/851) 💬 1 | [PrismLauncher/PrismLauncher](https://github.com/PrismLauncher/PrismLauncher) | 11.4k | 🟢 beginner | 2026-12-12 | 📄 AI policy · 🔏 DCO · [📘 guide](https://github.com/PrismLauncher/PrismLauncher/blob/HEAD/CONTRIBUTING.md) |
 | [Support running in the background on Linux.](https://github.com/transmission/transmission/issues/5484) 💬 11 | [transmission/transmission](https://github.com/transmission/transmission) | 15.6k | 🟡 help wanted | 2026-12-11 | [📘 guide](https://github.com/transmission/transmission/blob/HEAD/CONTRIBUTING.md) |
-| [Installer: Upgrade existing installation without (or with delayed) restart](https://github.com/dokan-dev/dokany/issues/816) 💬 5 | [dokan-dev/dokany](https://github.com/dokan-dev/dokany) | 6k | 🟡 help wanted | 2026-12-11 | [📘 guide](https://github.com/dokan-dev/dokany/blob/HEAD/CONTRIBUTING.md) |
 | [dokan_fuse: Linking options in 'pkg-config.pc' does not consistent with docs](https://github.com/dokan-dev/dokany/issues/723) 💬 2 | [dokan-dev/dokany](https://github.com/dokan-dev/dokany) | 6k | 🟡 help wanted | 2026-12-11 | [📘 guide](https://github.com/dokan-dev/dokany/blob/HEAD/CONTRIBUTING.md) |
 | [FUSE API possible race condition upon file closing (and re-opening)](https://github.com/dokan-dev/dokany/issues/404) 💬 1 | [dokan-dev/dokany](https://github.com/dokan-dev/dokany) | 6k | 🟡 help wanted | 2026-12-11 | [📘 guide](https://github.com/dokan-dev/dokany/blob/HEAD/CONTRIBUTING.md) |
 | [Converging toward a principal Unreal Engine backend/binding for Dear ImGui?](https://github.com/ocornut/imgui/issues/9122) 💬 49 | [ocornut/imgui](https://github.com/ocornut/imgui) | 77.5k | 🟡 help wanted | 2026-12-10 | ✍️ CLA · [📘 guide](https://github.com/ocornut/imgui/blob/HEAD/docs/CONTRIBUTING.md) |
@@ -115,10 +116,12 @@
 | [DB/Creature using temporary auras in c_addon.auras](https://github.com/azerothcore/azerothcore-wotlk/issues/21589) 💬 4 | [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk) | 9.3k | 🟢 beginner | 2026-11-29 | [📘 guide](https://github.com/azerothcore/azerothcore-wotlk/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Design Proposal: Migrate mcp_filter to ai_protocol_manager](https://github.com/envoyproxy/envoy/issues/49588) | [envoyproxy/envoy](https://github.com/envoyproxy/envoy) | 29.4k | 🟡 help wanted | 2026-11-28 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/envoyproxy/envoy/blob/HEAD/CONTRIBUTING.md) |
 | [Double tooltip when hovering cursor over "Close" window button](https://github.com/microsoft/terminal/issues/12882) 💬 2 | [microsoft/terminal](https://github.com/microsoft/terminal) | 105.7k | 🟡 help wanted | 2026-11-27 | 🤖 disclose AI use · [📘 guide](https://github.com/microsoft/terminal/blob/HEAD/CONTRIBUTING.md) |
+| [Modify autotest to notify Discord when run is complete](https://github.com/ArduPilot/ardupilot/issues/14438) 💬 4 | [ArduPilot/ardupilot](https://github.com/ArduPilot/ardupilot) | 16.6k | 🟢 beginner | 2026-11-27 | 🤖 disclose AI use · [📘 guide](https://github.com/ArduPilot/ardupilot/blob/HEAD/.github/CONTRIBUTING.md) |
 | [TabView: Tab closing animation not as good as Chromium Edge](https://github.com/microsoft/microsoft-ui-xaml/issues/1511) 💬 9 | [microsoft/microsoft-ui-xaml](https://github.com/microsoft/microsoft-ui-xaml) | 8.7k | 🟡 help wanted | 2026-11-27 | ✍️ CLA · [📘 guide](https://github.com/microsoft/microsoft-ui-xaml/blob/HEAD/CONTRIBUTING.md) |
 | [Flyout appears behind CommandBar overflow](https://github.com/microsoft/microsoft-ui-xaml/issues/4829) 💬 3 | [microsoft/microsoft-ui-xaml](https://github.com/microsoft/microsoft-ui-xaml) | 8.7k | 🟡 help wanted | 2026-11-27 | ✍️ CLA · [📘 guide](https://github.com/microsoft/microsoft-ui-xaml/blob/HEAD/CONTRIBUTING.md) |
 | [Icon on MenuFlyoutItem within a dark container turns black on pointer exit (with OS in light mode theme color)](https://github.com/microsoft/microsoft-ui-xaml/issues/5381) 💬 11 | [microsoft/microsoft-ui-xaml](https://github.com/microsoft/microsoft-ui-xaml) | 8.7k | 🟡 help wanted | 2026-11-27 | ✍️ CLA · [📘 guide](https://github.com/microsoft/microsoft-ui-xaml/blob/HEAD/CONTRIBUTING.md) |
 | [\[Crash\] Crash when using Islands with WPF app and MAUI WinUI](https://github.com/microsoft/microsoft-ui-xaml/issues/10698) 💬 3 | [microsoft/microsoft-ui-xaml](https://github.com/microsoft/microsoft-ui-xaml) | 8.7k | 🟡 help wanted | 2026-11-27 | ✍️ CLA · [📘 guide](https://github.com/microsoft/microsoft-ui-xaml/blob/HEAD/CONTRIBUTING.md) |
+| [Replace UTF code](https://github.com/zeek/zeek/issues/1756) 💬 10 | [zeek/zeek](https://github.com/zeek/zeek) | 8.4k | 🟢 beginner | 2026-11-27 | 🤖 disclose AI use · [📘 guide](https://github.com/zeek/zeek/blob/HEAD/CONTRIBUTING.md) |
 | [Kernel - Allow passing the session information for the targeted mount](https://github.com/dokan-dev/dokany/issues/1196) 💬 1 | [dokan-dev/dokany](https://github.com/dokan-dev/dokany) | 6k | 🟡 help wanted | 2026-11-27 | [📘 guide](https://github.com/dokan-dev/dokany/blob/HEAD/CONTRIBUTING.md) |
 | [Add 'serialize' and 'deserialize' features to 'Module' \[Rust SDK\]](https://github.com/WasmEdge/WasmEdge/issues/1679) 💬 7 | [WasmEdge/WasmEdge](https://github.com/WasmEdge/WasmEdge) | 10.9k | 🟡 help wanted | 2026-11-26 | 🔏 DCO · [📘 guide](https://github.com/WasmEdge/WasmEdge/blob/HEAD/docs/CONTRIBUTING.md) |
 | [fd_fdstat_set_rights difference?](https://github.com/WasmEdge/WasmEdge/issues/3477) 💬 12 | [WasmEdge/WasmEdge](https://github.com/WasmEdge/WasmEdge) | 10.9k | 🟡 help wanted | 2026-11-25 | 🔏 DCO · [📘 guide](https://github.com/WasmEdge/WasmEdge/blob/HEAD/docs/CONTRIBUTING.md) |
@@ -209,8 +212,5 @@
 | [Support serializing NURBS surface classes](https://github.com/panda3d/panda3d/issues/1467) 💬 7 | [panda3d/panda3d](https://github.com/panda3d/panda3d) | 5.3k | 🟢 beginner | 2026-10-06 | [📘 guide](https://github.com/panda3d/panda3d/blob/HEAD/CONTRIBUTING.md) |
 | [\[FEATURE\]CPU Scheduling algorithms](https://github.com/TheAlgorithms/C-Plus-Plus/issues/1574) 💬 19 | [TheAlgorithms/C-Plus-Plus](https://github.com/TheAlgorithms/C-Plus-Plus) | 35k | 🟡 help wanted | 2026-10-05 | [📘 guide](https://github.com/TheAlgorithms/C-Plus-Plus/blob/HEAD/CONTRIBUTING.md) |
 | [Ability to force the creation of a folder](https://github.com/transmission/transmission/issues/5614) 💬 8 | [transmission/transmission](https://github.com/transmission/transmission) | 15.6k | 🟡 help wanted | 2026-10-05 | [📘 guide](https://github.com/transmission/transmission/blob/HEAD/CONTRIBUTING.md) |
-| [Execution time limit annotations](https://github.com/nasa/fprime/issues/3688) 💬 4 | [nasa/fprime](https://github.com/nasa/fprime) | 11.9k | 🟡 help wanted | 2026-10-05 | 🤖 disclose AI use · [📘 guide](https://github.com/nasa/fprime/blob/HEAD/CONTRIBUTING.md) |
-| [transmission window does not open on screen. Downloads but no control possible as no interface](https://github.com/transmission/transmission/issues/8016) 💬 9 | [transmission/transmission](https://github.com/transmission/transmission) | 15.6k | 🟡 help wanted | 2026-10-04 | [📘 guide](https://github.com/transmission/transmission/blob/HEAD/CONTRIBUTING.md) |
-| [UI option to to edit custom tags' fonts and colors](https://github.com/hluk/CopyQ/issues/3346) 💬 3 | [hluk/CopyQ](https://github.com/hluk/CopyQ) | 12.8k | 🟡 help wanted | 2026-10-04 |  |
 
-Showing the 200 most recently updated. See all 316 on the website.
+Showing the 200 most recently updated. See all 318 on the website.

@@ -1,6 +1,6 @@
 # Issue index
 
-**3004** open, unclaimed issues from **1067** active projects (1058 labeled for beginners). Updated 2026-12-18 12:08 UTC.
+**3022** open, unclaimed issues from **1071** active projects (1075 labeled for beginners). Updated 2026-12-18 21:55 UTC.
 
 Looking for a project rather than an issue? See the [projects directory](../projects/README.md).
 
@@ -8,27 +8,27 @@ Looking for a project rather than an issue? See the [projects directory](../proj
 
 | Language | Issues | Beginner | Projects |
 | --- | ---: | ---: | ---: |
-| [C++](by-language/cpp.md) | 316 | 114 | 95 |
-| [TypeScript](by-language/typescript.md) | 264 | 62 | 74 |
-| [Go](by-language/go.md) | 251 | 68 | 81 |
-| [Java](by-language/java.md) | 239 | 91 | 81 |
-| [Rust](by-language/rust.md) | 234 | 107 | 79 |
-| [Python](by-language/python.md) | 231 | 71 | 78 |
-| [C#](by-language/csharp.md) | 215 | 53 | 72 |
+| [C++](by-language/cpp.md) | 318 | 117 | 97 |
+| [TypeScript](by-language/typescript.md) | 269 | 64 | 75 |
+| [Go](by-language/go.md) | 258 | 70 | 81 |
+| [Java](by-language/java.md) | 240 | 92 | 82 |
+| [Rust](by-language/rust.md) | 231 | 108 | 79 |
+| [Python](by-language/python.md) | 219 | 65 | 77 |
+| [C#](by-language/csharp.md) | 213 | 53 | 71 |
 | [Kotlin](by-language/kotlin.md) | 193 | 58 | 73 |
-| [JavaScript](by-language/javascript.md) | 166 | 57 | 60 |
+| [JavaScript](by-language/javascript.md) | 165 | 55 | 59 |
 | [C](by-language/c.md) | 164 | 25 | 53 |
-| [PHP](by-language/php.md) | 100 | 47 | 38 |
+| [PHP](by-language/php.md) | 117 | 61 | 39 |
 | [Swift](by-language/swift.md) | 92 | 37 | 49 |
-| [Shell](by-language/shell.md) | 81 | 37 | 45 |
-| [HTML](by-language/html.md) | 65 | 23 | 27 |
-| [Ruby](by-language/ruby.md) | 64 | 41 | 26 |
+| [Shell](by-language/shell.md) | 83 | 37 | 47 |
+| [HTML](by-language/html.md) | 67 | 24 | 27 |
+| [Ruby](by-language/ruby.md) | 65 | 42 | 26 |
 | [Dart](by-language/dart.md) | 62 | 24 | 32 |
 | [Julia](by-language/julia.md) | 56 | 39 | 19 |
 | [Haskell](by-language/haskell.md) | 40 | 10 | 6 |
 | [Scala](by-language/scala.md) | 32 | 13 | 17 |
-| [Erlang](by-language/erlang.md) | 24 | 0 | 2 |
 | [Lua](by-language/lua.md) | 23 | 14 | 9 |
+| [Erlang](by-language/erlang.md) | 23 | 0 | 2 |
 | [Vue](by-language/vue.md) | 21 | 14 | 9 |
 | [Clojure](by-language/clojure.md) | 18 | 16 | 7 |
 | [Jupyter Notebook](by-language/jupyter.md) | 11 | 7 | 10 |
@@ -43,17 +43,17 @@ Looking for a project rather than an issue? See the [projects directory](../proj
 
 | Topic | Issues | Beginner | Projects |
 | --- | ---: | ---: | ---: |
-| [Mobile and desktop apps](by-topic/mobile.md) | 541 | 160 | 198 |
-| [Cloud, DevOps and infrastructure](by-topic/cloud-devops.md) | 438 | 164 | 135 |
-| [AI and machine learning](by-topic/ai-ml.md) | 333 | 109 | 118 |
-| [Developer tools](by-topic/devtools.md) | 324 | 123 | 124 |
-| [Data and databases](by-topic/data.md) | 270 | 140 | 83 |
-| [Security and privacy](by-topic/security.md) | 228 | 70 | 59 |
-| [Web development](by-topic/web.md) | 225 | 73 | 85 |
-| [Systems and embedded](by-topic/systems.md) | 188 | 67 | 50 |
-| [Games and graphics](by-topic/games-graphics.md) | 170 | 83 | 48 |
-| [Science and research](by-topic/science.md) | 78 | 31 | 21 |
-| [Documentation and education](by-topic/docs-education.md) | 64 | 28 | 24 |
+| [Mobile and desktop apps](by-topic/mobile.md) | 540 | 161 | 199 |
+| [Cloud, DevOps and infrastructure](by-topic/cloud-devops.md) | 452 | 169 | 136 |
+| [AI and machine learning](by-topic/ai-ml.md) | 327 | 104 | 117 |
+| [Developer tools](by-topic/devtools.md) | 317 | 125 | 124 |
+| [Data and databases](by-topic/data.md) | 267 | 138 | 82 |
+| [Security and privacy](by-topic/security.md) | 230 | 73 | 61 |
+| [Web development](by-topic/web.md) | 229 | 73 | 86 |
+| [Systems and embedded](by-topic/systems.md) | 188 | 65 | 49 |
+| [Games and graphics](by-topic/games-graphics.md) | 171 | 84 | 48 |
+| [Science and research](by-topic/science.md) | 79 | 32 | 21 |
+| [Documentation and education](by-topic/docs-education.md) | 64 | 28 | 23 |
 | [Finance and Web3](by-topic/finance-web3.md) | 52 | 19 | 14 |
-| [Robotics](by-topic/robotics.md) | 9 | 2 | 7 |
-| [Accessibility](by-topic/accessibility.md) | 7 | 1 | 5 |
+| [Robotics](by-topic/robotics.md) | 10 | 3 | 7 |
+| [Accessibility](by-topic/accessibility.md) | 9 | 1 | 5 |

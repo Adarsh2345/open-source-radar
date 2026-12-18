@@ -1,10 +1,10 @@
 # Java issues
 
-**239** open issues (91 labeled for beginners) across **81** active Java projects.
+**240** open issues (92 labeled for beginners) across **82** active Java projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/java.xml)
 
-> Updated automatically on **2026-12-18 12:08 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-18 21:55 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -13,14 +13,15 @@
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
 | [运行起来有----------打造 “简单 \| 智能 \| 专业” 的 AI 数据可视化报表](https://github.com/jeecgboot/JeecgBoot/issues/9938) 💬 1 | [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 48.8k | 🟡 help wanted | 2026-12-18 |  |
+| [Hardening: overly Permissive CORS in preflight response on 'account' endpoint](https://github.com/keycloak/keycloak/issues/45310) 💬 3 | [keycloak/keycloak](https://github.com/keycloak/keycloak) | 38.4k | 🟡 help wanted | 2026-12-18 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md) |
 | [UiTabProvider custom tab on per-client (or other per-entity) page shares one ComponentModel across all instanc](https://github.com/keycloak/keycloak/issues/55814) 💬 3 | [keycloak/keycloak](https://github.com/keycloak/keycloak) | 38.4k | 🟡 help wanted | 2026-12-18 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md) |
 | [PSA / Hardening: SAML IdP brokers with signature validation disabled accept forged assertions. Please audit yo](https://github.com/keycloak/keycloak/issues/55489) 💬 3 | [keycloak/keycloak](https://github.com/keycloak/keycloak) | 38.4k | 🟡 help wanted | 2026-12-18 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md) |
 | [Add support for JDBC catalog in Iceberg](https://github.com/prestodb/presto/issues/21774) 💬 5 | [prestodb/presto](https://github.com/prestodb/presto) | 16.8k | 🟢 beginner | 2026-12-18 | ✍️ CLA · [📘 guide](https://github.com/prestodb/presto/blob/HEAD/CONTRIBUTING.md) |
-| [Suggest similar function names when a SQL function is unknown](https://github.com/apache/druid/issues/21229) | [apache/druid](https://github.com/apache/druid) | 14.1k | 🟡 help wanted | 2026-12-18 | ✍️ CLA · [📘 guide](https://github.com/apache/druid/blob/HEAD/CONTRIBUTING.md) |
 | [Change KafkaConsumerConfigs.getConsumerProperties() to return Map&lt;String, String&gt;](https://github.com/apache/druid/issues/21226) 💬 3 | [apache/druid](https://github.com/apache/druid) | 14.1k | 🟡 help wanted | 2026-12-18 | ✍️ CLA · [📘 guide](https://github.com/apache/druid/blob/HEAD/CONTRIBUTING.md) |
-| [Add a Druid-owned SuppressForbidden annotation instead of using netty's](https://github.com/apache/druid/issues/21225) | [apache/druid](https://github.com/apache/druid) | 14.1k | 🟡 help wanted | 2026-12-18 | ✍️ CLA · [📘 guide](https://github.com/apache/druid/blob/HEAD/CONTRIBUTING.md) |
 | [CI infra: Testcontainers Docker Hub image pulls time out during setup](https://github.com/apache/druid/issues/21224) | [apache/druid](https://github.com/apache/druid) | 14.1k | 🟡 help wanted | 2026-12-18 | ✍️ CLA · [📘 guide](https://github.com/apache/druid/blob/HEAD/CONTRIBUTING.md) |
 | [Flaky test 'TestMongoQueryFailureRecoveryTest.testCreateTable': "There should be no remaining tmp_trino tables](https://github.com/trinodb/trino/issues/32851) 💬 1 | [trinodb/trino](https://github.com/trinodb/trino) | 13.6k | 🟢 beginner | 2026-12-18 | ✍️ CLA · [📘 guide](https://github.com/trinodb/trino/blob/HEAD/.github/CONTRIBUTING.md) |
+| [Implement locale plural forms](https://github.com/OpenRefine/OpenRefine/issues/8150) 💬 4 | [OpenRefine/OpenRefine](https://github.com/OpenRefine/OpenRefine) | 12.2k | 🟢 beginner | 2026-12-18 | [📘 guide](https://github.com/OpenRefine/OpenRefine/blob/HEAD/CONTRIBUTING.md) |
+| [Hidden TOC appears with long header titles](https://github.com/reactor/reactor-core/issues/4007) 💬 5 | [reactor/reactor-core](https://github.com/reactor/reactor-core) | 5.2k | 🟡 help wanted | 2026-12-18 |  |
 | [\[STORM-3717\] Fail function won’t be called if msgId was not entered in emmit](https://github.com/apache/storm/issues/7499) 💬 1 | [apache/storm](https://github.com/apache/storm) | 6.7k | 🟢 beginner | 2026-12-17 |  |
 | [\[STORM-3781\] switch recv-iconnection to v2 metric api](https://github.com/apache/storm/issues/7563) | [apache/storm](https://github.com/apache/storm) | 6.7k | 🟢 beginner | 2026-12-17 |  |
 | [Support additional UID/GID mappings for linux-sandbox actions that drop privileges](https://github.com/bazelbuild/bazel/issues/33161) 💬 4 | [bazelbuild/bazel](https://github.com/bazelbuild/bazel) | 26.2k | 🟡 help wanted | 2026-12-15 | ✍️ CLA · [📘 guide](https://github.com/bazelbuild/bazel/blob/HEAD/CONTRIBUTING.md) |
@@ -211,6 +212,5 @@
 | [Tracking openrocket in downstream package ecosystem](https://github.com/openrocket/openrocket/issues/2254) 💬 15 | [openrocket/openrocket](https://github.com/openrocket/openrocket) | 3.3k | 🟢 beginner | 2026-08-20 | 📄 AI policy · [📘 guide](https://github.com/openrocket/openrocket/blob/HEAD/CONTRIBUTING.md) |
 | [\[FEATURE\] Quick Settings option for directly starting video taping without opening the app at all](https://github.com/anonfaded/FadCam/issues/207) 💬 10 | [anonfaded/FadCam](https://github.com/anonfaded/FadCam) | 3k | 🟢 beginner | 2026-08-20 |  |
 | [\[cuda\]\[onnxruntime\] CUDA EP fail connected to cudnn redist 13.3-9.25-1.5.14](https://github.com/bytedeco/javacpp-presets/issues/1799) 💬 6 | [bytedeco/javacpp-presets](https://github.com/bytedeco/javacpp-presets) | 2.9k | 🟡 help wanted | 2026-08-20 |  |
-| [Support Nextcloud drop folders for blobby storage](https://github.com/dtinit/data-transfer-project/issues/616) 💬 7 | [dtinit/data-transfer-project](https://github.com/dtinit/data-transfer-project) | 3.6k | 🟡 help wanted | 2026-08-18 | ✍️ CLA · [📘 guide](https://github.com/dtinit/data-transfer-project/blob/HEAD/CONTRIBUTING.md) |
 
-Showing the 200 most recently updated. See all 239 on the website.
+Showing the 200 most recently updated. See all 240 on the website.
