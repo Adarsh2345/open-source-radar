@@ -1,8 +1,8 @@
 # Finance and Web3 issues
 
-**53** open issues (19 labeled for beginners) across **14** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `trading`.
+**51** open issues (18 labeled for beginners) across **14** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `trading`.
 
-> Updated automatically on **2026-12-19 11:23 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-19 20:56 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -18,7 +18,6 @@
 | [A problem when using sm2 keys to generate signature.](https://github.com/openssl/openssl/issues/26686) 💬 6 | [openssl/openssl](https://github.com/openssl/openssl) | 31.7k | 🟡 help wanted | 2026-12-14 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [The result of the openssl pkcs8 command execution was not as expected](https://github.com/openssl/openssl/issues/26045) 💬 3 | [openssl/openssl](https://github.com/openssl/openssl) | 31.7k | 🟡 help wanted | 2026-12-14 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [doc/API: undocumented cross-mode semantics of EVP_CipherInit_ex2(ctx, NULL, key_or_NULL, NULL, -1, NULL) on a](https://github.com/openssl/openssl/issues/34312) 💬 2 | [openssl/openssl](https://github.com/openssl/openssl) | 31.7k | 🟡 help wanted | 2026-12-14 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
-| [doc/API: should keygen "seed" / "dhkem-ikm" persist across repeated EVP_PKEY_generate() calls on the same cont](https://github.com/openssl/openssl/issues/34311) 💬 2 | [openssl/openssl](https://github.com/openssl/openssl) | 31.7k | 🟡 help wanted | 2026-12-14 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [Use Trusted Types API in JS to prevent XSS](https://github.com/PrivateBin/PrivateBin/issues/1716) | [PrivateBin/PrivateBin](https://github.com/PrivateBin/PrivateBin) | 8.8k | 🟡 help wanted | 2026-12-14 | 🤖 disclose AI use · [📘 guide](https://github.com/PrivateBin/PrivateBin/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Navigator - a minimap for the entire dataset](https://github.com/tradingview/lightweight-charts/issues/2083) 💬 2 | [tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) | 18.4k | 🟡 help wanted | 2026-12-08 | [📘 guide](https://github.com/tradingview/lightweight-charts/blob/HEAD/CONTRIBUTING.md) |
 | [Missing support for parameter sets that use SHA256/192 hashes from draft-fluhrer-lms-more-parm-sets](https://github.com/open-quantum-safe/liboqs/issues/2143) 💬 10 | [open-quantum-safe/liboqs](https://github.com/open-quantum-safe/liboqs) | 3.3k | 🟡 help wanted | 2026-12-08 | [📘 guide](https://github.com/open-quantum-safe/liboqs/blob/HEAD/CONTRIBUTING.md) |
@@ -62,4 +61,3 @@
 | [Provide better message for transactionAPI](https://github.com/saleor/saleor/issues/13951) 💬 5 | [saleor/saleor](https://github.com/saleor/saleor) | 23.7k | 🟢 beginner | 2026-07-01 | 📄 AI policy · [📘 guide](https://github.com/saleor/saleor/blob/HEAD/CONTRIBUTING.md) |
 | [Missing type validation on public_key parameter in manifest handler](https://github.com/XRPLF/xrpld/issues/6794) 💬 1 | [XRPLF/xrpld](https://github.com/XRPLF/xrpld) | 5.3k | 🟢 beginner | 2026-06-26 | [📘 guide](https://github.com/XRPLF/xrpld/blob/HEAD/CONTRIBUTING.md) |
 | [Notify user, when response of Hub Authentication takes a long time](https://github.com/cryptomator/cryptomator/issues/3162) 💬 3 | [cryptomator/cryptomator](https://github.com/cryptomator/cryptomator) | 16.7k | 🟢 beginner | 2026-06-24 |  |
-| [AccountLines: missing type validation on peer parameter](https://github.com/XRPLF/xrpld/issues/6760) 💬 1 | [XRPLF/xrpld](https://github.com/XRPLF/xrpld) | 5.3k | 🟢 beginner | 2026-06-22 | [📘 guide](https://github.com/XRPLF/xrpld/blob/HEAD/CONTRIBUTING.md) |

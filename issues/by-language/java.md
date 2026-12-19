@@ -1,10 +1,10 @@
 # Java issues
 
-**238** open issues (92 labeled for beginners) across **81** active Java projects.
+**237** open issues (93 labeled for beginners) across **81** active Java projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/java.xml)
 
-> Updated automatically on **2026-12-19 11:23 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-19 20:56 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -68,6 +68,7 @@
 | [\[systemd\] Refusing to accept PID outside of service control group, acquired through unsafe symlink chain](https://github.com/apolloconfig/apollo/issues/5258) 💬 4 | [apolloconfig/apollo](https://github.com/apolloconfig/apollo) | 29.8k | 🟡 help wanted | 2026-11-29 | ✍️ CLA · [📘 guide](https://github.com/apolloconfig/apollo/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\]\[Zeta\] updateStatus swallows terminal IMap write failures while isNoErrorCompleted trusts the IMap state](https://github.com/apache/seatunnel/issues/13324) 💬 18 | [apache/seatunnel](https://github.com/apache/seatunnel) | 9.9k | 🟡 help wanted | 2026-11-29 | ✍️ CLA |
 | [\[FEATURE\] shortcut for switching camera](https://github.com/anonfaded/FadCam/issues/99) 💬 3 | [anonfaded/FadCam](https://github.com/anonfaded/FadCam) | 3k | 🟢 beginner | 2026-11-29 |  |
+| [Modifying execution labels doesn't reload Overview](https://github.com/kestra-io/kestra/issues/18766) 💬 5 | [kestra-io/kestra](https://github.com/kestra-io/kestra) | 30.6k | 🟢 beginner | 2026-11-28 | [📘 guide](https://github.com/kestra-io/kestra/blob/HEAD/.github/CONTRIBUTING.md) |
 | [\[Circuit Breaker\] resilience4j-spring-boot2 - CallNotPermittedException is thrown three times for a single req](https://github.com/resilience4j/resilience4j/issues/1653) 💬 4 | [resilience4j/resilience4j](https://github.com/resilience4j/resilience4j) | 10.8k | 🟡 help wanted | 2026-11-27 |  |
 | [\[Bug\] Template fill fails to replace nested placeholder values correctly](https://github.com/apache/fesod/issues/295) 💬 3 | [apache/fesod](https://github.com/apache/fesod) | 6.3k | 🟡 help wanted | 2026-11-27 | ✍️ CLA · [📘 guide](https://github.com/apache/fesod/blob/HEAD/CONTRIBUTING.md) |
 | [\[FEATURE\] Fad Cam Lite](https://github.com/anonfaded/FadCam/issues/194) 💬 9 | [anonfaded/FadCam](https://github.com/anonfaded/FadCam) | 3k | 🟢 beginner | 2026-11-27 |  |
@@ -198,7 +199,7 @@
 | [Document meaning of pemWorkDirectory](https://github.com/jetty/jetty.project/issues/12795) 💬 3 | [jetty/jetty.project](https://github.com/jetty/jetty.project) | 4.1k | 🟡 help wanted | 2026-08-31 | [📘 guide](https://github.com/jetty/jetty.project/blob/HEAD/CONTRIBUTING.md) |
 | [\[Feature\] Improve the compatibility test between the new and old versions of paimon](https://github.com/apache/paimon/issues/3531) 💬 3 | [apache/paimon](https://github.com/apache/paimon) | 3.5k | 🟢 beginner | 2026-08-31 |  |
 | [Separate windows for editor and results](https://github.com/dbeaver/dbeaver/issues/34959) 💬 10 | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | 52.7k | 🟡 help wanted | 2026-08-27 | 🤖 disclose AI use · [📘 guide](https://github.com/dbeaver/dbeaver/blob/HEAD/.github/CONTRIBUTING.md) |
-| [\[Feature Request\]:](https://github.com/yuliskov/SmartTube/issues/4603) 💬 7 | [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube) | 37.3k | 🟡 help wanted | 2026-08-26 |  |
+| [\[Feature Request\]:](https://github.com/yuliskov/SmartTube/issues/4603) 💬 7 | [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube) | 37.4k | 🟡 help wanted | 2026-08-26 |  |
 | [Command line to Export ER Diagrams](https://github.com/dbeaver/dbeaver/issues/6215) 💬 7 | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | 52.7k | 🟡 help wanted | 2026-08-25 | 🤖 disclose AI use · [📘 guide](https://github.com/dbeaver/dbeaver/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Offer a mechanism to bootstrap / provision a new Dependency-Track instance](https://github.com/DependencyTrack/dependency-track/issues/6193) 💬 2 | [DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track) | 4.6k | 🟡 help wanted | 2026-08-24 | 🔏 DCO · [📘 guide](https://github.com/DependencyTrack/dependency-track/blob/HEAD/CONTRIBUTING.md) |
 | [Cache metrics for http clients](https://github.com/micrometer-metrics/micrometer/issues/1700) 💬 2 | [micrometer-metrics/micrometer](https://github.com/micrometer-metrics/micrometer) | 4.9k | 🟡 help wanted | 2026-08-23 | ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/micrometer-metrics/micrometer/blob/HEAD/CONTRIBUTING.md) |
@@ -211,6 +212,5 @@
 | [Tracking openrocket in downstream package ecosystem](https://github.com/openrocket/openrocket/issues/2254) 💬 15 | [openrocket/openrocket](https://github.com/openrocket/openrocket) | 3.3k | 🟢 beginner | 2026-08-20 | 📄 AI policy · [📘 guide](https://github.com/openrocket/openrocket/blob/HEAD/CONTRIBUTING.md) |
 | [\[FEATURE\] Quick Settings option for directly starting video taping without opening the app at all](https://github.com/anonfaded/FadCam/issues/207) 💬 10 | [anonfaded/FadCam](https://github.com/anonfaded/FadCam) | 3k | 🟢 beginner | 2026-08-20 |  |
 | [\[cuda\]\[onnxruntime\] CUDA EP fail connected to cudnn redist 13.3-9.25-1.5.14](https://github.com/bytedeco/javacpp-presets/issues/1799) 💬 6 | [bytedeco/javacpp-presets](https://github.com/bytedeco/javacpp-presets) | 2.9k | 🟡 help wanted | 2026-08-20 |  |
-| [Support Nextcloud drop folders for blobby storage](https://github.com/dtinit/data-transfer-project/issues/616) 💬 7 | [dtinit/data-transfer-project](https://github.com/dtinit/data-transfer-project) | 3.6k | 🟡 help wanted | 2026-08-18 | ✍️ CLA · [📘 guide](https://github.com/dtinit/data-transfer-project/blob/HEAD/CONTRIBUTING.md) |
 
-Showing the 200 most recently updated. See all 238 on the website.
+Showing the 200 most recently updated. See all 237 on the website.
