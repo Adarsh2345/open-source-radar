@@ -4,7 +4,7 @@
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/c.xml)
 
-> Updated automatically on **2026-12-18 21:55 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-19 11:23 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [\[Feature Request\] Support for Microchip AVR DU (modern AVR with native USB)](https://github.com/qmk/qmk_firmware/issues/26459) 💬 3 | [qmk/qmk_firmware](https://github.com/qmk/qmk_firmware) | 20.9k | 🟡 help wanted | 2026-12-19 |  |
 | [\[Text Extractor\] Make the top floating toolbar window draggable](https://github.com/microsoft/PowerToys/issues/39847) 💬 7 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 142.5k | 🟡 help wanted | 2026-12-17 | [📘 guide](https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md) |
 | [Client sends 'early_data' in the ECH outer followup ClientHello after HelloRetryRequest](https://github.com/openssl/openssl/issues/34458) 💬 2 | [openssl/openssl](https://github.com/openssl/openssl) | 31.7k | 🟡 help wanted | 2026-12-16 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [\[ECH\] ClientHello construction bypasses cached pre-TLS 1.3 legacy_session_id (inconsistent with non-ECH path)](https://github.com/openssl/openssl/issues/34456) 💬 1 | [openssl/openssl](https://github.com/openssl/openssl) | 31.7k | 🟡 help wanted | 2026-12-16 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
@@ -93,7 +94,7 @@
 | [\[Bug\] Ploopy Classic scrolls erratically and erroneously during mouse movement after reconnect](https://github.com/qmk/qmk_firmware/issues/16567) 💬 11 | [qmk/qmk_firmware](https://github.com/qmk/qmk_firmware) | 20.9k | 🟡 help wanted | 2026-11-17 |  |
 | [Razer Kraken V4 Pro (1532:0568): protocol documented, working reference tool, looking for guidance on driver l](https://github.com/openrazer/openrazer/issues/2965) 💬 1 | [openrazer/openrazer](https://github.com/openrazer/openrazer) | 4.6k | 🟡 help wanted | 2026-11-14 |  |
 | [stb_ds.h unit test fails](https://github.com/nothings/stb/issues/1251) 💬 3 | [nothings/stb](https://github.com/nothings/stb) | 35.2k | 🟡 help wanted | 2026-11-11 | ⚠️ AI restricted · [📘 guide](https://github.com/nothings/stb/blob/HEAD/CONTRIBUTING.md) |
-| [Support additional matrixCoefficients](https://github.com/AOMediaCodec/libavif/issues/306) 💬 1 | [AOMediaCodec/libavif](https://github.com/AOMediaCodec/libavif) | 2.2k | 🟢 beginner | 2026-11-11 |  |
+| [Support additional matrixCoefficients](https://github.com/AOMediaCodec/libavif/issues/306) 💬 1 | [AOMediaCodec/libavif](https://github.com/AOMediaCodec/libavif) | 2.3k | 🟢 beginner | 2026-11-11 |  |
 | [Interval of Find My Mouse Shortcut](https://github.com/microsoft/PowerToys/issues/19806) 💬 2 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 142.5k | 🟡 help wanted | 2026-11-07 | [📘 guide](https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\] PC not waking up from sleep](https://github.com/qmk/qmk_firmware/issues/26429) 💬 16 | [qmk/qmk_firmware](https://github.com/qmk/qmk_firmware) | 20.9k | 🟡 help wanted | 2026-11-04 |  |
 | [The latest docker image is about one year ago, you are not updating it anymore?](https://github.com/taosdata/TDengine/issues/35717) 💬 1 | [taosdata/TDengine](https://github.com/taosdata/TDengine) | 25.2k | 🟡 help wanted | 2026-11-03 |  |
@@ -135,7 +136,6 @@
 | [\[Bug\] last_input_activity_elapsed() gives unexpected results for combo-buffered keys](https://github.com/qmk/qmk_firmware/issues/26464) 💬 3 | [qmk/qmk_firmware](https://github.com/qmk/qmk_firmware) | 20.9k | 🟡 help wanted | 2026-09-21 |  |
 | [\[Bug\] Macros working weirdly in Windows](https://github.com/qmk/qmk_firmware/issues/25922) 💬 1 | [qmk/qmk_firmware](https://github.com/qmk/qmk_firmware) | 20.9k | 🟡 help wanted | 2026-09-21 |  |
 | [\[YSQL\] Indexes created on Numeric type are inconsistent](https://github.com/yugabyte/yugabyte-db/issues/28967) 💬 2 | [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db) | 10.7k | 🟢 beginner | 2026-09-21 | 🤖 disclose AI use |
-| [\[Feature Request\] Support for Microchip AVR DU (modern AVR with native USB)](https://github.com/qmk/qmk_firmware/issues/26459) 💬 2 | [qmk/qmk_firmware](https://github.com/qmk/qmk_firmware) | 20.9k | 🟡 help wanted | 2026-09-19 |  |
 | [Add support for '_NET_WM_FRAME_DRAWN'](https://github.com/yshui/picom/issues/910) 💬 2 | [yshui/picom](https://github.com/yshui/picom) | 4.8k | 🟡 help wanted | 2026-09-11 |  |
 | [Add SMP support for Armv8-R (Cortex-R52 / Cortex-R82)](https://github.com/eclipse-threadx/threadx/issues/710) | [eclipse-threadx/threadx](https://github.com/eclipse-threadx/threadx) | 3.6k | 🟡 help wanted | 2026-09-09 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/eclipse-threadx/threadx/blob/HEAD/CONTRIBUTING.md) |
 | [Will open5gs team produce NEF(Network Exposure Function ) to meet MEC(edge computing) use case ？](https://github.com/open5gs/open5gs/issues/1663) 💬 2 | [open5gs/open5gs](https://github.com/open5gs/open5gs) | 2.9k | 🟡 help wanted | 2026-09-03 |  |
