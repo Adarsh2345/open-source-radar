@@ -1,10 +1,10 @@
 # Java issues
 
-**237** open issues (93 labeled for beginners) across **81** active Java projects.
+**237** open issues (91 labeled for beginners) across **80** active Java projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/java.xml)
 
-> Updated automatically on **2026-12-19 20:56 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-20 11:32 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,9 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Flaky test: KafkaHandoffWithConcurrentCompactionTest.test_realtimeRowsRemainVisible_afterHandoff_whileCompacte](https://github.com/apache/druid/issues/21252) | [apache/druid](https://github.com/apache/druid) | 14.1k | 🟡 help wanted | 2026-12-20 | ✍️ CLA · [📘 guide](https://github.com/apache/druid/blob/HEAD/CONTRIBUTING.md) |
+| [pdfcell.setRowspan() method may cause line loss bugs when the word count is high](https://github.com/LibrePDF/OpenPDF/issues/988) 💬 3 | [LibrePDF/OpenPDF](https://github.com/LibrePDF/OpenPDF) | 4.4k | 🟡 help wanted | 2026-12-20 | [📘 guide](https://github.com/LibrePDF/OpenPDF/blob/HEAD/CONTRIBUTING.md) |
+| [\[onnxruntime\] Support 1.32.0, onnxruntime is back online](https://github.com/bytedeco/javacpp-presets/issues/1834) | [bytedeco/javacpp-presets](https://github.com/bytedeco/javacpp-presets) | 2.9k | 🟡 help wanted | 2026-12-20 |  |
 | [Change KafkaConsumerConfigs.getConsumerProperties() to return Map&lt;String, String&gt;](https://github.com/apache/druid/issues/21226) 💬 4 | [apache/druid](https://github.com/apache/druid) | 14.1k | 🟡 help wanted | 2026-12-19 | ✍️ CLA · [📘 guide](https://github.com/apache/druid/blob/HEAD/CONTRIBUTING.md) |
 | [运行起来有----------打造 “简单 \| 智能 \| 专业” 的 AI 数据可视化报表](https://github.com/jeecgboot/JeecgBoot/issues/9938) 💬 1 | [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 48.8k | 🟡 help wanted | 2026-12-18 |  |
 | [Hardening: overly Permissive CORS in preflight response on 'account' endpoint](https://github.com/keycloak/keycloak/issues/45310) 💬 3 | [keycloak/keycloak](https://github.com/keycloak/keycloak) | 38.5k | 🟡 help wanted | 2026-12-18 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md) |
@@ -94,12 +97,10 @@
 | [Add auto video quality option for seamless quality transition](https://github.com/TeamNewPipe/NewPipe/issues/5323) 💬 12 | [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | 41.5k | 🟡 help wanted | 2026-11-07 | 📄 AI policy · [📘 guide](https://github.com/TeamNewPipe/NewPipe/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Pulsar Functions Leak Database Credentials to Logs](https://github.com/apache/pulsar/issues/9462) 💬 4 | [apache/pulsar](https://github.com/apache/pulsar) | 15.4k | 🟡 help wanted | 2026-11-07 | ⚠️ AI restricted · ✍️ CLA · [📘 guide](https://github.com/apache/pulsar/blob/HEAD/CONTRIBUTING.md) |
 | [Proposal: Migrate docs from Material for MkDocs to Zensical](https://github.com/DependencyTrack/dependency-track/issues/7597) 💬 2 | [DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track) | 4.6k | 🟡 help wanted | 2026-11-07 | 🔏 DCO · [📘 guide](https://github.com/DependencyTrack/dependency-track/blob/HEAD/CONTRIBUTING.md) |
-| [Log4J2: PatternLayout "charset" in documentation but forbidden by xml schema](https://github.com/apache/logging-log4j2/issues/3423) 💬 6 | [apache/logging-log4j2](https://github.com/apache/logging-log4j2) | 3.6k | 🟢 beginner | 2026-11-07 | 🤖 disclose AI use |
 | [\[Feature\] Support for reading and importing embedded images within cells](https://github.com/apache/fesod/issues/22) 💬 4 | [apache/fesod](https://github.com/apache/fesod) | 6.3k | 🟡 help wanted | 2026-11-06 | ✍️ CLA · [📘 guide](https://github.com/apache/fesod/blob/HEAD/CONTRIBUTING.md) |
 | [Allow un-matching of an improperly automatched author](https://github.com/grimmory-tools/grimmory/issues/106) 💬 1 | [grimmory-tools/grimmory](https://github.com/grimmory-tools/grimmory) | 5k | 🟢 beginner | 2026-11-06 | 🤖 disclose AI use · [📘 guide](https://github.com/grimmory-tools/grimmory/blob/HEAD/CONTRIBUTING.md) |
 | [unicode escapes in property files are converted to lowercase](https://github.com/apache/netbeans/issues/3825) 💬 6 | [apache/netbeans](https://github.com/apache/netbeans) | 3.2k | 🟢 beginner | 2026-11-06 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/apache/netbeans/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Evaluate grype-db as source for vulnerability database](https://github.com/DependencyTrack/dependency-track/issues/4527) 💬 1 | [DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track) | 4.6k | 🟡 help wanted | 2026-11-05 | 🔏 DCO · [📘 guide](https://github.com/DependencyTrack/dependency-track/blob/HEAD/CONTRIBUTING.md) |
-| [Using SSL cert based mTLS to push to Nexus](https://github.com/sonatype/nexus-public/issues/607) 💬 1 | [sonatype/nexus-public](https://github.com/sonatype/nexus-public) | 2.7k | 🟡 help wanted | 2026-11-05 |  |
 | [Stability AI does not produce observability metrics](https://github.com/spring-projects/spring-ai/issues/1608) 💬 2 | [spring-projects/spring-ai](https://github.com/spring-projects/spring-ai) | 9.8k | 🟡 help wanted | 2026-11-04 | 🤖 disclose AI use · ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/spring-projects/spring-ai/blob/HEAD/CONTRIBUTING.md) |
 | [Popup restores bad size](https://github.com/TeamNewPipe/NewPipe/issues/4296) 💬 11 | [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | 41.5k | 🟢 beginner | 2026-11-02 | 📄 AI policy · [📘 guide](https://github.com/TeamNewPipe/NewPipe/blob/HEAD/.github/CONTRIBUTING.md) |
 | [\[Bandcamp\] Mark paid songs and their albums](https://github.com/TeamNewPipe/NewPipe/issues/13668) 💬 3 | [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | 41.5k | 🟡 help wanted | 2026-11-02 | 📄 AI policy · [📘 guide](https://github.com/TeamNewPipe/NewPipe/blob/HEAD/.github/CONTRIBUTING.md) |
@@ -211,6 +212,5 @@
 | [\[feature request\] loadUpdateData only insert](https://github.com/liquibase/liquibase/issues/1101) 💬 5 | [liquibase/liquibase](https://github.com/liquibase/liquibase) | 5.7k | 🟡 help wanted | 2026-08-20 |  |
 | [Tracking openrocket in downstream package ecosystem](https://github.com/openrocket/openrocket/issues/2254) 💬 15 | [openrocket/openrocket](https://github.com/openrocket/openrocket) | 3.3k | 🟢 beginner | 2026-08-20 | 📄 AI policy · [📘 guide](https://github.com/openrocket/openrocket/blob/HEAD/CONTRIBUTING.md) |
 | [\[FEATURE\] Quick Settings option for directly starting video taping without opening the app at all](https://github.com/anonfaded/FadCam/issues/207) 💬 10 | [anonfaded/FadCam](https://github.com/anonfaded/FadCam) | 3k | 🟢 beginner | 2026-08-20 |  |
-| [\[cuda\]\[onnxruntime\] CUDA EP fail connected to cudnn redist 13.3-9.25-1.5.14](https://github.com/bytedeco/javacpp-presets/issues/1799) 💬 6 | [bytedeco/javacpp-presets](https://github.com/bytedeco/javacpp-presets) | 2.9k | 🟡 help wanted | 2026-08-20 |  |
 
 Showing the 200 most recently updated. See all 237 on the website.

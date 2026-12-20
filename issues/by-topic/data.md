@@ -1,8 +1,8 @@
 # Data and databases issues
 
-**262** open issues (134 labeled for beginners) across **80** projects tagged with topics like `database`, `sql`, `postgresql`, `mysql`, `sqlite`, `nosql`.
+**260** open issues (133 labeled for beginners) across **79** projects tagged with topics like `database`, `sql`, `postgresql`, `mysql`, `sqlite`, `nosql`.
 
-> Updated automatically on **2026-12-19 20:56 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-20 11:32 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -36,7 +36,6 @@
 | [Add typing to grimoirelab-core](https://github.com/chaoss/grimoirelab/issues/895) 💬 4 | [chaoss/grimoirelab](https://github.com/chaoss/grimoirelab) | 643 | 🟢 beginner | 2026-12-11 | [📘 guide](https://github.com/chaoss/grimoirelab/blob/HEAD/CONTRIBUTING.md) |
 | [Eliminate SubqueryAlias](https://github.com/apache/datafusion/issues/5407) 💬 8 | [apache/datafusion](https://github.com/apache/datafusion) | 9.8k | 🟡 help wanted | 2026-12-10 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/apache/datafusion/blob/HEAD/CONTRIBUTING.md) |
 | [Webhook source: support HTTP GET verification handshake for providers like Meta/Facebook, WhatsApp, Instagram](https://github.com/risingwavelabs/risingwave/issues/26236) 💬 6 | [risingwavelabs/risingwave](https://github.com/risingwavelabs/risingwave) | 9.5k | 🟢 beginner | 2026-12-10 | ✍️ CLA · [📘 guide](https://github.com/risingwavelabs/risingwave/blob/HEAD/CONTRIBUTING.md) |
-| ['as:' option in associations overrides expected struct class](https://github.com/hanakai-rb/rom/issues/701) | [hanakai-rb/rom](https://github.com/hanakai-rb/rom) | 2.1k | 🟡 help wanted | 2026-12-10 | [📘 guide](https://github.com/hanakai-rb/rom/blob/HEAD/CONTRIBUTING.md) |
 | [Point users to a TaskInstance's Event Log if tasks are missing](https://github.com/apache/airflow/issues/43510) 💬 4 | [apache/airflow](https://github.com/apache/airflow) | 48k | 🟢 beginner | 2026-12-09 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/apache/airflow/blob/HEAD/CONTRIBUTING.rst) |
 | [Remove getPCollection from (Un)CommittedBundle](https://github.com/apache/beam/issues/18081) 💬 3 | [apache/beam](https://github.com/apache/beam) | 8.7k | 🟢 beginner | 2026-12-09 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/apache/beam/blob/HEAD/CONTRIBUTING.md) |
 | [Adding numStartreeUsed in query stats](https://github.com/apache/pinot/issues/6487) 💬 6 | [apache/pinot](https://github.com/apache/pinot) | 6.2k | 🟢 beginner | 2026-12-09 | ✍️ CLA · [📘 guide](https://github.com/apache/pinot/blob/HEAD/CONTRIBUTING.md) |
@@ -210,5 +209,6 @@
 | [clang-tidy: enable performance-*](https://github.com/alibaba/zvec/issues/291) 💬 3 | [alibaba/zvec](https://github.com/alibaba/zvec) | 16.4k | 🟡 help wanted | 2026-09-08 | [📘 guide](https://github.com/alibaba/zvec/blob/HEAD/CONTRIBUTING.md) |
 | [clang-tidy: enable clang-analyzer-*](https://github.com/alibaba/zvec/issues/292) | [alibaba/zvec](https://github.com/alibaba/zvec) | 16.4k | 🟡 help wanted | 2026-09-08 | [📘 guide](https://github.com/alibaba/zvec/blob/HEAD/CONTRIBUTING.md) |
 | [Migration guide Firebase to Serverpod](https://github.com/serverpod/serverpod/issues/3337) 💬 8 | [serverpod/serverpod](https://github.com/serverpod/serverpod) | 3.3k | 🟢 beginner | 2026-09-07 | [📘 guide](https://github.com/serverpod/serverpod/blob/HEAD/CONTRIBUTING.md) |
+| [include git commit id in status information and artifact README](https://github.com/yacy/yacy_search_server/issues/466) 💬 1 | [yacy/yacy_search_server](https://github.com/yacy/yacy_search_server) | 4.1k | 🟢 beginner | 2026-09-06 | [📘 guide](https://github.com/yacy/yacy_search_server/blob/HEAD/CONTRIBUTING.md) |
 
-Showing the 200 most recently updated. See all 262 on the website.
+Showing the 200 most recently updated. See all 260 on the website.
