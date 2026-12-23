@@ -1011,7 +1011,7 @@
     "files": [
       "AGENTS.md"
     ],
-    "scanned_at": "2026-12-16T23:31:10+00:00"
+    "scanned_at": "2026-12-23T12:29:04+00:00"
   },
   "Azure-Samples/AI-Gateway": {
     "ai": "none",
@@ -1023,7 +1023,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:21:56+00:00"
+    "scanned_at": "2026-12-23T12:29:04+00:00"
   },
   "Azure/azure-functions-host": {
     "ai": "none",
@@ -1034,7 +1034,7 @@
       ".github/pull_request_template.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:21:57+00:00"
+    "scanned_at": "2026-12-23T12:29:04+00:00"
   },
   "Azure/azure-powershell": {
     "ai": "none",
@@ -1045,7 +1045,7 @@
       ".github/PULL_REQUEST_TEMPLATE.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:21:57+00:00"
+    "scanned_at": "2026-12-23T12:29:04+00:00"
   },
   "Azure/azure-sdk-for-net": {
     "ai": "policy",
@@ -1057,7 +1057,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:21:57+00:00"
+    "scanned_at": "2026-12-23T12:29:04+00:00"
   },
   "Azure/durabletask": {
     "ai": "none",
@@ -1065,7 +1065,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-16T01:21:57+00:00"
+    "scanned_at": "2026-12-23T12:29:04+00:00"
   },
   "AzureAD/microsoft-identity-web": {
     "ai": "none",
@@ -2159,10 +2159,11 @@
     "cla": false,
     "dco": false,
     "files": [
+      ".github/pull_request_template.md",
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-01T07:51:07+00:00"
+    "scanned_at": "2026-12-23T12:29:46+00:00"
   },
   "Data-Centric-AI-Community/fg-data-profiling": {
     "ai": "none",
@@ -2172,7 +2173,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T23:31:50+00:00"
+    "scanned_at": "2026-12-23T12:29:46+00:00"
   },
   "DataLinkDC/dinky": {
     "ai": "none",
@@ -2202,7 +2203,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T23:31:53+00:00"
+    "scanned_at": "2026-12-23T12:29:46+00:00"
   },
   "DayuanJiang/next-ai-draw-io": {
     "ai": "none",
@@ -2212,7 +2213,7 @@
     "files": [
       ".github/CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T23:31:53+00:00"
+    "scanned_at": "2026-12-23T12:29:46+00:00"
   },
   "DebugSwift/DebugSwift": {
     "ai": "none",
@@ -2222,7 +2223,7 @@
     "files": [
       ".github/PULL_REQUEST_TEMPLATE.md"
     ],
-    "scanned_at": "2026-12-16T23:31:53+00:00"
+    "scanned_at": "2026-12-23T12:29:46+00:00"
   },
   "Deep-Symmetry/beat-link-trigger": {
     "ai": "none",
@@ -2232,7 +2233,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T23:31:53+00:00"
+    "scanned_at": "2026-12-23T12:29:46+00:00"
   },
   "Demizo/Daily_You": {
     "ai": "none",
@@ -2666,7 +2667,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:22:44+00:00"
+    "scanned_at": "2026-12-23T12:30:07+00:00"
   },
   "EpicGames/lore": {
     "ai": "disclose",
@@ -2678,7 +2679,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:22:44+00:00"
+    "scanned_at": "2026-12-23T12:30:07+00:00"
   },
   "ErugoOSS/Erugo": {
     "ai": "none",
@@ -2686,7 +2687,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-16T01:22:44+00:00"
+    "scanned_at": "2026-12-23T12:30:07+00:00"
   },
   "EsotericSoftware/kryo": {
     "ai": "none",
@@ -2704,7 +2705,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-16T01:22:47+00:00"
+    "scanned_at": "2026-12-23T12:30:07+00:00"
   },
   "Eugeny/tabby": {
     "ai": "none",
@@ -2714,7 +2715,7 @@
     "files": [
       ".github/pull_request_template.md"
     ],
-    "scanned_at": "2026-12-16T01:22:47+00:00"
+    "scanned_at": "2026-12-23T12:30:07+00:00"
   },
   "Euro-Office/DocumentServer": {
     "ai": "disclose",
@@ -2725,7 +2726,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-20T10:58:33+00:00"
+    "scanned_at": "2026-12-23T12:30:07+00:00"
   },
   "Eventual-Inc/Daft": {
     "ai": "disclose",
@@ -4737,7 +4738,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-16T23:33:41+00:00"
+    "scanned_at": "2026-12-23T12:31:37+00:00"
   },
   "JuliaLang/Pkg.jl": {
     "ai": "none",
@@ -4745,7 +4746,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-16T23:33:41+00:00"
+    "scanned_at": "2026-12-23T12:31:37+00:00"
   },
   "JuliaLang/julia": {
     "ai": "disclose",
@@ -4756,7 +4757,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T23:33:41+00:00"
+    "scanned_at": "2026-12-23T12:31:37+00:00"
   },
   "JuliaMolSim/DFTK.jl": {
     "ai": "disclose",
@@ -4767,7 +4768,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T23:33:41+00:00"
+    "scanned_at": "2026-12-23T12:31:37+00:00"
   },
   "JuliaMolSim/Molly.jl": {
     "ai": "none",
@@ -4775,7 +4776,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-16T01:24:01+00:00"
+    "scanned_at": "2026-12-23T12:31:37+00:00"
   },
   "JuliaPOMDP/POMDPs.jl": {
     "ai": "none",
@@ -4785,7 +4786,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:24:01+00:00"
+    "scanned_at": "2026-12-23T12:31:37+00:00"
   },
   "JuliaParallel/Dagger.jl": {
     "ai": "none",
@@ -4795,7 +4796,7 @@
     "files": [
       "AGENTS.md"
     ],
-    "scanned_at": "2026-12-16T01:24:01+00:00"
+    "scanned_at": "2026-12-23T12:31:40+00:00"
   },
   "JuliaPhysics/Measurements.jl": {
     "ai": "none",
@@ -4811,7 +4812,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-16T01:24:01+00:00"
+    "scanned_at": "2026-12-23T12:31:40+00:00"
   },
   "JuliaPlots/Plots.jl": {
     "ai": "none",
@@ -4821,7 +4822,7 @@
     "files": [
       ".github/PULL_REQUEST_TEMPLATE.md"
     ],
-    "scanned_at": "2026-12-16T01:24:01+00:00"
+    "scanned_at": "2026-12-23T12:31:40+00:00"
   },
   "JuliaPlots/UnicodePlots.jl": {
     "ai": "none",
@@ -4829,7 +4830,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-16T01:24:01+00:00"
+    "scanned_at": "2026-12-23T12:31:40+00:00"
   },
   "JuliaPluto/Pluto.jl": {
     "ai": "none",
@@ -4847,7 +4848,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-16T23:33:46+00:00"
+    "scanned_at": "2026-12-23T12:31:40+00:00"
   },
   "JuliaPy/PythonCall.jl": {
     "ai": "none",
@@ -4857,7 +4858,7 @@
     "files": [
       "AGENTS.md"
     ],
-    "scanned_at": "2026-12-16T23:33:46+00:00"
+    "scanned_at": "2026-12-23T12:31:40+00:00"
   },
   "JuliaRegistries/General": {
     "ai": "none",
@@ -4922,7 +4923,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T23:33:49+00:00"
+    "scanned_at": "2026-12-23T12:31:47+00:00"
   },
   "JustLookAtNow/pt_mate": {
     "ai": "none",
@@ -4943,7 +4944,7 @@
       ".github/pull_request_template.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T23:33:49+00:00"
+    "scanned_at": "2026-12-23T12:31:47+00:00"
   },
   "Justson/AgentWeb": {
     "ai": "none",
@@ -4969,7 +4970,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T23:33:49+00:00"
+    "scanned_at": "2026-12-23T12:31:47+00:00"
   },
   "KDE/ghostwriter": {
     "ai": "none",
@@ -4979,7 +4980,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T23:33:49+00:00"
+    "scanned_at": "2026-12-23T12:31:47+00:00"
   },
   "KaTeX/KaTeX": {
     "ai": "none",
@@ -4990,7 +4991,7 @@
       ".github/PULL_REQUEST_TEMPLATE.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:24:09+00:00"
+    "scanned_at": "2026-12-23T12:31:47+00:00"
   },
   "Kamel-Media/Kamel": {
     "ai": "none",
@@ -4998,7 +4999,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-16T01:24:09+00:00"
+    "scanned_at": "2026-12-23T12:31:47+00:00"
   },
   "Kanaries/pygwalker": {
     "ai": "none",
@@ -5010,7 +5011,7 @@
       "CONTRIBUTING.md",
       "docs/CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:24:09+00:00"
+    "scanned_at": "2026-12-23T12:31:51+00:00"
   },
   "Kareadita/Kavita": {
     "ai": "restricted",
@@ -5021,7 +5022,7 @@
       ".github/AI_POLICY.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:24:09+00:00"
+    "scanned_at": "2026-12-23T12:31:51+00:00"
   },
   "KarryRen/SCU-CS-Class-Materials": {
     "ai": "none",
@@ -5029,7 +5030,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-16T01:24:09+00:00"
+    "scanned_at": "2026-12-23T12:31:51+00:00"
   },
   "Kashif-E/Kamera": {
     "ai": "none",
@@ -5058,7 +5059,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:24:09+00:00"
+    "scanned_at": "2026-12-23T12:31:51+00:00"
   },
   "KiWi233333/JiwuChat": {
     "ai": "none",
@@ -5076,7 +5077,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-16T01:24:11+00:00"
+    "scanned_at": "2026-12-23T12:31:51+00:00"
   },
   "KnifeLemon/Filee": {
     "ai": "none",
@@ -5098,7 +5099,7 @@
       ".github/PULL_REQUEST_TEMPLATE.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:24:11+00:00"
+    "scanned_at": "2026-12-23T12:31:51+00:00"
   },
   "KnpLabs/php-github-api": {
     "ai": "none",
@@ -7879,7 +7880,7 @@
     "files": [
       ".github/pull_request_template.md"
     ],
-    "scanned_at": "2026-12-16T23:35:54+00:00"
+    "scanned_at": "2026-12-23T12:33:49+00:00"
   },
   "RamonUnch/AltSnap": {
     "ai": "none",
@@ -7887,7 +7888,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-16T23:35:54+00:00"
+    "scanned_at": "2026-12-23T12:33:49+00:00"
   },
   "RandomCoderOrg/ubuntu-on-android": {
     "ai": "none",
@@ -7913,7 +7914,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-16T23:35:54+00:00"
+    "scanned_at": "2026-12-23T12:33:49+00:00"
   },
   "RaspAP/raspap-webgui": {
     "ai": "none",
@@ -7923,7 +7924,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T23:35:54+00:00"
+    "scanned_at": "2026-12-23T12:33:49+00:00"
   },
   "RaspberryPiFoundation/blockly": {
     "ai": "none",
@@ -7946,7 +7947,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:25:56+00:00"
+    "scanned_at": "2026-12-23T12:33:49+00:00"
   },
   "ReactiveX/RxSwift": {
     "ai": "none",
@@ -7956,7 +7957,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T23:35:54+00:00"
+    "scanned_at": "2026-12-23T12:33:49+00:00"
   },
   "ReactiveX/rxjs": {
     "ai": "none",
@@ -7968,7 +7969,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:25:56+00:00"
+    "scanned_at": "2026-12-23T12:33:54+00:00"
   },
   "ReadYouApp/ReadYou": {
     "ai": "none",
@@ -7998,7 +7999,7 @@
       ".github/CONTRIBUTING.md",
       ".github/pull_request_template.md"
     ],
-    "scanned_at": "2026-12-16T01:25:56+00:00"
+    "scanned_at": "2026-12-23T12:33:54+00:00"
   },
   "Redot-Engine/redot-engine": {
     "ai": "restricted",
@@ -8010,7 +8011,7 @@
       "AI_POLICY.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:25:56+00:00"
+    "scanned_at": "2026-12-23T12:33:54+00:00"
   },
   "Refactorful/Oxygen.jl": {
     "ai": "none",
@@ -8018,7 +8019,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-16T01:25:56+00:00"
+    "scanned_at": "2026-12-23T12:33:54+00:00"
   },
   "RehanSaeed/Schema.NET": {
     "ai": "none",
@@ -8058,7 +8059,7 @@
     "files": [
       ".github/PULL_REQUEST_TEMPLATE.md"
     ],
-    "scanned_at": "2026-12-17T21:26:18+00:00"
+    "scanned_at": "2026-12-23T12:33:54+00:00"
   },
   "RetroMusicPlayer/RetroMusicPlayer": {
     "ai": "none",
@@ -8069,7 +8070,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-17T21:26:18+00:00"
+    "scanned_at": "2026-12-23T12:33:54+00:00"
   },
   "Revivedx/SavageWindRecomp": {
     "ai": "none",
@@ -10018,7 +10019,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-21T23:48:23+00:00"
+    "scanned_at": "2026-12-23T12:35:24+00:00"
   },
   "VeryGoodOpenSource/very_good_cli": {
     "ai": "none",
@@ -10038,7 +10039,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-21T23:48:23+00:00"
+    "scanned_at": "2026-12-23T12:35:24+00:00"
   },
   "VictorTzeng/Zxw.Framework.NetCore": {
     "ai": "none",
@@ -10057,7 +10058,7 @@
       ".github/pull_request_template.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-21T23:48:23+00:00"
+    "scanned_at": "2026-12-23T12:35:24+00:00"
   },
   "VirtusLab/scala-cli": {
     "ai": "policy",
@@ -10069,7 +10070,19 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-20T11:04:49+00:00"
+    "scanned_at": "2026-12-23T12:35:24+00:00"
+  },
+  "VisActor/skills": {
+    "ai": "none",
+    "ai_file": null,
+    "cla": false,
+    "dco": false,
+    "files": [
+      ".github/pull_request_template.md",
+      "AGENTS.md",
+      "CONTRIBUTING.md"
+    ],
+    "scanned_at": "2026-12-23T12:35:24+00:00"
   },
   "Visual-Code-Space/Visual-Code-Space": {
     "ai": "none",
@@ -10090,7 +10103,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-20T11:04:49+00:00"
+    "scanned_at": "2026-12-23T12:35:24+00:00"
   },
   "Vita3K/Vita3K": {
     "ai": "none",
@@ -14538,7 +14551,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-20T11:08:04+00:00"
+    "scanned_at": "2026-12-23T12:38:26+00:00"
   },
   "blixvip/NullMotion": {
     "ai": "none",
@@ -14550,7 +14563,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-20T11:08:04+00:00"
+    "scanned_at": "2026-12-23T12:38:26+00:00"
   },
   "bloomberg/memray": {
     "ai": "none",
@@ -14560,7 +14573,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:30:46+00:00"
+    "scanned_at": "2026-12-23T12:38:26+00:00"
   },
   "bloomberg/xcdiff": {
     "ai": "none",
@@ -14584,7 +14597,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-16T01:30:46+00:00"
+    "scanned_at": "2026-12-23T12:38:26+00:00"
   },
   "bluefireteam/audioplayers": {
     "ai": "none",
@@ -14594,7 +14607,7 @@
     "files": [
       ".github/pull_request_template.md"
     ],
-    "scanned_at": "2026-12-16T01:30:46+00:00"
+    "scanned_at": "2026-12-23T12:38:26+00:00"
   },
   "boa-dev/boa": {
     "ai": "none",
@@ -14605,7 +14618,7 @@
       ".github/PULL_REQUEST_TEMPLATE.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:30:46+00:00"
+    "scanned_at": "2026-12-23T12:38:26+00:00"
   },
   "boazsegev/facil.io": {
     "ai": "none",
@@ -14615,7 +14628,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:30:46+00:00"
+    "scanned_at": "2026-12-23T12:38:30+00:00"
   },
   "bobbyiliev/introduction-to-bash-scripting": {
     "ai": "none",
@@ -14637,7 +14650,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-17T21:30:48+00:00"
+    "scanned_at": "2026-12-23T12:38:30+00:00"
   },
   "bonfire-networks/bonfire-app": {
     "ai": "none",
@@ -14647,7 +14660,7 @@
     "files": [
       "AGENTS.md"
     ],
-    "scanned_at": "2026-12-17T21:30:48+00:00"
+    "scanned_at": "2026-12-23T12:38:30+00:00"
   },
   "bootleg/ret-sync": {
     "ai": "none",
@@ -14655,7 +14668,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-17T21:30:48+00:00"
+    "scanned_at": "2026-12-23T12:38:30+00:00"
   },
   "borgbackup/borg": {
     "ai": "none",
@@ -14666,7 +14679,7 @@
       ".github/PULL_REQUEST_TEMPLATE.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-17T21:30:48+00:00"
+    "scanned_at": "2026-12-23T12:38:30+00:00"
   },
   "borglab/gtsfm": {
     "ai": "none",
@@ -14677,7 +14690,7 @@
       "AGENTS.md",
       "docs/CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-17T21:30:48+00:00"
+    "scanned_at": "2026-12-23T12:38:30+00:00"
   },
   "bottlerocket-os/bottlerocket": {
     "ai": "none",
@@ -17534,7 +17547,7 @@
     "files": [
       "AGENTS.md"
     ],
-    "scanned_at": "2026-12-17T21:32:35+00:00"
+    "scanned_at": "2026-12-23T12:40:17+00:00"
   },
   "dapr/dapr": {
     "ai": "none",
@@ -17545,7 +17558,7 @@
       ".github/pull_request_template.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-17T21:32:35+00:00"
+    "scanned_at": "2026-12-23T12:40:17+00:00"
   },
   "dariusk/corpora": {
     "ai": "none",
@@ -17563,7 +17576,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T23:44:13+00:00"
+    "scanned_at": "2026-12-23T12:40:17+00:00"
   },
   "darkreader/darkreader": {
     "ai": "none",
@@ -17573,7 +17586,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T23:44:17+00:00"
+    "scanned_at": "2026-12-23T12:40:17+00:00"
   },
   "darkroomengineering/lenis": {
     "ai": "none",
@@ -17585,6 +17598,17 @@
     ],
     "scanned_at": "2026-11-24T16:14:26+00:00"
   },
+  "darlinghq/darling": {
+    "ai": "none",
+    "ai_file": null,
+    "cla": false,
+    "dco": false,
+    "files": [
+      "AGENTS.md",
+      "CONTRIBUTING.md"
+    ],
+    "scanned_at": "2026-12-23T12:40:18+00:00"
+  },
   "darrenburns/posting": {
     "ai": "none",
     "ai_file": null,
@@ -17593,7 +17617,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T23:44:17+00:00"
+    "scanned_at": "2026-12-23T12:40:18+00:00"
   },
   "darrylmorley/whatcable": {
     "ai": "none",
@@ -20567,7 +20591,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-17T21:34:45+00:00"
+    "scanned_at": "2026-12-23T12:42:34+00:00"
   },
   "exoego/rspec-openapi": {
     "ai": "none",
@@ -20583,7 +20607,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-17T21:34:45+00:00"
+    "scanned_at": "2026-12-23T12:42:34+00:00"
   },
   "explosion/spaCy": {
     "ai": "none",
@@ -20594,7 +20618,7 @@
       ".github/PULL_REQUEST_TEMPLATE.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-17T21:34:49+00:00"
+    "scanned_at": "2026-12-23T12:42:34+00:00"
   },
   "exposedev/expose": {
     "ai": "none",
@@ -20612,7 +20636,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-11-26T01:18:10+00:00"
+    "scanned_at": "2026-12-23T12:42:34+00:00"
   },
   "expressjs/express": {
     "ai": "none",
@@ -20620,7 +20644,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-17T21:34:49+00:00"
+    "scanned_at": "2026-12-23T12:42:34+00:00"
   },
   "expressjs/morgan": {
     "ai": "none",
@@ -20628,7 +20652,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-17T21:34:49+00:00"
+    "scanned_at": "2026-12-23T12:42:34+00:00"
   },
   "expressjs/multer": {
     "ai": "none",
@@ -23246,7 +23270,7 @@
     "files": [
       "docs/CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-20T11:14:31+00:00"
+    "scanned_at": "2026-12-23T12:44:06+00:00"
   },
   "google/go-github": {
     "ai": "restricted",
@@ -23257,7 +23281,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-20T11:14:31+00:00"
+    "scanned_at": "2026-12-23T12:44:06+00:00"
   },
   "google/googletest": {
     "ai": "none",
@@ -23267,7 +23291,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-20T11:14:31+00:00"
+    "scanned_at": "2026-12-23T12:44:06+00:00"
   },
   "google/gvisor": {
     "ai": "restricted",
@@ -23286,7 +23310,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-20T11:14:31+00:00"
+    "scanned_at": "2026-12-23T12:44:06+00:00"
   },
   "google/horologist": {
     "ai": "none",
@@ -23297,7 +23321,7 @@
       ".github/pull_request_template.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:37:51+00:00"
+    "scanned_at": "2026-12-23T12:44:06+00:00"
   },
   "google/ksp": {
     "ai": "restricted",
@@ -23308,7 +23332,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:37:51+00:00"
+    "scanned_at": "2026-12-23T12:44:06+00:00"
   },
   "google/leveldb": {
     "ai": "none",
@@ -23318,7 +23342,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:37:51+00:00"
+    "scanned_at": "2026-12-23T12:44:09+00:00"
   },
   "google/magika": {
     "ai": "none",
@@ -23330,7 +23354,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:37:51+00:00"
+    "scanned_at": "2026-12-23T12:44:09+00:00"
   },
   "google/open-location-code": {
     "ai": "none",
@@ -23340,7 +23364,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:37:51+00:00"
+    "scanned_at": "2026-12-23T12:44:09+00:00"
   },
   "google/osv-scanner": {
     "ai": "policy",
@@ -23351,7 +23375,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:37:53+00:00"
+    "scanned_at": "2026-12-23T12:44:09+00:00"
   },
   "google/perfetto": {
     "ai": "none",
@@ -23362,7 +23386,7 @@
       ".github/pull_request_template.md",
       "AGENTS.md"
     ],
-    "scanned_at": "2026-12-16T01:37:53+00:00"
+    "scanned_at": "2026-12-23T12:44:09+00:00"
   },
   "google/pprof": {
     "ai": "none",
@@ -23372,7 +23396,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:37:53+00:00"
+    "scanned_at": "2026-12-23T12:44:09+00:00"
   },
   "google/re2": {
     "ai": "none",
@@ -23382,7 +23406,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:37:53+00:00"
+    "scanned_at": "2026-12-23T12:44:12+00:00"
   },
   "google/secrets-gradle-plugin": {
     "ai": "none",
@@ -23392,7 +23416,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:37:53+00:00"
+    "scanned_at": "2026-12-23T12:44:12+00:00"
   },
   "googleapis/mcp-toolbox": {
     "ai": "none",
@@ -23412,7 +23436,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-20T20:52:59+00:00"
+    "scanned_at": "2026-12-23T12:44:12+00:00"
   },
   "googlemaps/android-maps-compose": {
     "ai": "policy",
@@ -23423,7 +23447,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-20T20:52:59+00:00"
+    "scanned_at": "2026-12-23T12:44:12+00:00"
   },
   "googleprojectzero/fuzzilli": {
     "ai": "policy",
@@ -23433,7 +23457,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-20T20:52:59+00:00"
+    "scanned_at": "2026-12-23T12:44:12+00:00"
   },
   "goolord/alpha-nvim": {
     "ai": "none",
@@ -23443,7 +23467,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-20T20:52:59+00:00"
+    "scanned_at": "2026-12-23T12:44:12+00:00"
   },
   "goose3/goose3": {
     "ai": "none",
@@ -25335,7 +25359,7 @@
     "files": [
       ".github/CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-21T23:58:53+00:00"
+    "scanned_at": "2026-12-23T12:45:44+00:00"
   },
   "immutables/immutables": {
     "ai": "none",
@@ -25353,7 +25377,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-10-19T21:59:14+00:00"
+    "scanned_at": "2026-12-23T12:45:44+00:00"
   },
   "impress/impress.js": {
     "ai": "none",
@@ -25371,7 +25395,7 @@
     "files": [
       ".github/PULL_REQUEST_TEMPLATE.md"
     ],
-    "scanned_at": "2026-12-21T23:58:53+00:00"
+    "scanned_at": "2026-12-23T12:45:44+00:00"
   },
   "imsnif/bandwhich": {
     "ai": "none",
@@ -25389,7 +25413,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-21T23:58:53+00:00"
+    "scanned_at": "2026-12-23T12:45:44+00:00"
   },
   "inclusionAI/Ming": {
     "ai": "none",
@@ -25419,7 +25443,7 @@
       ".github/PULL_REQUEST_TEMPLATE.md",
       "AGENTS.md"
     ],
-    "scanned_at": "2026-12-17T21:38:07+00:00"
+    "scanned_at": "2026-12-23T12:45:44+00:00"
   },
   "infiniflow/infinity": {
     "ai": "none",
@@ -25442,7 +25466,7 @@
       ".github/CONTRIBUTING.md",
       ".github/PULL_REQUEST_TEMPLATE.md"
     ],
-    "scanned_at": "2026-12-17T21:38:07+00:00"
+    "scanned_at": "2026-12-23T12:45:44+00:00"
   },
   "infinitered/reactotron": {
     "ai": "none",
@@ -29773,7 +29797,7 @@
       ".github/CONTRIBUTING.md",
       ".github/pull_request_template.md"
     ],
-    "scanned_at": "2026-12-18T11:53:24+00:00"
+    "scanned_at": "2026-12-23T12:48:55+00:00"
   },
   "martanne/vis": {
     "ai": "none",
@@ -29781,7 +29805,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-18T11:53:24+00:00"
+    "scanned_at": "2026-12-23T12:48:55+00:00"
   },
   "martinothamar/Mediator": {
     "ai": "none",
@@ -29800,7 +29824,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-18T11:53:24+00:00"
+    "scanned_at": "2026-12-23T12:48:55+00:00"
   },
   "massalabs/massa": {
     "ai": "none",
@@ -29819,7 +29843,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-18T11:53:29+00:00"
+    "scanned_at": "2026-12-23T12:48:55+00:00"
   },
   "mastra-ai/mastra": {
     "ai": "none",
@@ -29832,7 +29856,7 @@
       "CONTRIBUTING.md",
       "docs/CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-18T11:53:29+00:00"
+    "scanned_at": "2026-12-23T12:48:55+00:00"
   },
   "matchish/laravel-scout-elasticsearch": {
     "ai": "none",
@@ -29842,7 +29866,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-10-29T12:13:27+00:00"
+    "scanned_at": "2026-12-23T12:48:55+00:00"
   },
   "material-components/material-components-android": {
     "ai": "none",
@@ -35696,7 +35720,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-18T11:58:32+00:00"
+    "scanned_at": "2026-12-23T12:54:12+00:00"
   },
   "phpList/phplist3": {
     "ai": "none",
@@ -35707,7 +35731,7 @@
       ".github/PULL_REQUEST_TEMPLATE.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-18T11:58:32+00:00"
+    "scanned_at": "2026-12-23T12:54:12+00:00"
   },
   "phparkitect/arkitect": {
     "ai": "none",
@@ -35717,7 +35741,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-18T11:58:32+00:00"
+    "scanned_at": "2026-12-23T12:54:12+00:00"
   },
   "phpipam/phpipam": {
     "ai": "none",
@@ -35727,7 +35751,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-18T11:58:32+00:00"
+    "scanned_at": "2026-12-23T12:54:12+00:00"
   },
   "phpmd/phpmd": {
     "ai": "none",
@@ -35738,7 +35762,15 @@
       ".github/CONTRIBUTING.md",
       ".github/PULL_REQUEST_TEMPLATE.md"
     ],
-    "scanned_at": "2026-12-18T11:58:36+00:00"
+    "scanned_at": "2026-12-23T12:54:12+00:00"
+  },
+  "phpmyadmin/docker": {
+    "ai": "none",
+    "ai_file": null,
+    "cla": false,
+    "dco": false,
+    "files": [],
+    "scanned_at": "2026-12-23T12:54:12+00:00"
   },
   "phpmyadmin/phpmyadmin": {
     "ai": "none",
@@ -36221,7 +36253,7 @@
       ".github/pull_request_template.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-10-29T12:19:13+00:00"
+    "scanned_at": "2026-12-23T12:54:31+00:00"
   },
   "portapack-mayhem/mayhem-firmware": {
     "ai": "none",
@@ -36232,7 +36264,7 @@
       ".github/pull_request_template.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-18T11:58:56+00:00"
+    "scanned_at": "2026-12-23T12:54:31+00:00"
   },
   "postfixadmin/postfixadmin": {
     "ai": "none",
@@ -36240,7 +36272,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-18T11:58:56+00:00"
+    "scanned_at": "2026-12-23T12:54:31+00:00"
   },
   "poteto/hiring-without-whiteboards": {
     "ai": "none",
@@ -36251,7 +36283,7 @@
       ".github/PULL_REQUEST_TEMPLATE.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-18T11:58:56+00:00"
+    "scanned_at": "2026-12-23T12:54:31+00:00"
   },
   "pow-auth/assent": {
     "ai": "none",
@@ -36259,7 +36291,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-18T11:58:56+00:00"
+    "scanned_at": "2026-12-23T12:54:31+00:00"
   },
   "pppscn/SmsForwarder": {
     "ai": "none",
@@ -36267,7 +36299,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-18T11:58:56+00:00"
+    "scanned_at": "2026-12-23T12:54:31+00:00"
   },
   "ppy/osu": {
     "ai": "none",
@@ -40112,7 +40144,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-19T20:51:11+00:00"
+    "scanned_at": "2026-12-23T12:58:04+00:00"
   },
   "simjanos-dev/LinguaCafe": {
     "ai": "none",
@@ -40144,7 +40176,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:52:09+00:00"
+    "scanned_at": "2026-12-23T12:58:04+00:00"
   },
   "simonsmh/notocjk": {
     "ai": "none",
@@ -40152,7 +40184,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-16T01:52:09+00:00"
+    "scanned_at": "2026-12-23T12:58:04+00:00"
   },
   "simonw/datasette": {
     "ai": "none",
@@ -40188,7 +40220,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:52:12+00:00"
+    "scanned_at": "2026-12-23T12:58:04+00:00"
   },
   "simple-acme/simple-acme": {
     "ai": "none",
@@ -40209,7 +40241,7 @@
       ".github/PULL_REQUEST_TEMPLATE.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-18T12:02:53+00:00"
+    "scanned_at": "2026-12-23T12:58:04+00:00"
   },
   "simplesamlphp/simplesamlphp": {
     "ai": "none",
@@ -40219,7 +40251,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-18T12:02:53+00:00"
+    "scanned_at": "2026-12-23T12:58:04+00:00"
   },
   "simukappu/activity_notification": {
     "ai": "none",
@@ -42583,7 +42615,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-17T00:04:31+00:00"
+    "scanned_at": "2026-12-23T12:59:42+00:00"
   },
   "testcontainers/testcontainers-dotnet": {
     "ai": "none",
@@ -42594,7 +42626,7 @@
       ".github/pull_request_template.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-17T00:04:31+00:00"
+    "scanned_at": "2026-12-23T12:59:42+00:00"
   },
   "testcontainers/testcontainers-java": {
     "ai": "none",
@@ -42606,7 +42638,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-17T00:04:31+00:00"
+    "scanned_at": "2026-12-23T12:59:42+00:00"
   },
   "testssl/testssl.sh": {
     "ai": "disclose",
@@ -42617,7 +42649,7 @@
       ".github/pull_request_template.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:54:36+00:00"
+    "scanned_at": "2026-12-23T12:59:42+00:00"
   },
   "textpattern/textpattern": {
     "ai": "none",
@@ -42628,7 +42660,7 @@
       ".github/PULL_REQUEST_TEMPLATE.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:54:36+00:00"
+    "scanned_at": "2026-12-23T12:59:42+00:00"
   },
   "tgnav/tgwiki": {
     "ai": "none",
@@ -42636,7 +42668,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-16T01:54:36+00:00"
+    "scanned_at": "2026-12-23T12:59:42+00:00"
   },
   "thanos-io/thanos": {
     "ai": "restricted",
@@ -43813,7 +43845,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-18T12:05:31+00:00"
+    "scanned_at": "2026-12-23T13:00:33+00:00"
   },
   "typelevel/frameless": {
     "ai": "none",
@@ -43821,7 +43853,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-18T12:05:31+00:00"
+    "scanned_at": "2026-12-23T13:00:33+00:00"
   },
   "typelevel/fs2": {
     "ai": "none",
@@ -43832,7 +43864,7 @@
       ".github/pull_request_template.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-18T12:05:31+00:00"
+    "scanned_at": "2026-12-23T13:00:33+00:00"
   },
   "typelevel/kind-projector": {
     "ai": "none",
@@ -43840,7 +43872,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-16T01:55:15+00:00"
+    "scanned_at": "2026-12-23T13:00:33+00:00"
   },
   "typelevel/scalacheck": {
     "ai": "none",
@@ -43848,7 +43880,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-16T01:55:15+00:00"
+    "scanned_at": "2026-12-23T13:00:33+00:00"
   },
   "typelevel/skunk": {
     "ai": "none",
@@ -43858,7 +43890,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:55:15+00:00"
+    "scanned_at": "2026-12-23T13:00:33+00:00"
   },
   "typelevel/spire": {
     "ai": "none",
@@ -43869,7 +43901,7 @@
       "CONTRIBUTING.md",
       "docs/CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:55:15+00:00"
+    "scanned_at": "2026-12-23T13:00:37+00:00"
   },
   "typeorm/typeorm": {
     "ai": "none",
@@ -43880,7 +43912,7 @@
       ".github/PULL_REQUEST_TEMPLATE.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:55:15+00:00"
+    "scanned_at": "2026-12-23T13:00:37+00:00"
   },
   "typescript-cheatsheets/react": {
     "ai": "none",
@@ -43901,7 +43933,7 @@
       ".github/pull_request_template.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:55:18+00:00"
+    "scanned_at": "2026-12-23T13:00:37+00:00"
   },
   "typesense/typesense": {
     "ai": "none",
@@ -43911,7 +43943,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-16T01:55:18+00:00"
+    "scanned_at": "2026-12-23T13:00:37+00:00"
   },
   "typicode/json-server": {
     "ai": "none",
@@ -43919,7 +43951,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-20T21:06:39+00:00"
+    "scanned_at": "2026-12-23T13:00:37+00:00"
   },
   "typicode/lowdb": {
     "ai": "none",
@@ -43927,7 +43959,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-20T21:06:39+00:00"
+    "scanned_at": "2026-12-23T13:00:37+00:00"
   },
   "typst/typst": {
     "ai": "restricted",
