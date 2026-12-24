@@ -1,8 +1,8 @@
 # Games and graphics issues
 
-**176** open issues (80 labeled for beginners) across **48** projects tagged with topics like `game`, `game-engine`, `gamedev`, `graphics`, `opengl`, `vulkan`.
+**175** open issues (80 labeled for beginners) across **48** projects tagged with topics like `game`, `game-engine`, `gamedev`, `graphics`, `opengl`, `vulkan`.
 
-> Updated automatically on **2026-12-24 13:14 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-24 22:36 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -11,6 +11,7 @@
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
 | [TAA should stop jittering and re-rendering when maximum iteration reached.](https://github.com/f3d-app/f3d/issues/3821) | [f3d-app/f3d](https://github.com/f3d-app/f3d) | 5.2k | 🟢 beginner | 2026-12-24 | 🤖 disclose AI use · [📘 guide](https://github.com/f3d-app/f3d/blob/HEAD/CONTRIBUTING.md) |
+| [Good First Issue: Check behavior of the original game with respect to large toilets.](https://github.com/CorsixTH/CorsixTH/issues/3549) 💬 1 | [CorsixTH/CorsixTH](https://github.com/CorsixTH/CorsixTH) | 4.8k | 🟢 beginner | 2026-12-24 | [📘 guide](https://github.com/CorsixTH/CorsixTH/blob/HEAD/CONTRIBUTING.md) |
 | [BIM_Setup dialogue has different set of licenses than Preferences dialogue](https://github.com/FreeCAD/FreeCAD/issues/22995) 💬 7 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | 36.9k | 🟢 beginner | 2026-12-23 | ⚠️ AI restricted · [📘 guide](https://github.com/FreeCAD/FreeCAD/blob/HEAD/CONTRIBUTING.md) |
 | [Feature request: Implement pixel perfect/fix pixel swimming?](https://github.com/yairm210/Unciv/issues/15624) 💬 4 | [yairm210/Unciv](https://github.com/yairm210/Unciv) | 11.8k | 🟡 help wanted | 2026-12-23 |  |
 | [Error when creating arc concentric with circle: Redundant constraint is not an autoconstraint. No autoconstrai](https://github.com/FreeCAD/FreeCAD/issues/35129) 💬 4 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | 36.9k | 🟢 beginner | 2026-12-22 | ⚠️ AI restricted · [📘 guide](https://github.com/FreeCAD/FreeCAD/blob/HEAD/CONTRIBUTING.md) |
@@ -31,7 +32,6 @@
 | [Latest version requires unsafe-inline due to inline styles](https://github.com/xtermjs/xterm.js/issues/4445) 💬 25 | [xtermjs/xterm.js](https://github.com/xtermjs/xterm.js) | 21.5k | 🟡 help wanted | 2026-12-17 | [📘 guide](https://github.com/xtermjs/xterm.js/blob/HEAD/CONTRIBUTING.md) |
 | [Set exported SVG tag ID to its source layer name](https://github.com/GraphiteEditor/Graphite/issues/2879) 💬 10 | [GraphiteEditor/Graphite](https://github.com/GraphiteEditor/Graphite) | 28.4k | 🟢 beginner | 2026-12-16 | 📄 AI policy |
 | [\[Bug\]: Catchment area gets deselected when expanding a station](https://github.com/OpenTTD/OpenTTD/issues/12654) 💬 8 | [OpenTTD/OpenTTD](https://github.com/OpenTTD/OpenTTD) | 8.6k | 🟢 beginner | 2026-12-16 | ⚠️ AI restricted · [📘 guide](https://github.com/OpenTTD/OpenTTD/blob/HEAD/CONTRIBUTING.md) |
-| [New save name picking based on existing saves works weirdly with selection](https://github.com/Revolutionary-Games/Thrive/issues/7695) | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 3.9k | 🟢 beginner | 2026-12-16 | 📄 AI policy · [📘 guide](https://github.com/Revolutionary-Games/Thrive/blob/HEAD/CONTRIBUTING.md) |
 | [PartDesign: Groove not Performed Correctly on One Side of a Profile (Regression introduced between r38728 and](https://github.com/FreeCAD/FreeCAD/issues/18656) 💬 16 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | 36.9k | 🟡 help wanted | 2026-12-15 | ⚠️ AI restricted · [📘 guide](https://github.com/FreeCAD/FreeCAD/blob/HEAD/CONTRIBUTING.md) |
 | [Isherwood's pigs spawning outside of their building](https://github.com/CleverRaven/Cataclysm-DDA/issues/87730) 💬 2 | [CleverRaven/Cataclysm-DDA](https://github.com/CleverRaven/Cataclysm-DDA) | 13.7k | 🟢 beginner | 2026-12-15 | [📘 guide](https://github.com/CleverRaven/Cataclysm-DDA/blob/HEAD/CONTRIBUTING.md) |
 | [OCC: fillet fails on cut torus](https://github.com/FreeCAD/FreeCAD/issues/5799) 💬 9 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | 36.9k | 🟡 help wanted | 2026-12-14 | ⚠️ AI restricted · [📘 guide](https://github.com/FreeCAD/FreeCAD/blob/HEAD/CONTRIBUTING.md) |
@@ -54,7 +54,6 @@
 | [Fillet can not round a face (Fixed in OCC 8.1.0)](https://github.com/FreeCAD/FreeCAD/issues/5561) 💬 25 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | 36.9k | 🟡 help wanted | 2026-12-05 | ⚠️ AI restricted · [📘 guide](https://github.com/FreeCAD/FreeCAD/blob/HEAD/CONTRIBUTING.md) |
 | [Support DECBKM to remap backspace &lt;-&gt; delete](https://github.com/xtermjs/xterm.js/issues/3041) 💬 8 | [xtermjs/xterm.js](https://github.com/xtermjs/xterm.js) | 21.5k | 🟢 beginner | 2026-12-05 | [📘 guide](https://github.com/xtermjs/xterm.js/blob/HEAD/CONTRIBUTING.md) |
 | [GCode support](https://github.com/f3d-app/f3d/issues/3570) 💬 4 | [f3d-app/f3d](https://github.com/f3d-app/f3d) | 5.2k | 🟡 help wanted | 2026-12-05 | 🤖 disclose AI use · [📘 guide](https://github.com/f3d-app/f3d/blob/HEAD/CONTRIBUTING.md) |
-| [OpenXR: Implement basic interactions](https://github.com/f3d-app/f3d/issues/3583) | [f3d-app/f3d](https://github.com/f3d-app/f3d) | 5.2k | 🟡 help wanted | 2026-12-05 | 🤖 disclose AI use · [📘 guide](https://github.com/f3d-app/f3d/blob/HEAD/CONTRIBUTING.md) |
 | [Tool for image generation using external API](https://github.com/IvanMurzak/Unity-MCP/issues/226) 💬 3 | [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP) | 4.9k | 🟡 help wanted | 2026-12-05 |  |
 | [Console output line highlight](https://github.com/defold/defold/issues/11232) | [defold/defold](https://github.com/defold/defold) | 6.5k | 🟢 beginner | 2026-12-04 | ✍️ CLA · [📘 guide](https://github.com/defold/defold/blob/HEAD/CONTRIBUTING.md) |
 | [Improve UX for configuring external code editor](https://github.com/defold/defold/issues/8016) 💬 7 | [defold/defold](https://github.com/defold/defold) | 6.5k | 🟢 beginner | 2026-12-04 | ✍️ CLA · [📘 guide](https://github.com/defold/defold/blob/HEAD/CONTRIBUTING.md) |
