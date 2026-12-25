@@ -1,8 +1,8 @@
 # Finance and Web3 issues
 
-**44** open issues (17 labeled for beginners) across **12** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `trading`.
+**45** open issues (17 labeled for beginners) across **12** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `trading`.
 
-> Updated automatically on **2026-12-24 22:36 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-25 12:55 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -10,6 +10,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [doc/API: should keygen "seed" / "dhkem-ikm" persist across repeated EVP_PKEY_generate() calls on the same cont](https://github.com/openssl/openssl/issues/34311) 💬 3 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-25 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [providers/legacy.so fails link stage on OpenBSD due to undefined reference to 'memset'](https://github.com/openssl/openssl/issues/32473) 💬 4 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-22 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [Add OpenSSL Store parameter to hint for certificate chain resolution](https://github.com/openssl/openssl/issues/34525) 💬 3 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-21 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [OSSL_FUNC_DIGEST_DIGEST is registered in EVP_MD but never called anywhere in libcrypto](https://github.com/openssl/openssl/issues/34485) 💬 1 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-21 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
