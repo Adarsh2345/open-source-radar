@@ -1,10 +1,10 @@
 # Julia issues
 
-**44** open issues (30 labeled for beginners) across **21** active Julia projects.
+**48** open issues (31 labeled for beginners) across **23** active Julia projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/julia.xml)
 
-> Updated automatically on **2026-12-25 22:34 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-26 12:19 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,10 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Reduce precompile, load time, and TTFX for documented DifferentialEquations workflows](https://github.com/SciML/DifferentialEquations.jl/issues/1188) 💬 2 | [SciML/DifferentialEquations.jl](https://github.com/SciML/DifferentialEquations.jl) | 3.2k | 🟡 help wanted | 2026-12-26 |  |
+| [Documentation build fails in 'docs/src/tutorials/pdesystem.md:174-194'](https://github.com/SciML/NeuralPDE.jl/issues/1318) 💬 1 | [SciML/NeuralPDE.jl](https://github.com/SciML/NeuralPDE.jl) | 1.2k | 🟢 beginner | 2026-12-26 |  |
+| [Interface tests fail on 'JLArrays.JLArray' in 'test/helpers/device_generic.jl'](https://github.com/SciML/NeuralPDE.jl/issues/1317) | [SciML/NeuralPDE.jl](https://github.com/SciML/NeuralPDE.jl) | 1.2k | 🟡 help wanted | 2026-12-26 |  |
+| [Reduce precompile, load time, and TTFX for documented Optimization workflows](https://github.com/SciML/Optimization.jl/issues/1587) 💬 1 | [SciML/Optimization.jl](https://github.com/SciML/Optimization.jl) | 854 | 🟡 help wanted | 2026-12-26 |  |
 | [MTK is not able to simplify this simple DAE of a pH neutralization reactor](https://github.com/SciML/ModelingToolkit.jl/issues/5398) 💬 7 | [SciML/ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) | 1.7k | 🟡 help wanted | 2026-12-25 | [📘 guide](https://github.com/SciML/ModelingToolkit.jl/blob/HEAD/CONTRIBUTING.md) |
 | [remake(deepcopy(prob)) fails for alias-eliminated constant variables (var"N#0"(t) neither unknown nor paramete](https://github.com/SciML/ModelingToolkit.jl/issues/5386) 💬 2 | [SciML/ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) | 1.7k | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/SciML/ModelingToolkit.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Strip zygote frames from mutation error stack trace](https://github.com/FluxML/Zygote.jl/issues/1501) 💬 2 | [FluxML/Zygote.jl](https://github.com/FluxML/Zygote.jl) | 1.6k | 🟡 help wanted | 2026-12-25 |  |

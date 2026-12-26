@@ -1,10 +1,10 @@
 # Lua issues
 
-**27** open issues (18 labeled for beginners) across **10** active Lua projects.
+**29** open issues (21 labeled for beginners) across **9** active Lua projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/lua.xml)
 
-> Updated automatically on **2026-12-25 22:34 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-26 12:19 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,9 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [sysview: 'create_index()' on a system view is not validated (debug assert, broken persistent index)](https://github.com/tarantool/tarantool/issues/14204) | [tarantool/tarantool](https://github.com/tarantool/tarantool) | 3.7k | 🟢 beginner | 2026-12-26 | [📘 guide](https://github.com/tarantool/tarantool/blob/HEAD/CONTRIBUTING.md) |
+| [vinyl: a run index rebuilt under 'force_recovery' loses statement statistics](https://github.com/tarantool/tarantool/issues/14194) | [tarantool/tarantool](https://github.com/tarantool/tarantool) | 3.7k | 🟢 beginner | 2026-12-26 | [📘 guide](https://github.com/tarantool/tarantool/blob/HEAD/CONTRIBUTING.md) |
+| [vinyl: a force-recovery index rebuild double-counts pages after a partial recovery](https://github.com/tarantool/tarantool/issues/14196) | [tarantool/tarantool](https://github.com/tarantool/tarantool) | 3.7k | 🟢 beginner | 2026-12-26 | [📘 guide](https://github.com/tarantool/tarantool/blob/HEAD/CONTRIBUTING.md) |
 | [C stored functions: check that the function .so file exists at create](https://github.com/tarantool/tarantool/issues/909) | [tarantool/tarantool](https://github.com/tarantool/tarantool) | 3.7k | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/tarantool/tarantool/blob/HEAD/CONTRIBUTING.md) |
 | [Non-informative error message for index creation](https://github.com/tarantool/tarantool/issues/5218) | [tarantool/tarantool](https://github.com/tarantool/tarantool) | 3.7k | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/tarantool/tarantool/blob/HEAD/CONTRIBUTING.md) |
 | [box_tuple_format_new() in the public API uses internal struct key_def in its arguments](https://github.com/tarantool/tarantool/issues/5424) 💬 1 | [tarantool/tarantool](https://github.com/tarantool/tarantool) | 3.7k | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/tarantool/tarantool/blob/HEAD/CONTRIBUTING.md) |
@@ -36,6 +39,5 @@
 | [Locations with known existing but non-public feeds](https://github.com/public-transport/transitous/issues/585) 💬 10 | [public-transport/transitous](https://github.com/public-transport/transitous) | 794 | 🟢 beginner | 2026-09-11 | 📄 AI policy |
 | [Query files (and other Lisp dialects) are missing indentation support](https://github.com/nvim-treesitter/nvim-treesitter/issues/2397) 💬 7 | [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) | 14.7k | 🟢 beginner | 2026-08-10 | [📘 guide](https://github.com/nvim-treesitter/nvim-treesitter/blob/HEAD/CONTRIBUTING.md) |
 | [Integrate Swedish realtime feeds](https://github.com/public-transport/transitous/issues/125) 💬 7 | [public-transport/transitous](https://github.com/public-transport/transitous) | 794 | 🟢 beginner | 2026-08-06 | 📄 AI policy |
-| [Standalone build for macos](https://github.com/teal-language/tl/issues/530) 💬 4 | [teal-language/tl](https://github.com/teal-language/tl) | 3k | 🟡 help wanted | 2026-07-08 |  |
-| [Home Manager (nix) config is not supported with the lua version](https://github.com/zjeffer/split-monitor-workspaces/issues/293) 💬 6 | [zjeffer/split-monitor-workspaces](https://github.com/zjeffer/split-monitor-workspaces) | 817 | 🟡 help wanted | 2026-07-06 | 📄 AI policy · [📘 guide](https://github.com/zjeffer/split-monitor-workspaces/blob/HEAD/CONTRIBUTING.md) |
+| [Home Manager (nix) config is not supported with the lua version](https://github.com/zjeffer/split-monitor-workspaces/issues/293) 💬 6 | [zjeffer/split-monitor-workspaces](https://github.com/zjeffer/split-monitor-workspaces) | 818 | 🟡 help wanted | 2026-07-06 | 📄 AI policy · [📘 guide](https://github.com/zjeffer/split-monitor-workspaces/blob/HEAD/CONTRIBUTING.md) |
 | [Add feeds from TUMI Datahub](https://github.com/public-transport/transitous/issues/584) 💬 2 | [public-transport/transitous](https://github.com/public-transport/transitous) | 794 | 🟢 beginner | 2026-07-02 | 📄 AI policy |

@@ -2,7 +2,7 @@
 
 **73** open issues (29 labeled for beginners) across **20** projects tagged with topics like `science`, `scientific-computing`, `bioinformatics`, `physics`, `astronomy`, `chemistry`.
 
-> Updated automatically on **2026-12-25 22:34 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-26 12:19 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -10,7 +10,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [OPTICS Benchmark and improve the performance](https://github.com/scikit-learn/scikit-learn/issues/12442) 💬 10 | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 68.7k | 🟡 help wanted | 2026-12-25 | 🤖 disclose AI use · [📘 guide](https://github.com/scikit-learn/scikit-learn/blob/HEAD/CONTRIBUTING.md) |
+| [OPTICS Benchmark and improve the performance](https://github.com/scikit-learn/scikit-learn/issues/12442) 💬 11 | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 68.7k | 🟡 help wanted | 2026-12-26 | 🤖 disclose AI use · [📘 guide](https://github.com/scikit-learn/scikit-learn/blob/HEAD/CONTRIBUTING.md) |
 | [Different alpha selection strategies in LinearModelCV](https://github.com/scikit-learn/scikit-learn/issues/6630) 💬 12 | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 68.7k | 🟡 help wanted | 2026-12-24 | 🤖 disclose AI use · [📘 guide](https://github.com/scikit-learn/scikit-learn/blob/HEAD/CONTRIBUTING.md) |
 | [Fix JavaScript lint errors](https://github.com/stdlib-js/stdlib/issues/16453) 💬 6 | [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | 6.1k | 🟢 beginner | 2026-12-24 | 🤖 disclose AI use · [📘 guide](https://github.com/stdlib-js/stdlib/blob/HEAD/CONTRIBUTING.md) |
 | [Ability to cache FeatureUnion transformers](https://github.com/scikit-learn/scikit-learn/issues/9008) 💬 15 | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 68.7k | 🟡 help wanted | 2026-12-23 | 🤖 disclose AI use · [📘 guide](https://github.com/scikit-learn/scikit-learn/blob/HEAD/CONTRIBUTING.md) |
