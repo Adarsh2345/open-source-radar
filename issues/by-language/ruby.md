@@ -1,10 +1,10 @@
 # Ruby issues
 
-**63** open issues (40 labeled for beginners) across **24** active Ruby projects.
+**64** open issues (40 labeled for beginners) across **24** active Ruby projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/ruby.xml)
 
-> Updated automatically on **2026-12-26 12:19 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-26 21:30 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -20,6 +20,7 @@
 | [update dart docs to current dart (3.13)](https://github.com/freeCodeCamp/devdocs/issues/2091) 💬 1 | [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs) | 39.8k | 🟡 help wanted | 2026-12-16 | [📘 guide](https://github.com/freeCodeCamp/devdocs/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Upload with tags with tag with a hyphen symbol creates multiple tags](https://github.com/manyfold3d/manyfold/issues/2704) 💬 10 | [manyfold3d/manyfold](https://github.com/manyfold3d/manyfold) | 2.3k | 🟢 beginner | 2026-12-11 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manyfold3d/manyfold/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Allow priority to be globally disabled/ignored](https://github.com/bensheldon/good_job/issues/1065) 💬 3 | [bensheldon/good_job](https://github.com/bensheldon/good_job) | 3k | 🟡 help wanted | 2026-12-10 | [📘 guide](https://github.com/bensheldon/good_job/blob/HEAD/CONTRIBUTING.md) |
+| [Refactor 'TagQuery#parse_query''s metatag matching switch to use a jump table](https://github.com/e621ng/glutamate/issues/1766) 💬 1 | [e621ng/glutamate](https://github.com/e621ng/glutamate) | 617 | 🟡 help wanted | 2026-12-04 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/e621ng/glutamate/blob/HEAD/CONTRIBUTING.md) |
 | [Full translation into Portuguese](https://github.com/manyfold3d/manyfold/issues/2797) 💬 2 | [manyfold3d/manyfold](https://github.com/manyfold3d/manyfold) | 2.3k | 🟡 help wanted | 2026-12-01 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manyfold3d/manyfold/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Deleting the second copy of a private message returns 500 when its notification exists](https://github.com/lobsters/lobsters/issues/2238) | [lobsters/lobsters](https://github.com/lobsters/lobsters) | 4.9k | 🟢 beginner | 2026-11-30 | [📘 guide](https://github.com/lobsters/lobsters/blob/HEAD/CONTRIBUTING.md) |
 | [Add ability to modify PR rather than just add comments](https://github.com/danger/danger/issues/825) 💬 5 | [danger/danger](https://github.com/danger/danger) | 5.7k | 🟡 help wanted | 2026-11-29 |  |

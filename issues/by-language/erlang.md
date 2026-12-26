@@ -1,10 +1,10 @@
 # Erlang issues
 
-**16** open issues (0 labeled for beginners) across **1** active Erlang projects.
+**15** open issues (0 labeled for beginners) across **1** active Erlang projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/erlang.xml)
 
-> Updated automatically on **2026-12-26 12:19 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-26 21:30 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -13,7 +13,6 @@
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
 | [Windows: a port with exit_status can lose a child's output that is still in the pipe when the child exits](https://github.com/erlang/otp/issues/12170) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-11-16 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
-| [erl_child_setup: "failed with error 32 on line 284" when the emulator dies while a port is starting](https://github.com/erlang/otp/issues/12203) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-11-16 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [code:ensure_loaded/1 answers {error,nofile} and application:load/1 "no such file or directory" when the proces](https://github.com/erlang/otp/issues/12215) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-11-16 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [asn1: compiling fails with system_limit when a nested component path exceeds 255 characters](https://github.com/erlang/otp/issues/11935) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-10-26 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [asn1: a decoded unknown CHOICE alternative ({asn1_ExtAlt, Bytes}) cannot be encoded](https://github.com/erlang/otp/issues/11936) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-10-26 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |

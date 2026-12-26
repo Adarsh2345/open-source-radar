@@ -4,7 +4,7 @@
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/swift.xml)
 
-> Updated automatically on **2026-12-26 12:19 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-26 21:30 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Add support for Embedded Swift](https://github.com/swiftlang/swift-testing/issues/977) 💬 12 | [swiftlang/swift-testing](https://github.com/swiftlang/swift-testing) | 2.2k | 🟡 help wanted | 2026-12-26 | [📘 guide](https://github.com/swiftlang/swift-testing/blob/HEAD/CONTRIBUTING.md) |
 | [Support documenting tuple return value elements individually](https://github.com/swiftlang/swift-docc/issues/1171) 💬 13 | [swiftlang/swift-docc](https://github.com/swiftlang/swift-docc) | 1.4k | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/swiftlang/swift-docc/blob/HEAD/CONTRIBUTING.md) |
 | [🚀 功能建议：希望增加批量选择图片OCR功能](https://github.com/tisfeng/Easydict/issues/615) 💬 4 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15.8k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/tisfeng/Easydict/blob/HEAD/CONTRIBUTING.md) |
 | [🚀 Feature Request: Transcriptions for non-Latin script languages](https://github.com/tisfeng/Easydict/issues/458) 💬 7 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15.8k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/tisfeng/Easydict/blob/HEAD/CONTRIBUTING.md) |
@@ -61,10 +62,9 @@
 | [Feature - show sample rate](https://github.com/BLeeEZ/amperfy/issues/657) 💬 2 | [BLeeEZ/amperfy](https://github.com/BLeeEZ/amperfy) | 1.9k | 🟢 beginner | 2026-10-31 |  |
 | [\[SR-7230\] Improve error message for statement that begins with open brace](https://github.com/swiftlang/swift/issues/49778) 💬 2 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70.8k | 🟢 beginner | 2026-10-30 | [📘 guide](https://github.com/swiftlang/swift/blob/HEAD/CONTRIBUTING.md) |
 | [Theme Search: Make theme search more flexible to provide more results](https://github.com/wordpress-mobile/WordPress-iOS/issues/4680) 💬 5 | [wordpress-mobile/WordPress-iOS](https://github.com/wordpress-mobile/WordPress-iOS) | 3.9k | 🟢 beginner | 2026-10-28 | [📘 guide](https://github.com/wordpress-mobile/WordPress-iOS/blob/HEAD/CONTRIBUTING.md) |
-| [Add support for Embedded Swift](https://github.com/swiftlang/swift-testing/issues/977) 💬 12 | [swiftlang/swift-testing](https://github.com/swiftlang/swift-testing) | 2.2k | 🟡 help wanted | 2026-10-26 | [📘 guide](https://github.com/swiftlang/swift-testing/blob/HEAD/CONTRIBUTING.md) |
 | [\[SR-13797\] Segfault in swift::PartialApplyInst::create](https://github.com/swiftlang/swift/issues/56194) 💬 4 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70.8k | 🟢 beginner | 2026-10-23 | [📘 guide](https://github.com/swiftlang/swift/blob/HEAD/CONTRIBUTING.md) |
 | [GM.addElement support](https://github.com/quoid/userscripts/issues/627) 💬 13 | [quoid/userscripts](https://github.com/quoid/userscripts) | 5k | 🟡 help wanted | 2026-10-21 |  |
-| [多开消息bug，Mac来微信消息的时候，我点进去并不会跳转到对应的消息窗口。](https://github.com/fzlzjerry/wechat-antirecall/issues/35) 💬 9 | [fzlzjerry/wechat-antirecall](https://github.com/fzlzjerry/wechat-antirecall) | 505 | 🟡 help wanted | 2026-10-19 |  |
+| [多开消息bug，Mac来微信消息的时候，我点进去并不会跳转到对应的消息窗口。](https://github.com/fzlzjerry/wechat-antirecall/issues/35) 💬 9 | [fzlzjerry/wechat-antirecall](https://github.com/fzlzjerry/wechat-antirecall) | 506 | 🟡 help wanted | 2026-10-19 |  |
 | [Support value validations](https://github.com/apple/swift-configuration/issues/64) 💬 1 | [apple/swift-configuration](https://github.com/apple/swift-configuration) | 830 | 🟢 beginner | 2026-10-16 | [📘 guide](https://github.com/apple/swift-configuration/blob/HEAD/CONTRIBUTING.md) |
 | [CFPrefs provider](https://github.com/apple/swift-configuration/issues/33) | [apple/swift-configuration](https://github.com/apple/swift-configuration) | 830 | 🟢 beginner | 2026-10-16 | [📘 guide](https://github.com/apple/swift-configuration/blob/HEAD/CONTRIBUTING.md) |
 | [All file names to lower case](https://github.com/lab421/forel/issues/60) 💬 1 | [lab421/forel](https://github.com/lab421/forel) | 1.2k | 🟡 help wanted | 2026-10-09 | 🤖 disclose AI use |
@@ -75,7 +75,7 @@
 | [Ship SpeakType on Flathub](https://github.com/karansinghgit/speaktype/issues/163) | [karansinghgit/speaktype](https://github.com/karansinghgit/speaktype) | 613 | 🟡 help wanted | 2026-09-22 | [📘 guide](https://github.com/karansinghgit/speaktype/blob/HEAD/CONTRIBUTING.md) |
 | [FR: Add configurable Finder context menu actions and one-click compression](https://github.com/idawnlight/ShichiZip/issues/63) 💬 2 | [idawnlight/ShichiZip](https://github.com/idawnlight/ShichiZip) | 1k | 🟡 help wanted | 2026-09-20 |  |
 | [Add support for Raycast/Alfred](https://github.com/buresdv/Cork/issues/135) 💬 1 | [buresdv/Cork](https://github.com/buresdv/Cork) | 4.7k | 🟡 help wanted | 2026-09-19 | 📄 AI policy · [📘 guide](https://github.com/buresdv/Cork/blob/HEAD/CONTRIBUTING.md) |
-| [Feature Request: Resize Window with Ctrl + Mouse Scroll](https://github.com/pablopunk/SwiftShift/issues/98) 💬 4 | [pablopunk/SwiftShift](https://github.com/pablopunk/SwiftShift) | 688 | 🟡 help wanted | 2026-09-18 |  |
+| [Feature Request: Resize Window with Ctrl + Mouse Scroll](https://github.com/pablopunk/SwiftShift/issues/98) 💬 4 | [pablopunk/SwiftShift](https://github.com/pablopunk/SwiftShift) | 689 | 🟡 help wanted | 2026-09-18 |  |
 | [bug: かな入力でテンキーの入力がひらがなに化けてしまう](https://github.com/azooKey/azooKey-Desktop/issues/262) 💬 15 | [azooKey/azooKey-Desktop](https://github.com/azooKey/azooKey-Desktop) | 1.1k | 🟢 beginner | 2026-09-16 |  |
 | [Drop ZIG as the default build programme](https://github.com/idawnlight/ShichiZip/issues/52) 💬 1 | [idawnlight/ShichiZip](https://github.com/idawnlight/ShichiZip) | 1k | 🟡 help wanted | 2026-09-16 |  |
 | [Adopt iOS 17 nightstand landscape mode](https://github.com/vinhnx/Clendar/issues/255) 💬 8 | [vinhnx/Clendar](https://github.com/vinhnx/Clendar) | 749 | 🟢 beginner | 2026-09-06 |  |
@@ -90,7 +90,7 @@
 | [\[Bug\] always open with mode failed to open zip file](https://github.com/idawnlight/ShichiZip/issues/50) 💬 3 | [idawnlight/ShichiZip](https://github.com/idawnlight/ShichiZip) | 1k | 🟡 help wanted | 2026-07-28 |  |
 | [Java2Swift: Improve diagnostics when we suppress import due to a missing Java class import](https://github.com/swiftlang/swift-java/issues/112) 💬 2 | [swiftlang/swift-java](https://github.com/swiftlang/swift-java) | 1.3k | 🟢 beginner | 2026-07-27 | [📘 guide](https://github.com/swiftlang/swift-java/blob/HEAD/CONTRIBUTING.md) |
 | [\[SR-12930\] Add protocol extension to "Result where Success == Void" so that we can use .success()](https://github.com/swiftlang/swift/issues/55376) 💬 3 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70.8k | 🟢 beginner | 2026-07-23 | [📘 guide](https://github.com/swiftlang/swift/blob/HEAD/CONTRIBUTING.md) |
-| [SDF 2D / 3D Rendering improvements - call for input / help](https://github.com/Fabric-Project/Fabric/issues/146) | [Fabric-Project/Fabric](https://github.com/Fabric-Project/Fabric) | 617 | 🟡 help wanted | 2026-07-22 |  |
+| [SDF 2D / 3D Rendering improvements - call for input / help](https://github.com/Fabric-Project/Fabric/issues/146) | [Fabric-Project/Fabric](https://github.com/Fabric-Project/Fabric) | 618 | 🟡 help wanted | 2026-07-22 |  |
 | [Remove underbar prefix from _NIOFileSystem](https://github.com/apple/swift-nio/issues/3052) 💬 14 | [apple/swift-nio](https://github.com/apple/swift-nio) | 8.6k | 🟢 beginner | 2026-07-21 | [📘 guide](https://github.com/apple/swift-nio/blob/HEAD/CONTRIBUTING.md) |
 | [Add notifications for when items changes](https://github.com/mergesort/Boutique/issues/24) 💬 1 | [mergesort/Boutique](https://github.com/mergesort/Boutique) | 1.1k | 🟡 help wanted | 2026-07-13 |  |
 | [colors are not the correct ones](https://github.com/sw33tLie/macshot/issues/105) 💬 63 | [sw33tLie/macshot](https://github.com/sw33tLie/macshot) | 4.7k | 🟡 help wanted | 2026-07-10 | [📘 guide](https://github.com/sw33tLie/macshot/blob/HEAD/CONTRIBUTING.md) |
