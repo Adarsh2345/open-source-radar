@@ -1,10 +1,10 @@
 # Swift issues
 
-**85** open issues (32 labeled for beginners) across **48** active Swift projects.
+**85** open issues (31 labeled for beginners) across **48** active Swift projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/swift.xml)
 
-> Updated automatically on **2026-12-27 12:31 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-27 22:05 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,18 +12,18 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Shell integration polls gh pr view every 45s even for branches with no PR, draining the GitHub GraphQL rate li](https://github.com/manaflow-ai/cmux/issues/9843) 💬 4 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-12-27 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
 | [RTR-520 schematic file needed](https://github.com/ob-f/OpenBot/issues/576) | [ob-f/OpenBot](https://github.com/ob-f/OpenBot) | 4k | 🟡 help wanted | 2026-12-27 | [📘 guide](https://github.com/ob-f/OpenBot/blob/HEAD/CONTRIBUTING.md) |
+| ['HTTPClientTransport' fails to build on Windows: '#if !os(Linux)' guards no longer match the 'EventSource' pla](https://github.com/modelcontextprotocol/swift-sdk/issues/261) 💬 1 | [modelcontextprotocol/swift-sdk](https://github.com/modelcontextprotocol/swift-sdk) | 1.7k | 🟡 help wanted | 2026-12-27 | 🤖 disclose AI use · [📘 guide](https://github.com/modelcontextprotocol/swift-sdk/blob/HEAD/CONTRIBUTING.md) |
 | [Add support for Embedded Swift](https://github.com/swiftlang/swift-testing/issues/977) 💬 12 | [swiftlang/swift-testing](https://github.com/swiftlang/swift-testing) | 2.2k | 🟡 help wanted | 2026-12-26 | [📘 guide](https://github.com/swiftlang/swift-testing/blob/HEAD/CONTRIBUTING.md) |
 | [Support documenting tuple return value elements individually](https://github.com/swiftlang/swift-docc/issues/1171) 💬 13 | [swiftlang/swift-docc](https://github.com/swiftlang/swift-docc) | 1.4k | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/swiftlang/swift-docc/blob/HEAD/CONTRIBUTING.md) |
 | [🚀 功能建议：希望增加批量选择图片OCR功能](https://github.com/tisfeng/Easydict/issues/615) 💬 4 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15.8k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/tisfeng/Easydict/blob/HEAD/CONTRIBUTING.md) |
 | [🚀 Feature Request: Transcriptions for non-Latin script languages](https://github.com/tisfeng/Easydict/issues/458) 💬 7 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15.8k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/tisfeng/Easydict/blob/HEAD/CONTRIBUTING.md) |
 | [🚀 功能建议：增加对在线词典的支持（如MDX Server）](https://github.com/tisfeng/Easydict/issues/241) 💬 11 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15.8k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/tisfeng/Easydict/blob/HEAD/CONTRIBUTING.md) |
-| [\[BUG\] Smart Capitalization changes identifier case inside inline code](https://github.com/altic-dev/FluidVoice/issues/1568) 💬 1 | [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice) | 13.8k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/altic-dev/FluidVoice/blob/HEAD/CONTRIBUTING.md) |
 | [Sleep Timer: Sleep after multiple chapters or a specific chapter](https://github.com/TortugaPower/BookPlayer/issues/300) 💬 5 | [TortugaPower/BookPlayer](https://github.com/TortugaPower/BookPlayer) | 2.3k | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/TortugaPower/BookPlayer/blob/HEAD/CONTRIBUTING.md) |
 | [Include Unit Testing examples](https://github.com/swiftlang/swift-embedded-examples/issues/92) 💬 3 | [swiftlang/swift-embedded-examples](https://github.com/swiftlang/swift-embedded-examples) | 1k | 🟡 help wanted | 2026-12-12 |  |
 | [\[Feature\] 为截图 OCR 增加关闭快门提示音的设置](https://github.com/cosZone/MoePeek/issues/135) 💬 1 | [cosZone/MoePeek](https://github.com/cosZone/MoePeek) | 900 | 🟢 beginner | 2026-12-11 |  |
 | [Extension "didn't start" when its manifest declares large content-script files](https://github.com/yetanotherbrowser/yab/issues/192) 💬 3 | [yetanotherbrowser/yab](https://github.com/yetanotherbrowser/yab) | 1k | 🟡 help wanted | 2026-12-10 | [📘 guide](https://github.com/yetanotherbrowser/yab/blob/HEAD/CONTRIBUTING.md) |
-| ['HTTPClientTransport' fails to build on Windows: '#if !os(Linux)' guards no longer match the 'EventSource' pla](https://github.com/modelcontextprotocol/swift-sdk/issues/261) | [modelcontextprotocol/swift-sdk](https://github.com/modelcontextprotocol/swift-sdk) | 1.7k | 🟡 help wanted | 2026-12-09 | 🤖 disclose AI use · [📘 guide](https://github.com/modelcontextprotocol/swift-sdk/blob/HEAD/CONTRIBUTING.md) |
 | [Keen to help? Join as a collaborator!](https://github.com/twostraws/ControlRoom/issues/182) 💬 14 | [twostraws/ControlRoom](https://github.com/twostraws/ControlRoom) | 6.1k | 🟡 help wanted | 2026-12-07 |  |
 | [cmux can freeze for 5-10 seconds after switching back from another app](https://github.com/manaflow-ai/cmux/issues/2691) 💬 3 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-12-06 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
 | [0.64.25 ssh: image drops typed as plain path text instead of bracketed paste in plain ssh workspaces](https://github.com/manaflow-ai/cmux/issues/15464) 💬 3 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-12-02 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
@@ -76,7 +76,7 @@
 | [Ship SpeakType on Flathub](https://github.com/karansinghgit/speaktype/issues/163) | [karansinghgit/speaktype](https://github.com/karansinghgit/speaktype) | 613 | 🟡 help wanted | 2026-09-22 | [📘 guide](https://github.com/karansinghgit/speaktype/blob/HEAD/CONTRIBUTING.md) |
 | [FR: Add configurable Finder context menu actions and one-click compression](https://github.com/idawnlight/ShichiZip/issues/63) 💬 2 | [idawnlight/ShichiZip](https://github.com/idawnlight/ShichiZip) | 1k | 🟡 help wanted | 2026-09-20 |  |
 | [Add support for Raycast/Alfred](https://github.com/buresdv/Cork/issues/135) 💬 1 | [buresdv/Cork](https://github.com/buresdv/Cork) | 4.7k | 🟡 help wanted | 2026-09-19 | 📄 AI policy · [📘 guide](https://github.com/buresdv/Cork/blob/HEAD/CONTRIBUTING.md) |
-| [Feature Request: Resize Window with Ctrl + Mouse Scroll](https://github.com/pablopunk/SwiftShift/issues/98) 💬 4 | [pablopunk/SwiftShift](https://github.com/pablopunk/SwiftShift) | 689 | 🟡 help wanted | 2026-09-18 |  |
+| [Feature Request: Resize Window with Ctrl + Mouse Scroll](https://github.com/pablopunk/SwiftShift/issues/98) 💬 4 | [pablopunk/SwiftShift](https://github.com/pablopunk/SwiftShift) | 690 | 🟡 help wanted | 2026-09-18 |  |
 | [bug: かな入力でテンキーの入力がひらがなに化けてしまう](https://github.com/azooKey/azooKey-Desktop/issues/262) 💬 15 | [azooKey/azooKey-Desktop](https://github.com/azooKey/azooKey-Desktop) | 1.1k | 🟢 beginner | 2026-09-16 |  |
 | [Drop ZIG as the default build programme](https://github.com/idawnlight/ShichiZip/issues/52) 💬 1 | [idawnlight/ShichiZip](https://github.com/idawnlight/ShichiZip) | 1k | 🟡 help wanted | 2026-09-16 |  |
 | [Adopt iOS 17 nightstand landscape mode](https://github.com/vinhnx/Clendar/issues/255) 💬 8 | [vinhnx/Clendar](https://github.com/vinhnx/Clendar) | 749 | 🟢 beginner | 2026-09-06 |  |
