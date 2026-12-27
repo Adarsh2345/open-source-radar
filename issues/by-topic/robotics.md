@@ -1,8 +1,8 @@
 # Robotics issues
 
-**9** open issues (3 labeled for beginners) across **7** projects tagged with topics like `robotics`, `ros`, `ros2`, `drones`, `autonomous-vehicles`, `slam`.
+**10** open issues (3 labeled for beginners) across **8** projects tagged with topics like `robotics`, `ros`, `ros2`, `drones`, `autonomous-vehicles`, `slam`.
 
-> Updated automatically on **2026-12-26 21:30 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-27 12:31 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -10,6 +10,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [RTR-520 schematic file needed](https://github.com/ob-f/OpenBot/issues/576) | [ob-f/OpenBot](https://github.com/ob-f/OpenBot) | 4k | 🟡 help wanted | 2026-12-27 | [📘 guide](https://github.com/ob-f/OpenBot/blob/HEAD/CONTRIBUTING.md) |
 | [switch cutout for back body plate doesn't fit switch](https://github.com/nasa-jpl/open-source-rover/issues/499) 💬 2 | [nasa-jpl/open-source-rover](https://github.com/nasa-jpl/open-source-rover) | 9.9k | 🟡 help wanted | 2026-12-13 | [📘 guide](https://github.com/nasa-jpl/open-source-rover/blob/HEAD/.github/CONTRIBUTING.md) |
 | [\[Feature Request\] independently configurable learning rates for actor and critic](https://github.com/DLR-RM/stable-baselines3/issues/338) 💬 12 | [DLR-RM/stable-baselines3](https://github.com/DLR-RM/stable-baselines3) | 14.2k | 🟡 help wanted | 2026-12-04 | ⚠️ AI restricted · [📘 guide](https://github.com/DLR-RM/stable-baselines3/blob/HEAD/CONTRIBUTING.md) |
 | [JaxToTorchWrapper error with jax 0.4.1](https://github.com/google/brax/issues/274) 💬 1 | [google/brax](https://github.com/google/brax) | 3.3k | 🟢 beginner | 2026-11-30 |  |

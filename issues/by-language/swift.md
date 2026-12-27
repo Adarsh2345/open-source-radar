@@ -1,10 +1,10 @@
 # Swift issues
 
-**84** open issues (32 labeled for beginners) across **47** active Swift projects.
+**85** open issues (32 labeled for beginners) across **48** active Swift projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/swift.xml)
 
-> Updated automatically on **2026-12-26 21:30 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-27 12:31 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [RTR-520 schematic file needed](https://github.com/ob-f/OpenBot/issues/576) | [ob-f/OpenBot](https://github.com/ob-f/OpenBot) | 4k | 🟡 help wanted | 2026-12-27 | [📘 guide](https://github.com/ob-f/OpenBot/blob/HEAD/CONTRIBUTING.md) |
 | [Add support for Embedded Swift](https://github.com/swiftlang/swift-testing/issues/977) 💬 12 | [swiftlang/swift-testing](https://github.com/swiftlang/swift-testing) | 2.2k | 🟡 help wanted | 2026-12-26 | [📘 guide](https://github.com/swiftlang/swift-testing/blob/HEAD/CONTRIBUTING.md) |
 | [Support documenting tuple return value elements individually](https://github.com/swiftlang/swift-docc/issues/1171) 💬 13 | [swiftlang/swift-docc](https://github.com/swiftlang/swift-docc) | 1.4k | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/swiftlang/swift-docc/blob/HEAD/CONTRIBUTING.md) |
 | [🚀 功能建议：希望增加批量选择图片OCR功能](https://github.com/tisfeng/Easydict/issues/615) 💬 4 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15.8k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/tisfeng/Easydict/blob/HEAD/CONTRIBUTING.md) |
@@ -29,10 +30,10 @@
 | [Use augmentsSyntaxTokens parameter instead of reportSyntacticHighlightInSemanticTokens in initialization reque](https://github.com/swiftlang/sourcekit-lsp/issues/2767) 💬 3 | [swiftlang/sourcekit-lsp](https://github.com/swiftlang/sourcekit-lsp) | 3.9k | 🟢 beginner | 2026-12-01 | [📘 guide](https://github.com/swiftlang/sourcekit-lsp/blob/HEAD/CONTRIBUTING.md) |
 | [Codex in cmux never uses the shared background server: Computer Use -c overrides force embedded mode](https://github.com/manaflow-ai/cmux/issues/14853) 💬 3 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-11-30 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
 | [Cloud browser readiness probe ignores its timeout when proxy headers stall](https://github.com/manaflow-ai/cmux/issues/16379) 💬 2 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-11-29 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
-| [Feature request: Log timer sessions](https://github.com/Ebullioscopic/Atoll/issues/295) 💬 1 | [Ebullioscopic/Atoll](https://github.com/Ebullioscopic/Atoll) | 5.5k | 🟡 help wanted | 2026-11-28 | [📘 guide](https://github.com/Ebullioscopic/Atoll/blob/HEAD/CONTRIBUTING.md) |
-| [German Langugage missing](https://github.com/Ebullioscopic/Atoll/issues/126) 💬 2 | [Ebullioscopic/Atoll](https://github.com/Ebullioscopic/Atoll) | 5.5k | 🟡 help wanted | 2026-11-28 | [📘 guide](https://github.com/Ebullioscopic/Atoll/blob/HEAD/CONTRIBUTING.md) |
+| [Feature request: Log timer sessions](https://github.com/Ebullioscopic/Atoll/issues/295) 💬 1 | [Ebullioscopic/Atoll](https://github.com/Ebullioscopic/Atoll) | 5.6k | 🟡 help wanted | 2026-11-28 | [📘 guide](https://github.com/Ebullioscopic/Atoll/blob/HEAD/CONTRIBUTING.md) |
+| [German Langugage missing](https://github.com/Ebullioscopic/Atoll/issues/126) 💬 2 | [Ebullioscopic/Atoll](https://github.com/Ebullioscopic/Atoll) | 5.6k | 🟡 help wanted | 2026-11-28 | [📘 guide](https://github.com/Ebullioscopic/Atoll/blob/HEAD/CONTRIBUTING.md) |
 | [Continuous dictation session (stay on, insert text after each pause)](https://github.com/TypeWhisper/typewhisper-mac/issues/2027) 💬 3 | [TypeWhisper/typewhisper-mac](https://github.com/TypeWhisper/typewhisper-mac) | 2k | 🟡 help wanted | 2026-11-27 | ✍️ CLA · [📘 guide](https://github.com/TypeWhisper/typewhisper-mac/blob/HEAD/CONTRIBUTING.md) |
-| [Would a version for iPadOS be feasible?](https://github.com/foqos-community/foqos/issues/287) 💬 11 | [foqos-community/foqos](https://github.com/foqos-community/foqos) | 998 | 🟡 help wanted | 2026-11-27 | [📘 guide](https://github.com/foqos-community/foqos/blob/HEAD/CONTRIBUTING.md) |
+| [Would a version for iPadOS be feasible?](https://github.com/foqos-community/foqos/issues/287) 💬 11 | [foqos-community/foqos](https://github.com/foqos-community/foqos) | 999 | 🟡 help wanted | 2026-11-27 | [📘 guide](https://github.com/foqos-community/foqos/blob/HEAD/CONTRIBUTING.md) |
 | [\[SR-8797\] Misleading compiler errors](https://github.com/swiftlang/swift/issues/51305) 💬 8 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70.8k | 🟢 beginner | 2026-11-25 | [📘 guide](https://github.com/swiftlang/swift/blob/HEAD/CONTRIBUTING.md) |
 | [Canvas image encoding fails: toBlob() null, toDataURL() empty, uploads rejected as unsupported](https://github.com/yetanotherbrowser/yab/issues/910) 💬 2 | [yetanotherbrowser/yab](https://github.com/yetanotherbrowser/yab) | 1k | 🟡 help wanted | 2026-11-25 | [📘 guide](https://github.com/yetanotherbrowser/yab/blob/HEAD/CONTRIBUTING.md) |
 | [Force-click "Look Up" / dictionary popover not wired up in terminal surface](https://github.com/manaflow-ai/cmux/issues/4344) 💬 3 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-11-24 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
@@ -48,7 +49,7 @@
 | [AEXMLElement.value is empty string when running on Ubuntu](https://github.com/tadija/AEXML/issues/138) 💬 1 | [tadija/AEXML](https://github.com/tadija/AEXML) | 1k | 🟡 help wanted | 2026-11-18 |  |
 | [Cold-launch first window opens in $HOME, ignoring working-directory config (later New Window actions work fine](https://github.com/manaflow-ai/cmux/issues/14962) 💬 4 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-11-15 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
 | [Suggestion: display disk and size attributes with appropriate byte size units](https://github.com/openai/tart/issues/820) 💬 2 | [openai/tart](https://github.com/openai/tart) | 8.5k | 🟢 beginner | 2026-11-13 | [📘 guide](https://github.com/openai/tart/blob/HEAD/CONTRIBUTING.md) |
-| [🐝 Feature request: add a icon for unmaintained apps and/or move them to a seperate list](https://github.com/jaywcjlove/awesome-mac/issues/1584) 💬 4 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 121.8k | 🟡 help wanted | 2026-11-07 | 📄 AI policy · [📘 guide](https://github.com/jaywcjlove/awesome-mac/blob/HEAD/docs/CONTRIBUTING.md) |
+| [🐝 Feature request: add a icon for unmaintained apps and/or move them to a seperate list](https://github.com/jaywcjlove/awesome-mac/issues/1584) 💬 4 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 121.9k | 🟡 help wanted | 2026-11-07 | 📄 AI policy · [📘 guide](https://github.com/jaywcjlove/awesome-mac/blob/HEAD/docs/CONTRIBUTING.md) |
 | [Feature request- how the player will look in the lockscreen](https://github.com/TortugaPower/BookPlayer/issues/864) 💬 7 | [TortugaPower/BookPlayer](https://github.com/TortugaPower/BookPlayer) | 2.3k | 🟢 beginner | 2026-11-06 | [📘 guide](https://github.com/TortugaPower/BookPlayer/blob/HEAD/CONTRIBUTING.md) |
 | [Workspaces and terminals have no creation time: the daemon never records one, so the sidebar cannot show an ag](https://github.com/manaflow-ai/cmux/issues/15855) 💬 2 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-11-04 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
 | [Mobile agent chat: define and extend discovery and transcript fallback coverage beyond Claude/Codex](https://github.com/manaflow-ai/cmux/issues/15663) 💬 4 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-11-04 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
