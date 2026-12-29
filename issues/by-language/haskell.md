@@ -1,10 +1,10 @@
 # Haskell issues
 
-**36** open issues (8 labeled for beginners) across **7** active Haskell projects.
+**35** open issues (7 labeled for beginners) across **6** active Haskell projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/haskell.xml)
 
-> Updated automatically on **2026-12-28 15:03 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 01:43 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,7 +12,6 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [Applying data type with wrong number of abstract refinement params could give better errors](https://github.com/ucsd-progsys/liquidhaskell/issues/297) 💬 1 | [ucsd-progsys/liquidhaskell](https://github.com/ucsd-progsys/liquidhaskell) | 1.4k | 🟢 beginner | 2026-12-28 |  |
 | [Moving BigBorderlessWindow and ModeChange windows between monitors causes rendering and display issues](https://github.com/LambdaHack/LambdaHack/issues/310) 💬 2 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟡 help wanted | 2026-12-27 |  |
 | [Auto-scale fonts in full-screen mode](https://github.com/LambdaHack/LambdaHack/issues/249) 💬 10 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟢 beginner | 2026-12-11 |  |
 | [Emacs mode: support emacs' own highlighting schema](https://github.com/agda/agda/issues/3321) 💬 4 | [agda/agda](https://github.com/agda/agda) | 3k | 🟡 help wanted | 2026-12-10 | [📘 guide](https://github.com/agda/agda/blob/HEAD/CONTRIBUTING.md) |

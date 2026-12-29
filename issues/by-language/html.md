@@ -1,10 +1,10 @@
 # HTML issues
 
-**67** open issues (26 labeled for beginners) across **25** active HTML projects.
+**68** open issues (25 labeled for beginners) across **26** active HTML projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/html.xml)
 
-> Updated automatically on **2026-12-28 15:03 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 01:43 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -35,13 +35,14 @@
 | [Anthropic HTTP agent reports exit 0 after SSE errors or premature EOF](https://github.com/nexu-io/html-video/issues/95) 💬 4 | [nexu-io/html-video](https://github.com/nexu-io/html-video) | 5.1k | 🟡 help wanted | 2026-11-27 | ✍️ CLA · [📘 guide](https://github.com/nexu-io/html-video/blob/HEAD/CONTRIBUTING.md) |
 | [🤖 Code Audit: 26 potential issue(s) found](https://github.com/nexu-io/html-video/issues/57) 💬 7 | [nexu-io/html-video](https://github.com/nexu-io/html-video) | 5.1k | 🟡 help wanted | 2026-11-27 | ✍️ CLA · [📘 guide](https://github.com/nexu-io/html-video/blob/HEAD/CONTRIBUTING.md) |
 | [Trim the input in the search box for “Installed” and “Updates” tab](https://github.com/NuGet/Home/issues/12030) 💬 12 | [NuGet/Home](https://github.com/NuGet/Home) | 1.6k | 🟢 beginner | 2026-11-27 | [📘 guide](https://github.com/NuGet/Home/blob/HEAD/CONTRIBUTING.md) |
+| [Native speaker review wanted: Brazilian Portuguese translations](https://github.com/mohitagw15856/pm-claude-skills/issues/538) | [mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) | 1.7k | 🟡 help wanted | 2026-11-26 | [📘 guide](https://github.com/mohitagw15856/pm-claude-skills/blob/HEAD/CONTRIBUTING.md) |
+| [Native speaker review wanted: Simplified Chinese translations](https://github.com/mohitagw15856/pm-claude-skills/issues/533) | [mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) | 1.7k | 🟡 help wanted | 2026-11-26 | [📘 guide](https://github.com/mohitagw15856/pm-claude-skills/blob/HEAD/CONTRIBUTING.md) |
 | [Add the search term in the result page](https://github.com/openfoodfacts/openfoodfacts-server/issues/5172) 💬 9 | [openfoodfacts/openfoodfacts-server](https://github.com/openfoodfacts/openfoodfacts-server) | 1.2k | 🟢 beginner | 2026-11-25 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/openfoodfacts/openfoodfacts-server/blob/HEAD/CONTRIBUTING.md) |
 | [Confirm new ubuntu-latest GH runner image is fine](https://github.com/mozilla/bedrock/issues/17386) 💬 2 | [mozilla/bedrock](https://github.com/mozilla/bedrock) | 1.3k | 🟡 help wanted | 2026-11-20 | [📘 guide](https://github.com/mozilla/bedrock/blob/HEAD/.github/CONTRIBUTING.md) |
 | [New scraper: 'kanag' (Kansas Attorney General opinions)](https://github.com/freelawproject/juriscraper/issues/2401) 💬 1 | [freelawproject/juriscraper](https://github.com/freelawproject/juriscraper) | 683 | 🟢 beginner | 2026-11-19 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/freelawproject/juriscraper/blob/HEAD/CONTRIBUTING.md) |
 | [document using Contour with an ALB](https://github.com/projectcontour/contour/issues/5939) 💬 2 | [projectcontour/contour](https://github.com/projectcontour/contour) | 4k | 🟡 help wanted | 2026-11-17 | 🔏 DCO · [📘 guide](https://github.com/projectcontour/contour/blob/HEAD/CONTRIBUTING.md) |
 | [\[HELP\] Cannot create Folder on WebDav Server over Reverse Proxy](https://github.com/tobychui/zoraxy/issues/1361) 💬 1 | [tobychui/zoraxy](https://github.com/tobychui/zoraxy) | 5.6k | 🟡 help wanted | 2026-11-10 | [📘 guide](https://github.com/tobychui/zoraxy/blob/HEAD/CONTRIBUTING.md) |
 | [emoji request: vegan symbol (Ⓥ) and vegetarian indicator](https://github.com/hfg-gmuend/openmoji/issues/620) 💬 5 | [hfg-gmuend/openmoji](https://github.com/hfg-gmuend/openmoji) | 4.6k | 🟡 help wanted | 2026-11-05 | [📘 guide](https://github.com/hfg-gmuend/openmoji/blob/HEAD/CONTRIBUTING.md) |
-| [NEW DESIGN - We should try to avoid a blank when JavaScript is disabled](https://github.com/openfoodfacts/openfoodfacts-server/issues/7504) 💬 4 | [openfoodfacts/openfoodfacts-server](https://github.com/openfoodfacts/openfoodfacts-server) | 1.2k | 🟢 beginner | 2026-11-03 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/openfoodfacts/openfoodfacts-server/blob/HEAD/CONTRIBUTING.md) |
 | [delagent confusing status message](https://github.com/fossology/fossology/issues/249) 💬 11 | [fossology/fossology](https://github.com/fossology/fossology) | 1.1k | 🟢 beginner | 2026-10-31 | 🔏 DCO · [📘 guide](https://github.com/fossology/fossology/blob/HEAD/CONTRIBUTING.md) |
 | [Gateway API: implement client cert verification \[experimental\]](https://github.com/projectcontour/contour/issues/6428) 💬 6 | [projectcontour/contour](https://github.com/projectcontour/contour) | 4k | 🟡 help wanted | 2026-10-28 | 🔏 DCO · [📘 guide](https://github.com/projectcontour/contour/blob/HEAD/CONTRIBUTING.md) |
 | [\[ja\] Translate docs/reference/access-authn-authz/certificate-signing-requests.md into Japanese](https://github.com/kubernetes/website/issues/58144) 💬 4 | [kubernetes/website](https://github.com/kubernetes/website) | 5.5k | 🟡 help wanted | 2026-10-27 | [📘 guide](https://github.com/kubernetes/website/blob/HEAD/CONTRIBUTING.md) |

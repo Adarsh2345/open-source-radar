@@ -4,7 +4,7 @@
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/clojure.xml)
 
-> Updated automatically on **2026-12-28 15:03 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 01:43 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,8 +12,8 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [qualified keywords in :keys in mx/defn fails macro schema validator.](https://github.com/metosin/malli/issues/1028) 💬 5 | [metosin/malli](https://github.com/metosin/malli) | 1.8k | 🟡 help wanted | 2026-12-25 | [📘 guide](https://github.com/metosin/malli/blob/HEAD/CONTRIBUTING.md) |
-| [Hide parts of schema in OpenAPI spec](https://github.com/metosin/malli/issues/1309) 💬 2 | [metosin/malli](https://github.com/metosin/malli) | 1.8k | 🟡 help wanted | 2026-12-14 | [📘 guide](https://github.com/metosin/malli/blob/HEAD/CONTRIBUTING.md) |
+| [Hide parts of schema in OpenAPI spec](https://github.com/metosin/malli/issues/1309) 💬 3 | [metosin/malli](https://github.com/metosin/malli) | 1.8k | 🟡 help wanted | 2026-12-28 | [📘 guide](https://github.com/metosin/malli/blob/HEAD/CONTRIBUTING.md) |
+| [qualified keywords in :keys in mx/defn fails macro schema validator.](https://github.com/metosin/malli/issues/1028) 💬 6 | [metosin/malli](https://github.com/metosin/malli) | 1.8k | 🟡 help wanted | 2026-12-28 | [📘 guide](https://github.com/metosin/malli/blob/HEAD/CONTRIBUTING.md) |
 | [Expose Liquibase application DB schema dox from a web server route](https://github.com/metabase/metabase/issues/14387) 💬 4 | [metabase/metabase](https://github.com/metabase/metabase) | 51.2k | 🟢 beginner | 2026-12-06 | ✍️ CLA · [📘 guide](https://github.com/metabase/metabase/blob/HEAD/docs/CONTRIBUTING.md) |
 | [One invalid system-time in a bulk insert means you can't override system-time again](https://github.com/xtdb/xtdb/issues/4603) | [xtdb/xtdb](https://github.com/xtdb/xtdb) | 3.1k | 🟢 beginner | 2026-11-24 | ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/xtdb/xtdb/blob/HEAD/CONTRIBUTING.md) |
 | [Windows storing files in the remote object store with backslashes](https://github.com/xtdb/xtdb/issues/4548) | [xtdb/xtdb](https://github.com/xtdb/xtdb) | 3.1k | 🟢 beginner | 2026-11-24 | ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/xtdb/xtdb/blob/HEAD/CONTRIBUTING.md) |
