@@ -1,10 +1,10 @@
 # CSS issues
 
-**15** open issues (13 labeled for beginners) across **4** active CSS projects.
+**14** open issues (12 labeled for beginners) across **4** active CSS projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/css.xml)
 
-> Updated automatically on **2026-12-29 14:18 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 23:24 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -14,7 +14,6 @@
 | --- | --- | ---: | --- | --- | --- |
 | [\[ICON REQUEST\]: Midjourney](https://github.com/devicons/devicon/issues/1797) | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-26 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |
 | [\[ICON REQUEST\]: snowpack](https://github.com/devicons/devicon/issues/1653) 💬 1 | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |
-| [\[ICON REQUEST\]: appium](https://github.com/devicons/devicon/issues/1687) 💬 1 | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |
 | [\[ICON REQUEST\]: Power Pages](https://github.com/devicons/devicon/issues/1791) 💬 1 | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |
 | [\[ICON REQUEST\]: FastAPI New Icon](https://github.com/devicons/devicon/issues/2130) | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |
 | [\[ICON REQUEST\]: Fork](https://github.com/devicons/devicon/issues/2142) | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |

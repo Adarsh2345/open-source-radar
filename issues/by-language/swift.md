@@ -1,10 +1,10 @@
 # Swift issues
 
-**88** open issues (32 labeled for beginners) across **49** active Swift projects.
+**92** open issues (35 labeled for beginners) across **50** active Swift projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/swift.xml)
 
-> Updated automatically on **2026-12-29 14:18 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 23:24 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,8 +12,12 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [\[tvOS\] Remember sort/filters on the top-level Movies and Shows sections](https://github.com/jellyfin/Swiftfin/issues/2544) | [jellyfin/Swiftfin](https://github.com/jellyfin/Swiftfin) | 4.4k | 🟢 beginner | 2026-12-29 |  |
+| [More labels on poster subtitle](https://github.com/jellyfin/Swiftfin/issues/2542) | [jellyfin/Swiftfin](https://github.com/jellyfin/Swiftfin) | 4.4k | 🟢 beginner | 2026-12-29 |  |
+| [Subtitle of preferred language is displayed even when no subtitle is selected](https://github.com/jellyfin/Swiftfin/issues/2510) 💬 1 | [jellyfin/Swiftfin](https://github.com/jellyfin/Swiftfin) | 4.4k | 🟢 beginner | 2026-12-29 |  |
+| [Support gpt-oss-120b (new architecture, large)](https://github.com/leonickson1/Swiftlet/issues/123) | [leonickson1/Swiftlet](https://github.com/leonickson1/Swiftlet) | 705 | 🟡 help wanted | 2026-12-29 |  |
+| [Support Qwen3.8-Flash-Next (qwen4_exp, 180B)](https://github.com/leonickson1/Swiftlet/issues/122) | [leonickson1/Swiftlet](https://github.com/leonickson1/Swiftlet) | 705 | 🟡 help wanted | 2026-12-29 |  |
 | [swiftlet-server: OpenAI tool calling (tools, tool_calls, tool messages)](https://github.com/leonickson1/Swiftlet/issues/118) | [leonickson1/Swiftlet](https://github.com/leonickson1/Swiftlet) | 705 | 🟡 help wanted | 2026-12-29 |  |
-| [Run swift build and swift test on every pull request (GitHub Actions)](https://github.com/leonickson1/Swiftlet/issues/115) | [leonickson1/Swiftlet](https://github.com/leonickson1/Swiftlet) | 705 | 🟡 help wanted | 2026-12-29 |  |
 | [\[Bug\] EasyDict 2.30.0 首次授予 Chrome 自动化权限时超时，权限开关自动关闭](https://github.com/tisfeng/Easydict/issues/1504) 💬 6 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15.8k | 🟢 beginner | 2026-12-28 | [📘 guide](https://github.com/tisfeng/Easydict/blob/HEAD/CONTRIBUTING.md) |
 | [Continuous dictation session (stay on, insert text after each pause)](https://github.com/TypeWhisper/typewhisper-mac/issues/2027) 💬 4 | [TypeWhisper/typewhisper-mac](https://github.com/TypeWhisper/typewhisper-mac) | 2k | 🟡 help wanted | 2026-12-28 | ✍️ CLA · [📘 guide](https://github.com/TypeWhisper/typewhisper-mac/blob/HEAD/CONTRIBUTING.md) |
 | [Shell integration polls gh pr view every 45s even for branches with no PR, draining the GitHub GraphQL rate li](https://github.com/manaflow-ai/cmux/issues/9843) 💬 4 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-12-27 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
@@ -69,8 +73,8 @@
 | [\[SR-13797\] Segfault in swift::PartialApplyInst::create](https://github.com/swiftlang/swift/issues/56194) 💬 4 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70.8k | 🟢 beginner | 2026-10-23 | [📘 guide](https://github.com/swiftlang/swift/blob/HEAD/CONTRIBUTING.md) |
 | [GM.addElement support](https://github.com/quoid/userscripts/issues/627) 💬 13 | [quoid/userscripts](https://github.com/quoid/userscripts) | 5k | 🟡 help wanted | 2026-10-21 |  |
 | [多开消息bug，Mac来微信消息的时候，我点进去并不会跳转到对应的消息窗口。](https://github.com/fzlzjerry/wechat-antirecall/issues/35) 💬 9 | [fzlzjerry/wechat-antirecall](https://github.com/fzlzjerry/wechat-antirecall) | 506 | 🟡 help wanted | 2026-10-19 |  |
-| [Support value validations](https://github.com/apple/swift-configuration/issues/64) 💬 1 | [apple/swift-configuration](https://github.com/apple/swift-configuration) | 830 | 🟢 beginner | 2026-10-16 | [📘 guide](https://github.com/apple/swift-configuration/blob/HEAD/CONTRIBUTING.md) |
-| [CFPrefs provider](https://github.com/apple/swift-configuration/issues/33) | [apple/swift-configuration](https://github.com/apple/swift-configuration) | 830 | 🟢 beginner | 2026-10-16 | [📘 guide](https://github.com/apple/swift-configuration/blob/HEAD/CONTRIBUTING.md) |
+| [Support value validations](https://github.com/apple/swift-configuration/issues/64) 💬 1 | [apple/swift-configuration](https://github.com/apple/swift-configuration) | 831 | 🟢 beginner | 2026-10-16 | [📘 guide](https://github.com/apple/swift-configuration/blob/HEAD/CONTRIBUTING.md) |
+| [CFPrefs provider](https://github.com/apple/swift-configuration/issues/33) | [apple/swift-configuration](https://github.com/apple/swift-configuration) | 831 | 🟢 beginner | 2026-10-16 | [📘 guide](https://github.com/apple/swift-configuration/blob/HEAD/CONTRIBUTING.md) |
 | [Option to display snow_depth in centimeters instead of meters](https://github.com/open-meteo/open-meteo/issues/1636) 💬 1 | [open-meteo/open-meteo](https://github.com/open-meteo/open-meteo) | 6.9k | 🟢 beginner | 2026-10-14 |  |
 | [All file names to lower case](https://github.com/lab421/forel/issues/60) 💬 1 | [lab421/forel](https://github.com/lab421/forel) | 1.2k | 🟡 help wanted | 2026-10-09 | 🤖 disclose AI use |
 | [Pointer speed has no effect on trackpad on M2 and later Macs](https://github.com/linearmouse/linearmouse/issues/270) 💬 15 | [linearmouse/linearmouse](https://github.com/linearmouse/linearmouse) | 7.4k | 🟡 help wanted | 2026-10-03 | [📘 guide](https://github.com/linearmouse/linearmouse/blob/HEAD/CONTRIBUTING.md) |

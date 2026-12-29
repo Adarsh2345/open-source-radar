@@ -1,8 +1,8 @@
 # Documentation and education issues
 
-**64** open issues (25 labeled for beginners) across **24** projects tagged with topics like `documentation`, `education`, `learning`, `tutorial`, `awesome`, `awesome-list`.
+**63** open issues (24 labeled for beginners) across **24** projects tagged with topics like `documentation`, `education`, `learning`, `tutorial`, `awesome`, `awesome-list`.
 
-> Updated automatically on **2026-12-29 14:18 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 23:24 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -10,7 +10,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [textAscent() and textDescent() broken if textSize &gt; 200](https://github.com/processing/p5.js/issues/8771) 💬 17 | [processing/p5.js](https://github.com/processing/p5.js) | 24.7k | 🟡 help wanted | 2026-12-29 | ⚠️ AI restricted · [📘 guide](https://github.com/processing/p5.js/blob/HEAD/CONTRIBUTING.md) |
+| [textAscent() and textDescent() broken if textSize &gt; 200](https://github.com/processing/p5.js/issues/8771) 💬 18 | [processing/p5.js](https://github.com/processing/p5.js) | 24.7k | 🟡 help wanted | 2026-12-29 | ⚠️ AI restricted · [📘 guide](https://github.com/processing/p5.js/blob/HEAD/CONTRIBUTING.md) |
 | [\[p5.js 2.0 Bug Report\]: IO loadTable test failed](https://github.com/processing/p5.js/issues/7854) 💬 9 | [processing/p5.js](https://github.com/processing/p5.js) | 24.7k | 🟡 help wanted | 2026-12-27 | ⚠️ AI restricted · [📘 guide](https://github.com/processing/p5.js/blob/HEAD/CONTRIBUTING.md) |
 | [RTR-520 schematic file needed](https://github.com/ob-f/OpenBot/issues/576) | [ob-f/OpenBot](https://github.com/ob-f/OpenBot) | 4k | 🟡 help wanted | 2026-12-27 | [📘 guide](https://github.com/ob-f/OpenBot/blob/HEAD/CONTRIBUTING.md) |
 | [Gollum docs not hosted by Gollum](https://github.com/gollum/gollum/issues/1599) 💬 21 | [gollum/gollum](https://github.com/gollum/gollum) | 14.4k | 🟡 help wanted | 2026-12-26 | [📘 guide](https://github.com/gollum/gollum/blob/HEAD/CONTRIBUTING.md) |
@@ -21,7 +21,6 @@
 | [\[Enhancement\] AppImage and AM inclusion](https://github.com/iamgio/quarkdown/issues/760) 💬 3 | [iamgio/quarkdown](https://github.com/iamgio/quarkdown) | 16.5k | 🟢 beginner | 2026-12-18 | [📘 guide](https://github.com/iamgio/quarkdown/blob/HEAD/CONTRIBUTING.md) |
 | [update dart docs to current dart (3.13)](https://github.com/freeCodeCamp/devdocs/issues/2091) 💬 1 | [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs) | 39.8k | 🟡 help wanted | 2026-12-16 | [📘 guide](https://github.com/freeCodeCamp/devdocs/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Scrolling Issue in Grader View](https://github.com/Submitty/Submitty/issues/13232) 💬 4 | [Submitty/Submitty](https://github.com/Submitty/Submitty) | 827 | 🟢 beginner | 2026-12-16 | [📘 guide](https://github.com/Submitty/Submitty/blob/HEAD/CONTRIBUTING.md) |
-| [\[Feature:InstructorUI\] Improve error / success feedback on course creation](https://github.com/Submitty/Submitty/issues/13178) 💬 4 | [Submitty/Submitty](https://github.com/Submitty/Submitty) | 827 | 🟢 beginner | 2026-12-16 | [📘 guide](https://github.com/Submitty/Submitty/blob/HEAD/CONTRIBUTING.md) |
 | [Add link to grade inquiry notification&email](https://github.com/Submitty/Submitty/issues/13490) 💬 4 | [Submitty/Submitty](https://github.com/Submitty/Submitty) | 827 | 🟢 beginner | 2026-12-16 | [📘 guide](https://github.com/Submitty/Submitty/blob/HEAD/CONTRIBUTING.md) |
 | [Add Gradients for Fill and Strokes](https://github.com/processing/p5.js/issues/7313) 💬 10 | [processing/p5.js](https://github.com/processing/p5.js) | 24.7k | 🟡 help wanted | 2026-12-13 | ⚠️ AI restricted · [📘 guide](https://github.com/processing/p5.js/blob/HEAD/CONTRIBUTING.md) |
 | [\[FR\] press Enter anywhere in the grid view to add a new row / shift + enter a new line](https://github.com/AppFlowy-IO/AppFlowy/issues/3074) 💬 3 | [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 81.1k | 🟡 help wanted | 2026-12-08 |  |

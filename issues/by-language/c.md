@@ -1,10 +1,10 @@
 # C issues
 
-**162** open issues (29 labeled for beginners) across **51** active C projects.
+**167** open issues (29 labeled for beginners) across **52** active C projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/c.xml)
 
-> Updated automatically on **2026-12-29 14:18 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 23:24 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,8 +12,13 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [PKCS#7 and CMS key transport fail for SM2 and other non-RSA provider keys](https://github.com/openssl/openssl/issues/34753) 💬 1 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-29 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
+| [openssl ts -reply ignores signer_digest of the configuration (always SHA-256)](https://github.com/openssl/openssl/issues/34751) 💬 1 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-29 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
+| [PKCS#7 signing does not work with provider keys that sign a digest (works with CMS)](https://github.com/openssl/openssl/issues/34750) 💬 1 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-29 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [Fuzz testing for s_client advanced command mode](https://github.com/openssl/openssl/issues/20676) 💬 4 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-29 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [Cleanup in EVP_SKEY from PKCS#12 files processing](https://github.com/openssl/openssl/issues/33041) 💬 4 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-29 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
+| [\[BUG\] Pokémon Typing Adventure support](https://github.com/d0k3/GodMode9/issues/975) 💬 1 | [d0k3/GodMode9](https://github.com/d0k3/GodMode9) | 2.7k | 🟡 help wanted | 2026-12-29 |  |
+| [\[FEATURE REQUEST\] Support SD Cards in place of the eMMC](https://github.com/d0k3/GodMode9/issues/989) 💬 2 | [d0k3/GodMode9](https://github.com/d0k3/GodMode9) | 2.7k | 🟡 help wanted | 2026-12-29 |  |
 | [OpenSSL 4.1.1 fails all QUIC tests on Solaris 11.4 SPARC sun4v](https://github.com/openssl/openssl/issues/34635) 💬 2 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-28 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [Stale 'qrx' sentinel comment in 'ossl_quic_port_create_incoming()' in /ssl/quic/quic_port.c](https://github.com/openssl/openssl/issues/34682) 💬 2 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-28 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [\[bsp\]\[qemu-vexpress-a9\] Win10 环境下 uart1 接收数据导致系统崩溃](https://github.com/RT-Thread/rt-thread/issues/6000) 💬 2 | [RT-Thread/rt-thread](https://github.com/RT-Thread/rt-thread) | 12.4k | 🟢 beginner | 2026-12-28 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/RT-Thread/rt-thread/blob/HEAD/.github/CONTRIBUTING.md) |
@@ -158,7 +163,7 @@
 | [extreme edge-case where palera1n fails to bootstrap, requiring --force-revert to succeed](https://github.com/palera1n/palera1n/issues/665) 💬 8 | [palera1n/palera1n](https://github.com/palera1n/palera1n) | 6.8k | 🟡 help wanted | 2026-08-07 |  |
 | [Intel C++ Compiler Support](https://github.com/premake/premake-core/issues/227) 💬 2 | [premake/premake-core](https://github.com/premake/premake-core) | 3.7k | 🟡 help wanted | 2026-08-06 | [📘 guide](https://github.com/premake/premake-core/blob/HEAD/CONTRIBUTING.md) |
 | [在Dbeaver中，不能下载、使用最新驱动](https://github.com/taosdata/TDengine/issues/35396) 💬 2 | [taosdata/TDengine](https://github.com/taosdata/TDengine) | 25.2k | 🟡 help wanted | 2026-08-04 |  |
-| [Is there like a native C Library?](https://github.com/containers/bubblewrap/issues/626) 💬 5 | [containers/bubblewrap](https://github.com/containers/bubblewrap) | 10.1k | 🟡 help wanted | 2026-07-30 |  |
+| [Is there like a native C Library?](https://github.com/containers/bubblewrap/issues/626) 💬 5 | [containers/bubblewrap](https://github.com/containers/bubblewrap) | 10.2k | 🟡 help wanted | 2026-07-30 |  |
 | [\[RFC\] Lack of support for types none, exn and noexn.](https://github.com/wasm-micro-runtime/wasm-micro-runtime/issues/4814) | [wasm-micro-runtime/wasm-micro-runtime](https://github.com/wasm-micro-runtime/wasm-micro-runtime) | 6.3k | 🟡 help wanted | 2026-07-30 | [📘 guide](https://github.com/wasm-micro-runtime/wasm-micro-runtime/blob/HEAD/CONTRIBUTING.md) |
 | [RFC: Use the target_features section to verify compatibility](https://github.com/wasm-micro-runtime/wasm-micro-runtime/issues/4569) 💬 2 | [wasm-micro-runtime/wasm-micro-runtime](https://github.com/wasm-micro-runtime/wasm-micro-runtime) | 6.3k | 🟡 help wanted | 2026-07-30 | [📘 guide](https://github.com/wasm-micro-runtime/wasm-micro-runtime/blob/HEAD/CONTRIBUTING.md) |
 | [Hope to support wolfSSL encryption](https://github.com/microsoft/msquic/issues/6175) 💬 1 | [microsoft/msquic](https://github.com/microsoft/msquic) | 4.8k | 🟡 help wanted | 2026-07-28 | ✍️ CLA · [📘 guide](https://github.com/microsoft/msquic/blob/HEAD/.github/CONTRIBUTING.md) |
