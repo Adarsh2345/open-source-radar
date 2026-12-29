@@ -1,10 +1,10 @@
 # C issues
 
-**163** open issues (29 labeled for beginners) across **51** active C projects.
+**162** open issues (29 labeled for beginners) across **51** active C projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/c.xml)
 
-> Updated automatically on **2026-12-29 01:43 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 14:18 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,17 +12,16 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [RSA key generation should reject moduli larger than OPENSSL_RSA_MAX_MODULUS_BITS](https://github.com/openssl/openssl/issues/33847) 💬 3 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-29 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
+| [Fuzz testing for s_client advanced command mode](https://github.com/openssl/openssl/issues/20676) 💬 4 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-29 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
+| [Cleanup in EVP_SKEY from PKCS#12 files processing](https://github.com/openssl/openssl/issues/33041) 💬 4 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-29 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [OpenSSL 4.1.1 fails all QUIC tests on Solaris 11.4 SPARC sun4v](https://github.com/openssl/openssl/issues/34635) 💬 2 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-28 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [Stale 'qrx' sentinel comment in 'ossl_quic_port_create_incoming()' in /ssl/quic/quic_port.c](https://github.com/openssl/openssl/issues/34682) 💬 2 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-28 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
-| [ECH server continues the handshake after sending a fatal alert for a malformed inner ClientHello](https://github.com/openssl/openssl/issues/34588) 💬 2 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-28 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [\[bsp\]\[qemu-vexpress-a9\] Win10 环境下 uart1 接收数据导致系统崩溃](https://github.com/RT-Thread/rt-thread/issues/6000) 💬 2 | [RT-Thread/rt-thread](https://github.com/RT-Thread/rt-thread) | 12.4k | 🟢 beginner | 2026-12-28 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/RT-Thread/rt-thread/blob/HEAD/.github/CONTRIBUTING.md) |
 | [\[low-pri\] cmake project generation steps show warnings or non-critical errors](https://github.com/microsoft/ebpf-for-windows/issues/2944) 💬 1 | [microsoft/ebpf-for-windows](https://github.com/microsoft/ebpf-for-windows) | 3.6k | 🟢 beginner | 2026-12-28 | ✍️ CLA · [📘 guide](https://github.com/microsoft/ebpf-for-windows/blob/HEAD/CONTRIBUTING.md) |
 | [perlasm files should enable use strict](https://github.com/openssl/openssl/issues/11264) 💬 7 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-27 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [crypto/async: async_fibre_free() leaks kernel CET shadow-stack VMAs on thread exit / ASYNC_cleanup_thread(), c](https://github.com/openssl/openssl/issues/34688) 💬 1 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-27 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | ['PKCS7_verify' and 'TS_RESP_verify_response' accept duplicate and multi-valued signed attributes, and 'OCSP_ch](https://github.com/openssl/openssl/issues/34689) 💬 1 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-27 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [aarch64: ChaCha20 SVE and SM4 XTS code use the platform register x18](https://github.com/openssl/openssl/issues/34663) 💬 2 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-27 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
-| [include/openssl/macros.h lines 71–74 has bad #pragma stuff](https://github.com/openssl/openssl/issues/34633) 💬 1 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-27 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [Example H3 data sets](https://github.com/uber/h3/issues/841) 💬 4 | [uber/h3](https://github.com/uber/h3) | 6.8k | 🟡 help wanted | 2026-12-27 | ✍️ CLA · [📘 guide](https://github.com/uber/h3/blob/HEAD/CONTRIBUTING.md) |
 | [Support for Android](https://github.com/microsoft/msquic/issues/4041) 💬 16 | [microsoft/msquic](https://github.com/microsoft/msquic) | 4.8k | 🟡 help wanted | 2026-12-27 | ✍️ CLA · [📘 guide](https://github.com/microsoft/msquic/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Razer Kraken V4 Pro (1532:0568): protocol documented, working reference tool, looking for guidance on driver l](https://github.com/openrazer/openrazer/issues/2965) 💬 3 | [openrazer/openrazer](https://github.com/openrazer/openrazer) | 4.6k | 🟡 help wanted | 2026-12-26 |  |

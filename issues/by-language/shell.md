@@ -1,10 +1,10 @@
 # Shell issues
 
-**95** open issues (50 labeled for beginners) across **44** active Shell projects.
+**94** open issues (50 labeled for beginners) across **43** active Shell projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/shell.xml)
 
-> Updated automatically on **2026-12-29 01:43 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 14:18 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [\[BUG\] Deleting backups causes lots of errors if s3 path cleanup is slow](https://github.com/longhorn/longhorn/issues/13646) 💬 6 | [longhorn/longhorn](https://github.com/longhorn/longhorn) | 8.1k | 🟢 beginner | 2026-12-29 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/longhorn/longhorn/blob/HEAD/CONTRIBUTING.md) |
 | [App Request: dfdu](https://github.com/wimpysworld/deb-get/issues/2319) | [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get) | 1.8k | 🟢 beginner | 2026-12-28 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/wimpysworld/deb-get/blob/HEAD/CONTRIBUTING.md) |
 | [Change to Gauntlet for launcher](https://github.com/ublue-os/bluefin/issues/2816) 💬 5 | [ublue-os/bluefin](https://github.com/ublue-os/bluefin) | 2.7k | 🟡 help wanted | 2026-12-27 | 🤖 disclose AI use · [📘 guide](https://github.com/ublue-os/bluefin/blob/HEAD/CONTRIBUTING.md) |
 | [default wallpaper's season only work for users from the northen hemisphere](https://github.com/ublue-os/bluefin/issues/1594) 💬 13 | [ublue-os/bluefin](https://github.com/ublue-os/bluefin) | 2.7k | 🟡 help wanted | 2026-12-27 | 🤖 disclose AI use · [📘 guide](https://github.com/ublue-os/bluefin/blob/HEAD/CONTRIBUTING.md) |
@@ -53,7 +54,6 @@
 | [Automation for promoting changes from main to stable](https://github.com/ublue-os/aurora/issues/3390) | [ublue-os/aurora](https://github.com/ublue-os/aurora) | 871 | 🟡 help wanted | 2026-12-04 | [📘 guide](https://github.com/ublue-os/aurora/blob/HEAD/CONTRIBUTING.md) |
 | [Leaks user passwords via parameter expansion of variables in command arguments and command substitution](https://github.com/Macjutsu/super/issues/301) 💬 5 | [Macjutsu/super](https://github.com/Macjutsu/super) | 922 | 🟡 help wanted | 2026-12-01 |  |
 | [Support for devuan Linux](https://github.com/mkasberg/ghostty-ubuntu/issues/254) | [mkasberg/ghostty-ubuntu](https://github.com/mkasberg/ghostty-ubuntu) | 1.3k | 🟢 beginner | 2026-11-30 |  |
-| [\[BUG\] Deleting backups causes lots of errors if s3 path cleanup is slow](https://github.com/longhorn/longhorn/issues/13646) 💬 5 | [longhorn/longhorn](https://github.com/longhorn/longhorn) | 8.1k | 🟢 beginner | 2026-11-24 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/longhorn/longhorn/blob/HEAD/CONTRIBUTING.md) |
 | [Missing icon: IDA](https://github.com/SylEleuth/gruvbox-plus-icon-pack/issues/650) | [SylEleuth/gruvbox-plus-icon-pack](https://github.com/SylEleuth/gruvbox-plus-icon-pack) | 856 | 🟡 help wanted | 2026-11-20 |  |
 | [Missing icon: mywhoosh](https://github.com/SylEleuth/gruvbox-plus-icon-pack/issues/635) 💬 1 | [SylEleuth/gruvbox-plus-icon-pack](https://github.com/SylEleuth/gruvbox-plus-icon-pack) | 856 | 🟡 help wanted | 2026-11-18 |  |
 | [Missing icon: longshot](https://github.com/SylEleuth/gruvbox-plus-icon-pack/issues/647) | [SylEleuth/gruvbox-plus-icon-pack](https://github.com/SylEleuth/gruvbox-plus-icon-pack) | 856 | 🟡 help wanted | 2026-11-18 |  |
@@ -72,7 +72,6 @@
 | [Spreadsheets: Insert row below](https://github.com/Euro-Office/DocumentServer/issues/225) 💬 4 | [Euro-Office/DocumentServer](https://github.com/Euro-Office/DocumentServer) | 1.9k | 🟢 beginner | 2026-10-26 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/Euro-Office/DocumentServer/blob/HEAD/CONTRIBUTING.md) |
 | [Renegade X Using HTTPS](https://github.com/uklans/cache-domains/issues/232) 💬 12 | [uklans/cache-domains](https://github.com/uklans/cache-domains) | 705 | 🟡 help wanted | 2026-10-25 |  |
 | [\[Swift\] Initial support](https://github.com/sublimehq/Packages/issues/3918) 💬 8 | [sublimehq/Packages](https://github.com/sublimehq/Packages) | 3k | 🟡 help wanted | 2026-10-23 |  |
-| [Release dependency management improvements umbrella](https://github.com/kubernetes/sig-release/issues/601) 💬 26 | [kubernetes/sig-release](https://github.com/kubernetes/sig-release) | 644 | 🟡 help wanted | 2026-10-22 | ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/kubernetes/sig-release/blob/HEAD/CONTRIBUTING.md) |
 | [Re-measure the native-Windows headless hang (#6) on agy 1.4.x](https://github.com/yuting0624/antigravity-for-claude-code/issues/88) 💬 1 | [yuting0624/antigravity-for-claude-code](https://github.com/yuting0624/antigravity-for-claude-code) | 611 | 🟢 beginner | 2026-10-19 | [📘 guide](https://github.com/yuting0624/antigravity-for-claude-code/blob/HEAD/CONTRIBUTING.md) |
 | [\[FEATURE\] Expose metrics of data plane's underlying components including share manager/nfs ganesha and spdk da](https://github.com/longhorn/longhorn/issues/12046) | [longhorn/longhorn](https://github.com/longhorn/longhorn) | 8.1k | 🟡 help wanted | 2026-10-14 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/longhorn/longhorn/blob/HEAD/CONTRIBUTING.md) |
 | [Video Thumbnails Failing to Generate on NextCloud Snap](https://github.com/nextcloud-snap/nextcloud-snap/issues/1327) 💬 61 | [nextcloud-snap/nextcloud-snap](https://github.com/nextcloud-snap/nextcloud-snap) | 1.8k | 🟡 help wanted | 2026-10-08 | [📘 guide](https://github.com/nextcloud-snap/nextcloud-snap/blob/HEAD/CONTRIBUTING.md) |

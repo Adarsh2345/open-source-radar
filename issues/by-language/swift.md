@@ -1,10 +1,10 @@
 # Swift issues
 
-**89** open issues (33 labeled for beginners) across **49** active Swift projects.
+**88** open issues (32 labeled for beginners) across **49** active Swift projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/swift.xml)
 
-> Updated automatically on **2026-12-29 01:43 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 14:18 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,8 +12,8 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [swiftlet-server: OpenAI tool calling (tools, tool_calls, tool messages)](https://github.com/leonickson1/Swiftlet/issues/118) | [leonickson1/Swiftlet](https://github.com/leonickson1/Swiftlet) | 702 | 🟡 help wanted | 2026-12-29 |  |
-| [Run swift build and swift test on every pull request (GitHub Actions)](https://github.com/leonickson1/Swiftlet/issues/115) | [leonickson1/Swiftlet](https://github.com/leonickson1/Swiftlet) | 702 | 🟡 help wanted | 2026-12-29 |  |
+| [swiftlet-server: OpenAI tool calling (tools, tool_calls, tool messages)](https://github.com/leonickson1/Swiftlet/issues/118) | [leonickson1/Swiftlet](https://github.com/leonickson1/Swiftlet) | 705 | 🟡 help wanted | 2026-12-29 |  |
+| [Run swift build and swift test on every pull request (GitHub Actions)](https://github.com/leonickson1/Swiftlet/issues/115) | [leonickson1/Swiftlet](https://github.com/leonickson1/Swiftlet) | 705 | 🟡 help wanted | 2026-12-29 |  |
 | [\[Bug\] EasyDict 2.30.0 首次授予 Chrome 自动化权限时超时，权限开关自动关闭](https://github.com/tisfeng/Easydict/issues/1504) 💬 6 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15.8k | 🟢 beginner | 2026-12-28 | [📘 guide](https://github.com/tisfeng/Easydict/blob/HEAD/CONTRIBUTING.md) |
 | [Continuous dictation session (stay on, insert text after each pause)](https://github.com/TypeWhisper/typewhisper-mac/issues/2027) 💬 4 | [TypeWhisper/typewhisper-mac](https://github.com/TypeWhisper/typewhisper-mac) | 2k | 🟡 help wanted | 2026-12-28 | ✍️ CLA · [📘 guide](https://github.com/TypeWhisper/typewhisper-mac/blob/HEAD/CONTRIBUTING.md) |
 | [Shell integration polls gh pr view every 45s even for branches with no PR, draining the GitHub GraphQL rate li](https://github.com/manaflow-ai/cmux/issues/9843) 💬 4 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-12-27 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
@@ -26,7 +26,7 @@
 | [🚀 功能建议：增加对在线词典的支持（如MDX Server）](https://github.com/tisfeng/Easydict/issues/241) 💬 11 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15.8k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/tisfeng/Easydict/blob/HEAD/CONTRIBUTING.md) |
 | [Sleep Timer: Sleep after multiple chapters or a specific chapter](https://github.com/TortugaPower/BookPlayer/issues/300) 💬 5 | [TortugaPower/BookPlayer](https://github.com/TortugaPower/BookPlayer) | 2.3k | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/TortugaPower/BookPlayer/blob/HEAD/CONTRIBUTING.md) |
 | [Include Unit Testing examples](https://github.com/swiftlang/swift-embedded-examples/issues/92) 💬 3 | [swiftlang/swift-embedded-examples](https://github.com/swiftlang/swift-embedded-examples) | 1k | 🟡 help wanted | 2026-12-12 |  |
-| [\[Feature\] 为截图 OCR 增加关闭快门提示音的设置](https://github.com/cosZone/MoePeek/issues/135) 💬 1 | [cosZone/MoePeek](https://github.com/cosZone/MoePeek) | 901 | 🟢 beginner | 2026-12-11 |  |
+| [\[Feature\] 为截图 OCR 增加关闭快门提示音的设置](https://github.com/cosZone/MoePeek/issues/135) 💬 1 | [cosZone/MoePeek](https://github.com/cosZone/MoePeek) | 902 | 🟢 beginner | 2026-12-11 |  |
 | [Extension "didn't start" when its manifest declares large content-script files](https://github.com/yetanotherbrowser/yab/issues/192) 💬 3 | [yetanotherbrowser/yab](https://github.com/yetanotherbrowser/yab) | 1k | 🟡 help wanted | 2026-12-10 | [📘 guide](https://github.com/yetanotherbrowser/yab/blob/HEAD/CONTRIBUTING.md) |
 | [Keen to help? Join as a collaborator!](https://github.com/twostraws/ControlRoom/issues/182) 💬 14 | [twostraws/ControlRoom](https://github.com/twostraws/ControlRoom) | 6.1k | 🟡 help wanted | 2026-12-07 |  |
 | [cmux can freeze for 5-10 seconds after switching back from another app](https://github.com/manaflow-ai/cmux/issues/2691) 💬 3 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-12-06 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
@@ -68,7 +68,7 @@
 | [Theme Search: Make theme search more flexible to provide more results](https://github.com/wordpress-mobile/WordPress-iOS/issues/4680) 💬 5 | [wordpress-mobile/WordPress-iOS](https://github.com/wordpress-mobile/WordPress-iOS) | 3.9k | 🟢 beginner | 2026-10-28 | [📘 guide](https://github.com/wordpress-mobile/WordPress-iOS/blob/HEAD/CONTRIBUTING.md) |
 | [\[SR-13797\] Segfault in swift::PartialApplyInst::create](https://github.com/swiftlang/swift/issues/56194) 💬 4 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70.8k | 🟢 beginner | 2026-10-23 | [📘 guide](https://github.com/swiftlang/swift/blob/HEAD/CONTRIBUTING.md) |
 | [GM.addElement support](https://github.com/quoid/userscripts/issues/627) 💬 13 | [quoid/userscripts](https://github.com/quoid/userscripts) | 5k | 🟡 help wanted | 2026-10-21 |  |
-| [多开消息bug，Mac来微信消息的时候，我点进去并不会跳转到对应的消息窗口。](https://github.com/fzlzjerry/wechat-antirecall/issues/35) 💬 9 | [fzlzjerry/wechat-antirecall](https://github.com/fzlzjerry/wechat-antirecall) | 507 | 🟡 help wanted | 2026-10-19 |  |
+| [多开消息bug，Mac来微信消息的时候，我点进去并不会跳转到对应的消息窗口。](https://github.com/fzlzjerry/wechat-antirecall/issues/35) 💬 9 | [fzlzjerry/wechat-antirecall](https://github.com/fzlzjerry/wechat-antirecall) | 506 | 🟡 help wanted | 2026-10-19 |  |
 | [Support value validations](https://github.com/apple/swift-configuration/issues/64) 💬 1 | [apple/swift-configuration](https://github.com/apple/swift-configuration) | 830 | 🟢 beginner | 2026-10-16 | [📘 guide](https://github.com/apple/swift-configuration/blob/HEAD/CONTRIBUTING.md) |
 | [CFPrefs provider](https://github.com/apple/swift-configuration/issues/33) | [apple/swift-configuration](https://github.com/apple/swift-configuration) | 830 | 🟢 beginner | 2026-10-16 | [📘 guide](https://github.com/apple/swift-configuration/blob/HEAD/CONTRIBUTING.md) |
 | [Option to display snow_depth in centimeters instead of meters](https://github.com/open-meteo/open-meteo/issues/1636) 💬 1 | [open-meteo/open-meteo](https://github.com/open-meteo/open-meteo) | 6.9k | 🟢 beginner | 2026-10-14 |  |
@@ -85,9 +85,8 @@
 | [Drop ZIG as the default build programme](https://github.com/idawnlight/ShichiZip/issues/52) 💬 1 | [idawnlight/ShichiZip](https://github.com/idawnlight/ShichiZip) | 1k | 🟡 help wanted | 2026-09-16 |  |
 | [Adopt iOS 17 nightstand landscape mode](https://github.com/vinhnx/Clendar/issues/255) 💬 8 | [vinhnx/Clendar](https://github.com/vinhnx/Clendar) | 749 | 🟢 beginner | 2026-09-06 |  |
 | [Add support for Cygwin](https://github.com/swiftlang/swift-testing/issues/886) 💬 1 | [swiftlang/swift-testing](https://github.com/swiftlang/swift-testing) | 2.2k | 🟡 help wanted | 2026-09-03 | [📘 guide](https://github.com/swiftlang/swift-testing/blob/HEAD/CONTRIBUTING.md) |
-| [Add a Qoder CLI agent manifest](https://github.com/termio-sh/termio/issues/246) | [termio-sh/termio](https://github.com/termio-sh/termio) | 711 | 🟡 help wanted | 2026-08-27 | [📘 guide](https://github.com/termio-sh/termio/blob/HEAD/CONTRIBUTING.md) |
-| [Add Chromecast support?](https://github.com/iina/iina/issues/126) 💬 59 | [iina/iina](https://github.com/iina/iina) | 47.7k | 🟡 help wanted | 2026-08-15 | ⚠️ AI restricted · [📘 guide](https://github.com/iina/iina/blob/HEAD/CONTRIBUTING.md) |
-| [Heights in feet](https://github.com/open-meteo/open-meteo/issues/78) | [open-meteo/open-meteo](https://github.com/open-meteo/open-meteo) | 6.9k | 🟢 beginner | 2026-08-13 |  |
+| [Add a Qoder CLI agent manifest](https://github.com/termio-sh/termio/issues/246) | [termio-sh/termio](https://github.com/termio-sh/termio) | 712 | 🟡 help wanted | 2026-08-27 | [📘 guide](https://github.com/termio-sh/termio/blob/HEAD/CONTRIBUTING.md) |
+| [Add Chromecast support?](https://github.com/iina/iina/issues/126) 💬 59 | [iina/iina](https://github.com/iina/iina) | 47.8k | 🟡 help wanted | 2026-08-15 | ⚠️ AI restricted · [📘 guide](https://github.com/iina/iina/blob/HEAD/CONTRIBUTING.md) |
 | [Suggestions view closes when attempting to scroll, when New Tab is set to Custom](https://github.com/mozilla-mobile/firefox-ios/issues/28385) 💬 1 | [mozilla-mobile/firefox-ios](https://github.com/mozilla-mobile/firefox-ios) | 13.1k | 🟢 beginner | 2026-08-12 | [📘 guide](https://github.com/mozilla-mobile/firefox-ios/blob/HEAD/CONTRIBUTING.md) |
 | [Cannot delete old token in iOS App](https://github.com/freeotp/freeotp-ios/issues/370) 💬 11 | [freeotp/freeotp-ios](https://github.com/freeotp/freeotp-ios) | 774 | 🟢 beginner | 2026-08-12 | [📘 guide](https://github.com/freeotp/freeotp-ios/blob/HEAD/CONTRIBUTING.md) |
 | [\[SR-13388\] Add Fix-Its to "override" mismatch](https://github.com/swiftlang/swift/issues/55828) 💬 13 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70.8k | 🟢 beginner | 2026-08-03 | [📘 guide](https://github.com/swiftlang/swift/blob/HEAD/CONTRIBUTING.md) |
@@ -98,6 +97,6 @@
 | [SDF 2D / 3D Rendering improvements - call for input / help](https://github.com/Fabric-Project/Fabric/issues/146) | [Fabric-Project/Fabric](https://github.com/Fabric-Project/Fabric) | 617 | 🟡 help wanted | 2026-07-22 |  |
 | [Remove underbar prefix from _NIOFileSystem](https://github.com/apple/swift-nio/issues/3052) 💬 14 | [apple/swift-nio](https://github.com/apple/swift-nio) | 8.6k | 🟢 beginner | 2026-07-21 | [📘 guide](https://github.com/apple/swift-nio/blob/HEAD/CONTRIBUTING.md) |
 | [Add notifications for when items changes](https://github.com/mergesort/Boutique/issues/24) 💬 1 | [mergesort/Boutique](https://github.com/mergesort/Boutique) | 1.1k | 🟡 help wanted | 2026-07-13 |  |
-| [colors are not the correct ones](https://github.com/sw33tLie/macshot/issues/105) 💬 63 | [sw33tLie/macshot](https://github.com/sw33tLie/macshot) | 4.7k | 🟡 help wanted | 2026-07-10 | [📘 guide](https://github.com/sw33tLie/macshot/blob/HEAD/CONTRIBUTING.md) |
+| [colors are not the correct ones](https://github.com/sw33tLie/macshot/issues/105) 💬 63 | [sw33tLie/macshot](https://github.com/sw33tLie/macshot) | 4.8k | 🟡 help wanted | 2026-07-10 | [📘 guide](https://github.com/sw33tLie/macshot/blob/HEAD/CONTRIBUTING.md) |
 | [Feature Request: Focus space shortcut](https://github.com/ianyh/Amethyst/issues/911) 💬 10 | [ianyh/Amethyst](https://github.com/ianyh/Amethyst) | 16.4k | 🟢 beginner | 2026-07-08 |  |
 | ["Go to space X"](https://github.com/ianyh/Amethyst/issues/1318) 💬 4 | [ianyh/Amethyst](https://github.com/ianyh/Amethyst) | 16.4k | 🟡 help wanted | 2026-07-03 |  |
