@@ -1,10 +1,10 @@
 # Java issues
 
-**235** open issues (95 labeled for beginners) across **82** active Java projects.
+**236** open issues (94 labeled for beginners) across **81** active Java projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/java.xml)
 
-> Updated automatically on **2026-12-30 13:32 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-30 23:26 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,12 +12,13 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [\[FEAT\] Elasticsearch (legacy API): reserved instances](https://github.com/floci-io/floci/issues/12893) | [floci-io/floci](https://github.com/floci-io/floci) | 32.8k | 🟢 beginner | 2026-12-30 | [📘 guide](https://github.com/floci-io/floci/blob/HEAD/CONTRIBUTING.md) |
-| [\[FEAT\] Classic ELB: cookie stickiness policies](https://github.com/floci-io/floci/issues/12888) | [floci-io/floci](https://github.com/floci-io/floci) | 32.8k | 🟢 beginner | 2026-12-30 | [📘 guide](https://github.com/floci-io/floci/blob/HEAD/CONTRIBUTING.md) |
+| [Unable to navigate to videos on channel page when using list mode on FireTV 4k Max](https://github.com/TeamNewPipe/NewPipe/issues/12686) 💬 4 | [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | 41.7k | 🟡 help wanted | 2026-12-30 | 📄 AI policy · [📘 guide](https://github.com/TeamNewPipe/NewPipe/blob/HEAD/.github/CONTRIBUTING.md) |
+| [\[UI\] Parent execution link in Executions table uses child namespace and flowId](https://github.com/kestra-io/kestra/issues/24302) 💬 3 | [kestra-io/kestra](https://github.com/kestra-io/kestra) | 30.6k | 🟢 beginner | 2026-12-30 | [📘 guide](https://github.com/kestra-io/kestra/blob/HEAD/.github/CONTRIBUTING.md) |
 | [\[Inputs\] A DURATION input does not accept zero (PT0S)](https://github.com/kestra-io/kestra/issues/24154) 💬 2 | [kestra-io/kestra](https://github.com/kestra-io/kestra) | 30.6k | 🟢 beginner | 2026-12-30 | [📘 guide](https://github.com/kestra-io/kestra/blob/HEAD/.github/CONTRIBUTING.md) |
 | [\[Executions\] Clicking a label does not remove its filter when the value contains a colon](https://github.com/kestra-io/kestra/issues/24155) 💬 3 | [kestra-io/kestra](https://github.com/kestra-io/kestra) | 30.6k | 🟢 beginner | 2026-12-30 | [📘 guide](https://github.com/kestra-io/kestra/blob/HEAD/.github/CONTRIBUTING.md) |
-| [\[Playground\] Values of inputs inside a FORM are lost on the next run](https://github.com/kestra-io/kestra/issues/24153) 💬 5 | [kestra-io/kestra](https://github.com/kestra-io/kestra) | 30.6k | 🟢 beginner | 2026-12-30 | [📘 guide](https://github.com/kestra-io/kestra/blob/HEAD/.github/CONTRIBUTING.md) |
+| [Have repository_ctx.download tell name of downloaded file](https://github.com/bazelbuild/bazel/issues/26268) 💬 3 | [bazelbuild/bazel](https://github.com/bazelbuild/bazel) | 26.3k | 🟡 help wanted | 2026-12-30 | ✍️ CLA · [📘 guide](https://github.com/bazelbuild/bazel/blob/HEAD/CONTRIBUTING.md) |
 | [bug: docs should say which version each feature / function / etc. was introduced in](https://github.com/bazelbuild/bazel/issues/27470) 💬 3 | [bazelbuild/bazel](https://github.com/bazelbuild/bazel) | 26.3k | 🟡 help wanted | 2026-12-30 | ✍️ CLA · [📘 guide](https://github.com/bazelbuild/bazel/blob/HEAD/CONTRIBUTING.md) |
+| [Please add OWASP Dependency Check to the build](https://github.com/apache/beam/issues/19071) 💬 1 | [apache/beam](https://github.com/apache/beam) | 8.8k | 🟢 beginner | 2026-12-30 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/apache/beam/blob/HEAD/CONTRIBUTING.md) |
 | [积木报表-数据填报相关操作](https://github.com/jeecgboot/jimureport/issues/4873) 💬 1 | [jeecgboot/jimureport](https://github.com/jeecgboot/jimureport) | 8.7k | 🟡 help wanted | 2026-12-30 |  |
 | [\[feature request\] loadUpdateData only insert](https://github.com/liquibase/liquibase/issues/1101) 💬 7 | [liquibase/liquibase](https://github.com/liquibase/liquibase) | 5.7k | 🟡 help wanted | 2026-12-30 |  |
 | [\[Improvement\]\[SQL Task\] Delegate JDBC execution and cancellation to the datasource executor](https://github.com/apache/dolphinscheduler/issues/18939) 💬 3 | [apache/dolphinscheduler](https://github.com/apache/dolphinscheduler) | 14.6k | 🟡 help wanted | 2026-12-29 | [📘 guide](https://github.com/apache/dolphinscheduler/blob/HEAD/CONTRIBUTING.md) |
@@ -211,6 +212,5 @@
 | [\[Feature Request\]:](https://github.com/yuliskov/SmartTube/issues/4603) 💬 7 | [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube) | 37.7k | 🟡 help wanted | 2026-08-26 |  |
 | [Command line to Export ER Diagrams](https://github.com/dbeaver/dbeaver/issues/6215) 💬 7 | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | 52.9k | 🟡 help wanted | 2026-08-25 | 🤖 disclose AI use · [📘 guide](https://github.com/dbeaver/dbeaver/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Offer a mechanism to bootstrap / provision a new Dependency-Track instance](https://github.com/DependencyTrack/dependency-track/issues/6193) 💬 2 | [DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track) | 4.7k | 🟡 help wanted | 2026-08-24 | 🔏 DCO · [📘 guide](https://github.com/DependencyTrack/dependency-track/blob/HEAD/CONTRIBUTING.md) |
-| [Support for greek locale](https://github.com/dbeaver/dbeaver/issues/7932) 💬 4 | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | 52.9k | 🟡 help wanted | 2026-08-21 | 🤖 disclose AI use · [📘 guide](https://github.com/dbeaver/dbeaver/blob/HEAD/.github/CONTRIBUTING.md) |
 
-Showing the 200 most recently updated. See all 235 on the website.
+Showing the 200 most recently updated. See all 236 on the website.

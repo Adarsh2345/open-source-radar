@@ -4,7 +4,7 @@
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/julia.xml)
 
-> Updated automatically on **2026-12-30 13:32 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-30 23:26 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,7 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [Reduce precompile, load time, and TTFX for documented DifferentialEquations workflows](https://github.com/SciML/DifferentialEquations.jl/issues/1188) 💬 2 | [SciML/DifferentialEquations.jl](https://github.com/SciML/DifferentialEquations.jl) | 3.2k | 🟡 help wanted | 2026-12-29 |  |
+| [Reduce precompile, load time, and TTFX for documented DifferentialEquations workflows](https://github.com/SciML/DifferentialEquations.jl/issues/1188) 💬 3 | [SciML/DifferentialEquations.jl](https://github.com/SciML/DifferentialEquations.jl) | 3.2k | 🟡 help wanted | 2026-12-30 |  |
 | [Error in ContinuousCallback event handling](https://github.com/SciML/DifferentialEquations.jl/issues/1026) 💬 3 | [SciML/DifferentialEquations.jl](https://github.com/SciML/DifferentialEquations.jl) | 3.2k | 🟡 help wanted | 2026-12-29 |  |
 | [Type-instability arising from initial condition](https://github.com/SciML/DifferentialEquations.jl/issues/1023) 💬 6 | [SciML/DifferentialEquations.jl](https://github.com/SciML/DifferentialEquations.jl) | 3.2k | 🟢 beginner | 2026-12-29 |  |
 | [Issue involving SDEs, substitution, and custom parameter type](https://github.com/SciML/ModelingToolkit.jl/issues/4025) 💬 5 | [SciML/ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) | 1.7k | 🟡 help wanted | 2026-12-29 | [📘 guide](https://github.com/SciML/ModelingToolkit.jl/blob/HEAD/CONTRIBUTING.md) |
@@ -38,7 +38,7 @@
 | [Strip zygote frames from mutation error stack trace](https://github.com/FluxML/Zygote.jl/issues/1501) 💬 2 | [FluxML/Zygote.jl](https://github.com/FluxML/Zygote.jl) | 1.6k | 🟡 help wanted | 2026-12-25 |  |
 | [Add devdocs for important internal functions](https://github.com/FluxML/Zygote.jl/issues/1274) 💬 3 | [FluxML/Zygote.jl](https://github.com/FluxML/Zygote.jl) | 1.6k | 🟢 beginner | 2026-12-25 |  |
 | [Provide interpolation function 'f(x, y)' for user-driven postprocessing of results](https://github.com/trixi-framework/Trixi.jl/issues/1291) 💬 5 | [trixi-framework/Trixi.jl](https://github.com/trixi-framework/Trixi.jl) | 745 | 🟢 beginner | 2026-12-23 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/trixi-framework/Trixi.jl/blob/HEAD/CONTRIBUTING.md) |
-| [Roadmap and ideas for Molly.jl development](https://github.com/JuliaMolSim/Molly.jl/issues/2) 💬 51 | [JuliaMolSim/Molly.jl](https://github.com/JuliaMolSim/Molly.jl) | 508 | 🟢 beginner | 2026-12-16 |  |
+| [Roadmap and ideas for Molly.jl development](https://github.com/JuliaMolSim/Molly.jl/issues/2) 💬 51 | [JuliaMolSim/Molly.jl](https://github.com/JuliaMolSim/Molly.jl) | 509 | 🟢 beginner | 2026-12-16 |  |
 | [Possible hard wall boundary condition for particle?](https://github.com/qojulia/QuantumOptics.jl/issues/380) 💬 5 | [qojulia/QuantumOptics.jl](https://github.com/qojulia/QuantumOptics.jl) | 627 | 🟢 beginner | 2026-12-15 |  |
 | [Add a 'BVHTree' field to 'GeoTable'](https://github.com/JuliaEarth/GeoStats.jl/issues/606) 💬 2 | [JuliaEarth/GeoStats.jl](https://github.com/JuliaEarth/GeoStats.jl) | 598 | 🟡 help wanted | 2026-12-15 | [📘 guide](https://github.com/JuliaEarth/GeoStats.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Implement '@formula' support in 'Kriging' model](https://github.com/JuliaEarth/GeoStats.jl/issues/573) 💬 2 | [JuliaEarth/GeoStats.jl](https://github.com/JuliaEarth/GeoStats.jl) | 598 | 🟡 help wanted | 2026-12-01 | [📘 guide](https://github.com/JuliaEarth/GeoStats.jl/blob/HEAD/CONTRIBUTING.md) |
@@ -63,7 +63,7 @@
 | [CUSPARSE: Float16 sparse arrays fail on arithmetic of opposite transpositions](https://github.com/JuliaGPU/CUDA.jl/issues/2284) | [JuliaGPU/CUDA.jl](https://github.com/JuliaGPU/CUDA.jl) | 1.4k | 🟡 help wanted | 2026-10-19 |  |
 | [Base.stack is underperforming.](https://github.com/JuliaGPU/CUDA.jl/issues/2248) 💬 2 | [JuliaGPU/CUDA.jl](https://github.com/JuliaGPU/CUDA.jl) | 1.4k | 🟢 beginner | 2026-10-19 |  |
 | [Support authentication when downloading files (e.g. artifacts)](https://github.com/JuliaLang/Pkg.jl/issues/4247) 💬 4 | [JuliaLang/Pkg.jl](https://github.com/JuliaLang/Pkg.jl) | 682 | 🟡 help wanted | 2026-10-07 |  |
-| [Conjugate heat transfer, requires implementation of new temperature scalar transport equation](https://github.com/WaterLily-jl/WaterLily.jl/issues/172) 💬 15 | [WaterLily-jl/WaterLily.jl](https://github.com/WaterLily-jl/WaterLily.jl) | 864 | 🟡 help wanted | 2026-09-27 | [📘 guide](https://github.com/WaterLily-jl/WaterLily.jl/blob/HEAD/.github/CONTRIBUTING.md) |
+| [Conjugate heat transfer, requires implementation of new temperature scalar transport equation](https://github.com/WaterLily-jl/WaterLily.jl/issues/172) 💬 15 | [WaterLily-jl/WaterLily.jl](https://github.com/WaterLily-jl/WaterLily.jl) | 865 | 🟡 help wanted | 2026-09-27 | [📘 guide](https://github.com/WaterLily-jl/WaterLily.jl/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Missing Rmath derivatives](https://github.com/EnzymeAD/Enzyme.jl/issues/1620) 💬 2 | [EnzymeAD/Enzyme.jl](https://github.com/EnzymeAD/Enzyme.jl) | 597 | 🟡 help wanted | 2026-09-14 | [📘 guide](https://github.com/EnzymeAD/Enzyme.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Can't turn off range and indexing parentheses](https://github.com/JuliaEditorSupport/JuliaFormatter.jl/issues/877) 💬 1 | [JuliaEditorSupport/JuliaFormatter.jl](https://github.com/JuliaEditorSupport/JuliaFormatter.jl) | 652 | 🟢 beginner | 2026-09-10 |  |
 | [Utilize DocumenterCodeblocks.jl in all subpackages of the ecosystem](https://github.com/JuliaDynamics/DynamicalSystems.jl/issues/270) | [JuliaDynamics/DynamicalSystems.jl](https://github.com/JuliaDynamics/DynamicalSystems.jl) | 966 | 🟢 beginner | 2026-08-18 | [📘 guide](https://github.com/JuliaDynamics/DynamicalSystems.jl/blob/HEAD/CONTRIBUTING.md) |

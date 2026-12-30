@@ -1,10 +1,10 @@
 # HTML issues
 
-**65** open issues (22 labeled for beginners) across **26** active HTML projects.
+**66** open issues (22 labeled for beginners) across **26** active HTML projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/html.xml)
 
-> Updated automatically on **2026-12-30 13:32 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-30 23:26 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -14,9 +14,10 @@
 | --- | --- | ---: | --- | --- | --- |
 | [\[Initiative\]: Cloud Native Observability Personas](https://github.com/cncf/toc/issues/2037) 💬 30 | [cncf/toc](https://github.com/cncf/toc) | 1.9k | 🟡 help wanted | 2026-12-30 | [📘 guide](https://github.com/cncf/toc/blob/HEAD/CONTRIBUTING.md) |
 | [Test readyState in synthetic documents.](https://github.com/web-platform-tests/wpt/issues/1510) 💬 4 | [web-platform-tests/wpt](https://github.com/web-platform-tests/wpt) | 6.4k | 🟢 beginner | 2026-12-27 | [📘 guide](https://github.com/web-platform-tests/wpt/blob/HEAD/CONTRIBUTING.md) |
+| [Native speaker review wanted: Japanese translations](https://github.com/mohitagw15856/pm-claude-skills/issues/536) | [mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) | 1.8k | 🟡 help wanted | 2026-12-26 | [📘 guide](https://github.com/mohitagw15856/pm-claude-skills/blob/HEAD/CONTRIBUTING.md) |
 | [\[Initiative\]: Scale and performance testing guidance](https://github.com/cncf/toc/issues/2233) 💬 18 | [cncf/toc](https://github.com/cncf/toc) | 1.9k | 🟡 help wanted | 2026-12-25 | [📘 guide](https://github.com/cncf/toc/blob/HEAD/CONTRIBUTING.md) |
 | [examples.js: When formatting HTML source, the script truncates javascript in script tag](https://github.com/w3c/aria-practices/issues/1203) 💬 8 | [w3c/aria-practices](https://github.com/w3c/aria-practices) | 1.4k | 🟢 beginner | 2026-12-24 | [📘 guide](https://github.com/w3c/aria-practices/blob/HEAD/CONTRIBUTING.md) |
-| [求支持微信小微](https://github.com/thisnick/agent-wechat/issues/1364) 💬 2 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | 5.7k | 🟡 help wanted | 2026-12-23 |  |
+| [求支持微信小微](https://github.com/thisnick/agent-wechat/issues/1364) 💬 2 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | 5.8k | 🟡 help wanted | 2026-12-23 |  |
 | [NuGet plugin credential providers window is still visible](https://github.com/NuGet/Home/issues/8730) 💬 9 | [NuGet/Home](https://github.com/NuGet/Home) | 1.6k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/NuGet/Home/blob/HEAD/CONTRIBUTING.md) |
 | [Possible new ideas for challenges](https://github.com/OWASP/wrongsecrets/issues/37) 💬 15 | [OWASP/wrongsecrets](https://github.com/OWASP/wrongsecrets) | 1.5k | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/OWASP/wrongsecrets/blob/HEAD/CONTRIBUTING.md) |
 | [\[Initiative\]: Cloud Native Business Continuity: whitepaper and best practices](https://github.com/cncf/toc/issues/1779) 💬 28 | [cncf/toc](https://github.com/cncf/toc) | 1.9k | 🟡 help wanted | 2026-12-21 | [📘 guide](https://github.com/cncf/toc/blob/HEAD/CONTRIBUTING.md) |

@@ -2,7 +2,7 @@
 
 **63** open issues (24 labeled for beginners) across **24** projects tagged with topics like `documentation`, `education`, `learning`, `tutorial`, `awesome`, `awesome-list`.
 
-> Updated automatically on **2026-12-30 13:32 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-30 23:26 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -20,8 +20,8 @@
 | [fix(a11y): Quiz score is not announced to screen reader users after finishing a quiz](https://github.com/freeCodeCamp/freeCodeCamp/issues/70497) 💬 12 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460.7k | 🟡 help wanted | 2026-12-21 |  |
 | [\[Enhancement\] AppImage and AM inclusion](https://github.com/iamgio/quarkdown/issues/760) 💬 3 | [iamgio/quarkdown](https://github.com/iamgio/quarkdown) | 16.5k | 🟢 beginner | 2026-12-18 | [📘 guide](https://github.com/iamgio/quarkdown/blob/HEAD/CONTRIBUTING.md) |
 | [update dart docs to current dart (3.13)](https://github.com/freeCodeCamp/devdocs/issues/2091) 💬 1 | [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs) | 39.8k | 🟡 help wanted | 2026-12-16 | [📘 guide](https://github.com/freeCodeCamp/devdocs/blob/HEAD/.github/CONTRIBUTING.md) |
-| [Scrolling Issue in Grader View](https://github.com/Submitty/Submitty/issues/13232) 💬 4 | [Submitty/Submitty](https://github.com/Submitty/Submitty) | 827 | 🟢 beginner | 2026-12-16 | [📘 guide](https://github.com/Submitty/Submitty/blob/HEAD/CONTRIBUTING.md) |
-| [Add link to grade inquiry notification&email](https://github.com/Submitty/Submitty/issues/13490) 💬 4 | [Submitty/Submitty](https://github.com/Submitty/Submitty) | 827 | 🟢 beginner | 2026-12-16 | [📘 guide](https://github.com/Submitty/Submitty/blob/HEAD/CONTRIBUTING.md) |
+| [Scrolling Issue in Grader View](https://github.com/Submitty/Submitty/issues/13232) 💬 4 | [Submitty/Submitty](https://github.com/Submitty/Submitty) | 826 | 🟢 beginner | 2026-12-16 | [📘 guide](https://github.com/Submitty/Submitty/blob/HEAD/CONTRIBUTING.md) |
+| [Add link to grade inquiry notification&email](https://github.com/Submitty/Submitty/issues/13490) 💬 4 | [Submitty/Submitty](https://github.com/Submitty/Submitty) | 826 | 🟢 beginner | 2026-12-16 | [📘 guide](https://github.com/Submitty/Submitty/blob/HEAD/CONTRIBUTING.md) |
 | [Add Gradients for Fill and Strokes](https://github.com/processing/p5.js/issues/7313) 💬 10 | [processing/p5.js](https://github.com/processing/p5.js) | 24.7k | 🟡 help wanted | 2026-12-13 | ⚠️ AI restricted · [📘 guide](https://github.com/processing/p5.js/blob/HEAD/CONTRIBUTING.md) |
 | [\[FR\] press Enter anywhere in the grid view to add a new row / shift + enter a new line](https://github.com/AppFlowy-IO/AppFlowy/issues/3074) 💬 3 | [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 81.1k | 🟡 help wanted | 2026-12-08 |  |
 | [macOS app fails Gatekeeper; Homebrew cask deprecated and scheduled for disablement](https://github.com/logisim-evolution/logisim-evolution/issues/2699) 💬 2 | [logisim-evolution/logisim-evolution](https://github.com/logisim-evolution/logisim-evolution) | 8.1k | 🟡 help wanted | 2026-11-30 | [📘 guide](https://github.com/logisim-evolution/logisim-evolution/blob/HEAD/.github/CONTRIBUTING.md) |
