@@ -4,7 +4,7 @@
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/haskell.xml)
 
-> Updated automatically on **2026-12-29 23:24 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-30 13:32 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -40,7 +40,7 @@
 | [Add tooltips](https://github.com/LambdaHack/LambdaHack/issues/43) 💬 5 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟡 help wanted | 2026-11-24 |  |
 | [Make equipment capacity a stat, not a hardwired constant](https://github.com/LambdaHack/LambdaHack/issues/218) 💬 1 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 663 | 🟡 help wanted | 2026-11-24 |  |
 | [Resurrecting the MySQL backend](https://github.com/haskell-beam/beam/issues/822) 💬 6 | [haskell-beam/beam](https://github.com/haskell-beam/beam) | 640 | 🟡 help wanted | 2026-11-10 |  |
-| [Output to STDOUT blocks reporting to STDERR](https://github.com/gren-lang/compiler/issues/388) 💬 1 | [gren-lang/compiler](https://github.com/gren-lang/compiler) | 511 | 🟢 beginner | 2026-10-23 | [📘 guide](https://github.com/gren-lang/compiler/blob/HEAD/CONTRIBUTING.md) |
+| [Output to STDOUT blocks reporting to STDERR](https://github.com/gren-lang/compiler/issues/388) 💬 1 | [gren-lang/compiler](https://github.com/gren-lang/compiler) | 512 | 🟢 beginner | 2026-10-23 | [📘 guide](https://github.com/gren-lang/compiler/blob/HEAD/CONTRIBUTING.md) |
 | [Encourage using mutual/forward declarations over interleaved mutual](https://github.com/agda/agda/issues/8018) 💬 2 | [agda/agda](https://github.com/agda/agda) | 3k | 🟡 help wanted | 2026-10-21 | [📘 guide](https://github.com/agda/agda/blob/HEAD/CONTRIBUTING.md) |
 | [New-pipeline: use Parlaylib allocator on Windows](https://github.com/AccelerateHS/accelerate/issues/576) 💬 3 | [AccelerateHS/accelerate](https://github.com/AccelerateHS/accelerate) | 1k | 🟡 help wanted | 2026-10-06 |  |
 | [Use github actions' cron to build additional libraries?](https://github.com/agda/agda/issues/4328) 💬 5 | [agda/agda](https://github.com/agda/agda) | 3k | 🟡 help wanted | 2026-09-02 | [📘 guide](https://github.com/agda/agda/blob/HEAD/CONTRIBUTING.md) |

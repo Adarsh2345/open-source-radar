@@ -1,10 +1,10 @@
 # Swift issues
 
-**92** open issues (35 labeled for beginners) across **50** active Swift projects.
+**88** open issues (33 labeled for beginners) across **50** active Swift projects.
 
 [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/swift.xml)
 
-> Updated automatically on **2026-12-29 23:24 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-30 13:32 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,11 +12,8 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [\[tvOS\] Remember sort/filters on the top-level Movies and Shows sections](https://github.com/jellyfin/Swiftfin/issues/2544) | [jellyfin/Swiftfin](https://github.com/jellyfin/Swiftfin) | 4.4k | 🟢 beginner | 2026-12-29 |  |
-| [More labels on poster subtitle](https://github.com/jellyfin/Swiftfin/issues/2542) | [jellyfin/Swiftfin](https://github.com/jellyfin/Swiftfin) | 4.4k | 🟢 beginner | 2026-12-29 |  |
 | [Subtitle of preferred language is displayed even when no subtitle is selected](https://github.com/jellyfin/Swiftfin/issues/2510) 💬 1 | [jellyfin/Swiftfin](https://github.com/jellyfin/Swiftfin) | 4.4k | 🟢 beginner | 2026-12-29 |  |
 | [Support gpt-oss-120b (new architecture, large)](https://github.com/leonickson1/Swiftlet/issues/123) | [leonickson1/Swiftlet](https://github.com/leonickson1/Swiftlet) | 705 | 🟡 help wanted | 2026-12-29 |  |
-| [Support Qwen3.8-Flash-Next (qwen4_exp, 180B)](https://github.com/leonickson1/Swiftlet/issues/122) | [leonickson1/Swiftlet](https://github.com/leonickson1/Swiftlet) | 705 | 🟡 help wanted | 2026-12-29 |  |
 | [swiftlet-server: OpenAI tool calling (tools, tool_calls, tool messages)](https://github.com/leonickson1/Swiftlet/issues/118) | [leonickson1/Swiftlet](https://github.com/leonickson1/Swiftlet) | 705 | 🟡 help wanted | 2026-12-29 |  |
 | [\[Bug\] EasyDict 2.30.0 首次授予 Chrome 自动化权限时超时，权限开关自动关闭](https://github.com/tisfeng/Easydict/issues/1504) 💬 6 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15.8k | 🟢 beginner | 2026-12-28 | [📘 guide](https://github.com/tisfeng/Easydict/blob/HEAD/CONTRIBUTING.md) |
 | [Continuous dictation session (stay on, insert text after each pause)](https://github.com/TypeWhisper/typewhisper-mac/issues/2027) 💬 4 | [TypeWhisper/typewhisper-mac](https://github.com/TypeWhisper/typewhisper-mac) | 2k | 🟡 help wanted | 2026-12-28 | ✍️ CLA · [📘 guide](https://github.com/TypeWhisper/typewhisper-mac/blob/HEAD/CONTRIBUTING.md) |
@@ -30,7 +27,7 @@
 | [🚀 功能建议：增加对在线词典的支持（如MDX Server）](https://github.com/tisfeng/Easydict/issues/241) 💬 11 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15.8k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/tisfeng/Easydict/blob/HEAD/CONTRIBUTING.md) |
 | [Sleep Timer: Sleep after multiple chapters or a specific chapter](https://github.com/TortugaPower/BookPlayer/issues/300) 💬 5 | [TortugaPower/BookPlayer](https://github.com/TortugaPower/BookPlayer) | 2.3k | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/TortugaPower/BookPlayer/blob/HEAD/CONTRIBUTING.md) |
 | [Include Unit Testing examples](https://github.com/swiftlang/swift-embedded-examples/issues/92) 💬 3 | [swiftlang/swift-embedded-examples](https://github.com/swiftlang/swift-embedded-examples) | 1k | 🟡 help wanted | 2026-12-12 |  |
-| [\[Feature\] 为截图 OCR 增加关闭快门提示音的设置](https://github.com/cosZone/MoePeek/issues/135) 💬 1 | [cosZone/MoePeek](https://github.com/cosZone/MoePeek) | 902 | 🟢 beginner | 2026-12-11 |  |
+| [\[Feature\] 为截图 OCR 增加关闭快门提示音的设置](https://github.com/cosZone/MoePeek/issues/135) 💬 1 | [cosZone/MoePeek](https://github.com/cosZone/MoePeek) | 903 | 🟢 beginner | 2026-12-11 |  |
 | [Extension "didn't start" when its manifest declares large content-script files](https://github.com/yetanotherbrowser/yab/issues/192) 💬 3 | [yetanotherbrowser/yab](https://github.com/yetanotherbrowser/yab) | 1k | 🟡 help wanted | 2026-12-10 | [📘 guide](https://github.com/yetanotherbrowser/yab/blob/HEAD/CONTRIBUTING.md) |
 | [Keen to help? Join as a collaborator!](https://github.com/twostraws/ControlRoom/issues/182) 💬 14 | [twostraws/ControlRoom](https://github.com/twostraws/ControlRoom) | 6.1k | 🟡 help wanted | 2026-12-07 |  |
 | [cmux can freeze for 5-10 seconds after switching back from another app](https://github.com/manaflow-ai/cmux/issues/2691) 💬 3 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-12-06 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
@@ -56,7 +53,7 @@
 | [AEXMLElement.value is empty string when running on Ubuntu](https://github.com/tadija/AEXML/issues/138) 💬 1 | [tadija/AEXML](https://github.com/tadija/AEXML) | 1k | 🟡 help wanted | 2026-11-18 |  |
 | [Cold-launch first window opens in $HOME, ignoring working-directory config (later New Window actions work fine](https://github.com/manaflow-ai/cmux/issues/14962) 💬 4 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-11-15 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
 | [Suggestion: display disk and size attributes with appropriate byte size units](https://github.com/openai/tart/issues/820) 💬 2 | [openai/tart](https://github.com/openai/tart) | 8.5k | 🟢 beginner | 2026-11-13 | [📘 guide](https://github.com/openai/tart/blob/HEAD/CONTRIBUTING.md) |
-| [🐝 Feature request: add a icon for unmaintained apps and/or move them to a seperate list](https://github.com/jaywcjlove/awesome-mac/issues/1584) 💬 4 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 122k | 🟡 help wanted | 2026-11-07 | 📄 AI policy · [📘 guide](https://github.com/jaywcjlove/awesome-mac/blob/HEAD/docs/CONTRIBUTING.md) |
+| [🐝 Feature request: add a icon for unmaintained apps and/or move them to a seperate list](https://github.com/jaywcjlove/awesome-mac/issues/1584) 💬 4 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 122.1k | 🟡 help wanted | 2026-11-07 | 📄 AI policy · [📘 guide](https://github.com/jaywcjlove/awesome-mac/blob/HEAD/docs/CONTRIBUTING.md) |
 | [Feature request- how the player will look in the lockscreen](https://github.com/TortugaPower/BookPlayer/issues/864) 💬 7 | [TortugaPower/BookPlayer](https://github.com/TortugaPower/BookPlayer) | 2.3k | 🟢 beginner | 2026-11-06 | [📘 guide](https://github.com/TortugaPower/BookPlayer/blob/HEAD/CONTRIBUTING.md) |
 | [Workspaces and terminals have no creation time: the daemon never records one, so the sidebar cannot show an ag](https://github.com/manaflow-ai/cmux/issues/15855) 💬 2 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-11-04 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
 | [Mobile agent chat: define and extend discovery and transcript fallback coverage beyond Claude/Codex](https://github.com/manaflow-ai/cmux/issues/15663) 💬 4 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-11-04 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
@@ -103,4 +100,3 @@
 | [Add notifications for when items changes](https://github.com/mergesort/Boutique/issues/24) 💬 1 | [mergesort/Boutique](https://github.com/mergesort/Boutique) | 1.1k | 🟡 help wanted | 2026-07-13 |  |
 | [colors are not the correct ones](https://github.com/sw33tLie/macshot/issues/105) 💬 63 | [sw33tLie/macshot](https://github.com/sw33tLie/macshot) | 4.8k | 🟡 help wanted | 2026-07-10 | [📘 guide](https://github.com/sw33tLie/macshot/blob/HEAD/CONTRIBUTING.md) |
 | [Feature Request: Focus space shortcut](https://github.com/ianyh/Amethyst/issues/911) 💬 10 | [ianyh/Amethyst](https://github.com/ianyh/Amethyst) | 16.4k | 🟢 beginner | 2026-07-08 |  |
-| ["Go to space X"](https://github.com/ianyh/Amethyst/issues/1318) 💬 4 | [ianyh/Amethyst](https://github.com/ianyh/Amethyst) | 16.4k | 🟡 help wanted | 2026-07-03 |  |
